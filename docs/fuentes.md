@@ -23,7 +23,7 @@ Usar la publicación **v1.2**, revisión HF `325bd4c57ee8e135ab652f3921d274526ad
 
 Se consultaron la [API de revisión](https://huggingface.co/api/datasets/atomscott/soccertrack-v2/revision/v1.2) y el árbol recursivo. Se comprobaron 197 archivos, 144.847.069.949 bytes en total. El [inventario](assets.csv) selecciona diez por encuentro. Otros archivos de raw incluyen mapas de distorsión e intrínsecos. El par MOT de 117092 pesa 594.119.279 bytes. Es la primera descarga recomendada. El primer tiempo completo con GSR suma 9.393.319.793 bytes antes de los derivados.
 
-La descarga anónima de las muestras devolvió HTTP 401. No se aceptaron condiciones en nombre del usuario. Con acceso aprobado en la ficha de Hugging Face y un token personal de lectura en la máquina local:
+La descarga anónima de las muestras devolvió HTTP 401. Posteriormente se habilitó el acceso con autorización y se [verificó el par MOT](SoccerTrack.md). Con acceso aprobado en la ficha de Hugging Face y un token personal de lectura en la máquina local:
 
 ```sh
 python -m pip install -U huggingface_hub

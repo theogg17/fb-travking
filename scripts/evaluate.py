@@ -12,7 +12,7 @@ from scripts.detect import digest, frames
 from scripts.geometry import calibrate, project
 
 
-def score(gt, pred):
+def matches(gt, pred):
     a = np.asarray(gt, float).reshape(-1, 4)
     b = np.asarray([p[:4] for p in pred], float).reshape(-1, 4)
     for boxes in (a, b):
@@ -26,8 +26,13 @@ def score(gt, pred):
     # Maximize valid matches first and total valid IoU second.
     weights = np.where(iou >= .5, 1 + min(len(a), len(b)) + iou, 0)
     i, j = linear_sum_assignment(weights, maximize=True)
-    tp = int((weights[i, j] > 0).sum())
-    return np.array([tp, len(b)-tp, len(a)-tp])
+    valid = weights[i, j] > 0
+    return i[valid], j[valid]
+
+
+def score(gt, pred):
+    tp = len(matches(gt, pred)[0])
+    return np.array([tp, len(pred)-tp, len(gt)-tp])
 
 
 def mot(path, base):

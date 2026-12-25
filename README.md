@@ -2,7 +2,7 @@
 
 Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
 
-**M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. No hay todavía inferencia sobre video ni resultados de precisión. La captura local y el acceso a material restringido siguen pendientes.
+**M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. La captura local sigue pendiente. Ver M1 para los resultados de inferencia.
 
 1. [Fuentes y adquisición](docs/fuentes.md) · decisión, comparación, licencias y descargas.
 2. [Arquitectura](docs/arquitectura.md) · componentes, contratos, alternativas y costos.
@@ -26,6 +26,6 @@ El primero de los scripts regenera `data/soccertrack-v1.2/assets.csv` desde meta
 
 ## M1 · Detección y geometría
 
-[Resultados, límites y comandos reproducibles](docs/M1.md). Primer ensayo realizado con un clip de cámara móvil, dos tamaños de RF-DETR y dos modos de inferencia. Validación panorámica en SoccerTrack pendiente de acceso. El mapa muestra personas proyectadas en el instante 14 s. Los números son locales a ese cuadro.
+[Resultados, límites y comandos reproducibles](docs/M1.md). Primer ensayo realizado con un clip de cámara móvil, dos tamaños de RF-DETR y dos modos de inferencia. [Segundo ensayo sobre SoccerTrack](docs/SoccerTrack.md) con 528 cajas de referencia en panorámica nocturna. El mapa siguiente corresponde al primer clip. El mapa muestra personas proyectadas en el instante 14 s. Los números son locales a ese cuadro.
 
 ![Mapa generado con RF-DETR Small](docs/map.png)
