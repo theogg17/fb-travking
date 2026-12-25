@@ -1,2 +1,25 @@
 # fb-travking
-detecting objects project
+
+Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
+
+**M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. No hay todavía inferencia sobre video ni resultados de precisión. La captura local y el acceso a material restringido siguen pendientes.
+
+1. [Fuentes y adquisición](docs/fuentes.md) · decisión, comparación, licencias y descargas.
+2. [Arquitectura](docs/arquitectura.md) · componentes, contratos, alternativas y costos.
+3. [Experimentos](docs/experimentos.md) · captura, anotación, evaluación ciega y etapas.
+4. [Inventario de 100 activos seleccionados](docs/assets.csv) · tamaños en bytes, partidos y particiones.
+5. [Auditoría real de Metrica](docs/metrica.json) · conteos y hashes de origen.
+
+## Reproducir M0
+
+Desde la raíz con Python 3.10+ (en Windows se puede usar `py`). Las pruebas unitarias son locales. Los otros dos comandos consultan fuentes externas.
+
+```sh
+python -m unittest discover -s tests -v
+python scripts/soccertrack.py
+python scripts/metrica.py
+```
+
+El primero de los scripts regenera `data/soccertrack-v1.2/assets.csv` desde metadatos públicos. El segundo descarga los CSV Home/Away del partido 1 de Metrica si faltan, luego imprime un resumen. Comparar los hashes con el informe antes de interpretar diferencias. Para otra versión, usar un directorio de trabajo limpio. No subir videos, tracks individuales, pesos ni credenciales. Los archivos de trabajo quedan fuera del control de versiones.
+
+**Primer experimento de M1** · MOT de 117092, con el modelo congelado y las cajas de referencia reservadas al evaluador. Es un ensayo de integración en train. La prueba externa será en canchas uruguayas desconocidas.
