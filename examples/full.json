@@ -1,0 +1,9 @@
+{
+  "pitch":[105,68],
+  "fit":[["Esquina lejana izquierda",-52.5,-34],["Esquina lejana derecha",52.5,-34],
+         ["Esquina cercana derecha",52.5,34],["Esquina cercana izquierda",-52.5,34],
+         ["Área izquierda ángulo interior lejano",-36,-20.16],["Área izquierda ángulo interior cercano",-36,20.16],
+         ["Área derecha ángulo interior lejano",36,-20.16],["Área derecha ángulo interior cercano",36,20.16]],
+  "check":[["Medio campo banda lejana",0,-34],["Medio campo banda cercana",0,34],
+           ["Punto penal izquierdo",-41.5,0],["Punto penal derecho",41.5,0]]
+}

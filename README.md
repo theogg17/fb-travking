@@ -23,3 +23,9 @@ python scripts/metrica.py
 El primero de los scripts regenera `data/soccertrack-v1.2/assets.csv` desde metadatos públicos. El segundo descarga los CSV Home/Away del partido 1 de Metrica si faltan, luego imprime un resumen. Comparar los hashes con el informe antes de interpretar diferencias. Para otra versión, usar un directorio de trabajo limpio. No subir videos, tracks individuales, pesos ni credenciales. Los archivos de trabajo quedan fuera del control de versiones.
 
 **Primer experimento de M1** · MOT de 117092, con el modelo congelado y las cajas de referencia reservadas al evaluador. Es un ensayo de integración en train. La prueba externa será en canchas uruguayas desconocidas.
+
+## M1 · Detección y geometría
+
+[Resultados, límites y comandos reproducibles](docs/M1.md). Primer ensayo realizado con un clip de cámara móvil, dos tamaños de RF-DETR y dos modos de inferencia. Validación panorámica en SoccerTrack pendiente de acceso. El mapa muestra personas proyectadas en el instante 14 s. Los números son locales a ese cuadro.
+
+![Mapa generado con RF-DETR Small](docs/map.png)

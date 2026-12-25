@@ -1,0 +1,10 @@
+# Tested on Python 3.12, Linux CPU. Install torch and torchvision first.
+torch==2.16.0
+torchvision==0.29.2
+av==19.1.0
+opencv-python-headless==5.1.0.95
+scipy==1.17.0
+numpy==2.3.5
+rfdetr==1.14.0
+matplotlib==3.10.8
+huggingface_hub==2.8.0

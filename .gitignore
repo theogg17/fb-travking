@@ -9,3 +9,6 @@ __pycache__/
 *.pt
 *.onnx
 *.parquet
+*.pth
+*.safetensors
+.cache/
