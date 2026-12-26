@@ -1,0 +1,89 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M2.2 · ¿Quién sale del cruce?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f1;color:#112d31;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:24px 18px 48px}header,section{border-radius:22px;padding:clamp(18px,4vw,38px);margin-bottom:18px;background:white}
+header{background:#102f33;color:white}h1,h2,p{margin:0 0 14px}h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.055em;line-height:1.08}
+h2{font-size:clamp(23px,3vw,32px);letter-spacing:-.035em;line-height:1.2}header p{color:#cce0df;max-width:72ch}
+small,.tag{font:700 12px/1.5 ui-monospace,monospace;color:#137163;letter-spacing:.09em;display:block;margin-bottom:12px}
+header small{color:#8be4b8}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.metrics div{border-top:1px solid #437075;padding-top:12px;font-size:14px}.metrics b{font-size:clamp(24px,4.1vw,42px);color:#9ae7b6;display:block;letter-spacing:-.03em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.split>div{min-width:0}
+video{width:100%;border-radius:14px;display:block;background:#10151c}.buttons{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}button{font:600 14px system-ui;border:1px solid #c1d3cf;border-radius:20px;background:white;color:#154844;padding:8px 13px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#155b51;color:white}
+.note{font-size:14px;color:#4c6567;margin:12px 0 0}.call{padding:14px;background:#ecf6f1;border-radius:12px}
+.crops{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:19px}
+figure{margin:0;flex:1;min-width:76px;text-align:center;background:#f1f4f3;border-radius:12px;padding:12px 4px}figure img{width:70px;border-radius:5px;display:block;margin:0 auto 8px}figcaption{font-size:13px;font-weight:600}
+.line{display:grid;grid-template-columns:minmax(96px,33%) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:13px 0}
+.line div{border-radius:8px;background:#e7edec}.line i{border-radius:8px;display:block;height:12px;background:#298575}.line strong{text-align:right;font-variant-numeric:tabular-nums}
+footer{color:#556b6d;font-size:13px;padding:0 10px}a{color:inherit}
+@media(max-width:740px){.split{grid-template-columns:1fr;gap:14px}.metrics div{font-size:12px}.line{font-size:13px;gap:6px}main{padding:10px}section,header{border-radius:16px}}
+</style><main>
+<header><small>FB-TRAVKING &nbsp; / &nbsp; M2.2 &nbsp; / &nbsp; SOCCERTRACK 117092</small>
+<h1>¿Quién sale del cruce?</h1>
+<p>Dos jugadores con la misma camiseta se superponen. Para volver a identificarlos, el sistema compara cómo se veían y hacia dónde se movían antes y después de encontrarse.</p>
+<div class="metrics"><div><b>34,07</b>IDF1 sobre 100<br>Antes 27,27</div><div><b>414</b>Cambios de ID<br>Antes 521</div><div><b>92,30 %</b>Cobertura<br>Antes 92,25 %</div></div></header>
+<section><div class="split"><div>
+<small>01 &nbsp; / &nbsp; UNA JUGADA REAL</small><h2>Seguí al 15 hacia la izquierda</h2>
+<p>Arriba, el algoritmo cambia los números al separarse los jugadores. Abajo, el 15 sigue corriendo hacia la izquierda y el 135 vuelve hacia la derecha.</p>
+<p class="call">El sistema espera a ver cómo salen del cruce. Si el movimiento y la apariencia coinciden en que se intercambiaron, corrige los dos recorridos.</p>
+<p class="note">Los números son IDs locales de esta corrida, independientes del dorsal. En esta comparación el color identifica el recorrido. Ampliá el video para ver el detalle.</p>
+</div><div>
+<video id="v" controls playsinline muted preload="auto" src="data:video/mp4;base64,__EXAMPLE__"></video>
+<div class="buttons"><button data-time="1.6">Antes</button><button data-time="6.5">Superposición</button><button data-time="12">Después</button></div>
+</div></div></section>
+<section><small>02 &nbsp; / &nbsp; DEL VIDEO A LA IDENTIDAD</small><h2>Qué observa el sistema</h2>
+<div class="split"><div><p><b>1. Detecta.</b> El detector busca personas una vez por segundo. Entre detecciones, sigue puntos del torso hacia adelante y atrás en los cuadros originales.</p>
+<p><b>2. Compara.</b> El color y el brillo ayudan a separar uniformes. Una representación visual del cuerpo permite comparar detalles entre compañeros.</p>
+<p><b>3. Decide.</b> Combina esas señales con la trayectoria. Mantiene memoria hasta cuatro segundos desde la última observación y permite dejar una persona sin identificar.</p></div>
+<div><div class="crops">
+<figure><img alt="Jugador azul" src="data:image/png;base64,__CROP9__"><figcaption>Azul</figcaption></figure>
+<figure><img alt="Jugador blanco" src="data:image/png;base64,__CROP1__"><figcaption>Blanco</figcaption></figure>
+<figure><img alt="Arquero de amarillo" src="data:image/png;base64,__CROP16__"><figcaption>Arquero</figcaption></figure>
+<figure><img alt="Arquero de rojo" src="data:image/png;base64,__CROP10__"><figcaption>Arquero</figcaption></figure>
+<figure><img alt="Persona de negro" src="data:image/png;base64,__CROP5__"><figcaption>Posible árbitro</figcaption></figure></div>
+<p class="note">Recortes reales del primer cuadro. En detecciones emparejadas, acertó el equipo en 4.432 de 4.600 observaciones de campo y el uniforme de arquero en 474 de 474. El arbitraje es provisional. Marcó a la persona de negro en 9 de 10 ejemplos elegidos a mano y señaló otros dos candidatos en esos instantes.</p></div></div></section>
+<section><small>03 &nbsp; / &nbsp; CUATRO MINUTOS SIN REINICIAR</small><h2>Encontrar al jugador y conservar su número</h2>
+<p>La cobertura mide si hay una caja bien ubicada. IDF1 exige además que la identidad se mantenga a lo largo de la secuencia. Cambiá la métrica para comparar los métodos.</p>
+<div id="metrics" class="buttons"><button data-key="idf1">IDF1</button><button data-key="coverage">Cobertura</button><button data-key="IDSW">Cambios de ID</button><button data-key="fp">Cajas sin pareja</button></div>
+<div id="chart"></div><p id="hint" class="note"></p>
+<p class="call">El método final conserva las dos identidades en 35 de 72 cruces de compañeros que se pudieron medir. Hubo 138 episodios de superposición entre compañeros. En 66 faltó al menos una correspondencia en los extremos, así que quedaron fuera de ese cálculo.</p>
+</section>
+<section><div class="split"><div><small>04 &nbsp; / &nbsp; FRECUENCIA</small><h2>¿Ayuda detectar más seguido?</h2>
+<p>Comparación sobre los mismos 30 segundos iniciales con la misma política de asociación, antes de revisar cruces. IDF1 sobre 100.</p>
+<div id="rate"></div><p class="note">El resultado de dos detecciones por segundo solo cubre ese tramo. La prueba de cuatro minutos usa una por segundo.</p>
+</div><div><small>05 &nbsp; / &nbsp; REIDENTIFICACIÓN</small><h2>Si solo vemos la ropa</h2>
+<p>Prueba aparte sin movimiento. El sistema elige a una persona entre unos ocho candidatos del mismo equipo, incluyendo al jugador buscado.</p>
+<div class="buttons"><button data-delay="25">1 segundo después</button><button data-delay="75">3 segundos después</button></div><div id="retrieve"></div><p class="note" id="pool"></p>
+</div></div></section>
+<section><small>06 &nbsp; / &nbsp; SIGUIENTE PRUEBA</small><h2>¿Alcanza para etiquetar una sola vez?</h2>
+<p>Todavía no. En cuatro minutos se crearon 368 IDs. Las cajas sin pareja aumentaron de 20.748 a 22.234. Algunas corresponden a personas fuera de las anotaciones. La mediana del mejor tramo seguido por jugador bajó de 35,20 a 33,24 segundos.</p>
+<p class="note">El próximo ensayo debe medir si unir tramos separados conserva las identidades sin aumentar las uniones incorrectas. Todas las cifras provienen de un único clip de desarrollo.</p></section>
+<footer>Fuente visual · <a href="https://huggingface.co/datasets/atomscott/soccertrack-v2">SoccerTrack v2</a> · AtomScott y colaboradores · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Recortes, brillo, seguimiento y cámara lenta.</footer></main>
+<script>
+const report=__REPORT__, R=report.results, $=id=>document.getElementById(id)
+const fmt=x=>x.toFixed(2).replace('.',',')
+function bars(id,items,max,integer=false){
+ $(id).innerHTML=items.map(([label,val])=>'<div class="line"><span>'+label+'</span><div><i style="width:'+100*val/max+'%"></i></div><strong>'+(integer?val:fmt(val))+'</strong></div>').join('')
+}
+function controls(key,fn){
+ const els=[...document.querySelectorAll('[data-'+key+']')]
+ for(const el of els)el.onclick=()=>{els.forEach(x=>x.setAttribute('aria-pressed',x===el));fn(el.dataset[key])}
+ els[0].click()
+}
+controls('key',key=>{
+ const names=[['M2.1','bidirectional_low'],['Color','m22-one-kit'],['Color y memoria','m22-one-guard_color'],['Con rasgos visuales','m22-one-guard'],['Con revisión final','m22-one-review']]
+ const values=names.map(([n,k])=>[n,key=='coverage'?100*R[k].tp/R[k].gt:key=='idf1'?100*R[k].idf1:key=='fp'?R[k].fp:R[k].trackeval.IDSW])
+ const counts=key=='IDSW'||key=='fp'
+ bars('chart',values,counts?Math.max(...values.map(x=>x[1])):100,counts)
+ $('hint').textContent=counts?'Menos es mejor. Conteos en 6.000 cuadros.':'Más es mejor. Escala de 0 a 100.'
+})
+bars('rate',[['Cada 2 s','half-guard-short'],['Cada 1 s','one-guard-short'],['Cada 0,5 s','double-guard']].map(([s,k])=>[s,100*R['m22-'+k].idf1]),100)
+controls('delay',d=>{
+ const a=report.retrieval[d]
+ bars('retrieve',[['Color',a.color],['Rasgos visuales',a.embedding],['Combinados',a.combined]].map(([s,n])=>[s,100*n/a.queries]),100)
+ $('pool').textContent='Porcentaje de aciertos en '+a.queries+' consultas con la persona visible en ambos instantes. Azar esperado '+fmt(a.chance*100)+' %.'
+})
+const v=$('v')
+for (const b of document.querySelectorAll('[data-time]'))b.onclick=()=>{v.pause();v.currentTime=Number(b.dataset.time)}
+</script></html>

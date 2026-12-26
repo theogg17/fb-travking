@@ -1,0 +1,1105 @@
+{
+  "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+  "retrieval": {
+    "25": {
+      "queries": 3106,
+      "color": 1234,
+      "embedding": 1061,
+      "combined": 1387,
+      "mean_pool": 8.07469414037347,
+      "chance": 0.12713935649383076
+    },
+    "75": {
+      "queries": 2962,
+      "color": 847,
+      "embedding": 734,
+      "combined": 953,
+      "mean_pool": 8.084064821066846,
+      "chance": 0.1269715336055636
+    }
+  },
+  "results": {
+    "bidirectional_low": {
+      "frames": 6000,
+      "tracks": 478,
+      "gt": 132000,
+      "pred": 142515,
+      "tp": 121767,
+      "fp": 20748,
+      "fn": 10233,
+      "idtp": 37425,
+      "idfp": 105090,
+      "idfn": 94575,
+      "idf1": 0.27266269602753945,
+      "fixed_box_idf1_ceiling": 0.8871427790831102,
+      "local_switches": 611,
+      "matched_returns": 1279,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.27266269602753945,
+        "IDSW": 521,
+        "Frag": 1159,
+        "HOTA": 0.29390026156269855,
+        "DetA": 0.6167254290635994,
+        "AssA": 0.14097855464438633
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 73,
+          "retained": 23,
+          "swapped": 8
+        },
+        "different": {
+          "events": 306,
+          "complete": 197,
+          "retained": 47,
+          "swapped": 16
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          910,
+          990,
+          543,
+          340,
+          905,
+          799,
+          726,
+          685,
+          1068,
+          1284,
+          738,
+          897,
+          863,
+          963,
+          747,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 35.2,
+        "matched_frames": 121767,
+        "runs": 1450,
+        "frames_in_runs_ge_10s": 74838
+      },
+      "kit": {},
+      "officials": {},
+      "predictions": "c343a1acc8f3bd27bbacf9152eccb11f5f5cc1be8d8e8feaba44e3d3ea11d548",
+      "decisions": []
+    },
+    "m22-one-geometry": {
+      "frames": 6000,
+      "tracks": 472,
+      "gt": 132000,
+      "pred": 144665,
+      "tp": 121931,
+      "fp": 22734,
+      "fn": 10069,
+      "idtp": 36643,
+      "idfp": 108022,
+      "idfn": 95357,
+      "idf1": 0.26489075235392984,
+      "fixed_box_idf1_ceiling": 0.8814342255073826,
+      "local_switches": 614,
+      "matched_returns": 1307,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.26489075235392984,
+        "IDSW": 524,
+        "Frag": 1193,
+        "HOTA": 0.29540545934572343,
+        "DetA": 0.6108587248001606,
+        "AssA": 0.14378181792125747
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 69,
+          "retained": 23,
+          "swapped": 4
+        },
+        "different": {
+          "events": 306,
+          "complete": 200,
+          "retained": 61,
+          "swapped": 15
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          910,
+          773,
+          527,
+          430,
+          849,
+          799,
+          789,
+          619,
+          1068,
+          1834,
+          738,
+          887,
+          863,
+          963,
+          768,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 32.96,
+        "matched_frames": 121931,
+        "runs": 1502,
+        "frames_in_runs_ge_10s": 76336
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 5,
+        "field": 4601,
+        "field_correct": 4230,
+        "field_unknown": 234,
+        "other_ref_at_audit": 3
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "B",
+        "220": "F"
+      },
+      "predictions": "62f771762d191b8fdf6af60b39ed86d332981627465a73e6ede976fd93a699e3",
+      "decisions": []
+    },
+    "m22-one-kit": {
+      "frames": 6000,
+      "tracks": 477,
+      "gt": 132000,
+      "pred": 144606,
+      "tp": 121937,
+      "fp": 22669,
+      "fn": 10063,
+      "idtp": 37762,
+      "idfp": 106844,
+      "idfn": 94238,
+      "idf1": 0.2730381842765522,
+      "fixed_box_idf1_ceiling": 0.8816656182440005,
+      "local_switches": 589,
+      "matched_returns": 1286,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.2730381842765522,
+        "IDSW": 474,
+        "Frag": 1160,
+        "HOTA": 0.3031817190287814,
+        "DetA": 0.6133275766692301,
+        "AssA": 0.1508110645766598
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 72,
+          "retained": 25,
+          "swapped": 5
+        },
+        "different": {
+          "events": 306,
+          "complete": 195,
+          "retained": 70,
+          "swapped": 7
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          430,
+          849,
+          799,
+          789,
+          833,
+          1068,
+          1834,
+          738,
+          887,
+          863,
+          963,
+          759,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 34.24,
+        "matched_frames": 121937,
+        "runs": 1474,
+        "frames_in_runs_ge_10s": 77532
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 3,
+        "field": 4598,
+        "field_correct": 4319,
+        "field_unknown": 167,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "B",
+        "220": "F"
+      },
+      "predictions": "615c8a2723a3ba2ca699c16a8aa7d81e777a16329940d6860866a7164be5f8df",
+      "decisions": []
+    },
+    "m22-one-visual": {
+      "frames": 6000,
+      "tracks": 448,
+      "gt": 132000,
+      "pred": 144731,
+      "tp": 122155,
+      "fp": 22576,
+      "fn": 9845,
+      "idtp": 37745,
+      "idfp": 106986,
+      "idfn": 94255,
+      "idf1": 0.27279198933260096,
+      "fixed_box_idf1_ceiling": 0.8828429052039707,
+      "local_switches": 560,
+      "matched_returns": 1278,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.27279198933260096,
+        "IDSW": 442,
+        "Frag": 1158,
+        "HOTA": 0.30620468776709275,
+        "DetA": 0.6148401827946871,
+        "AssA": 0.15346538262427342
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 73,
+          "retained": 28,
+          "swapped": 4
+        },
+        "different": {
+          "events": 306,
+          "complete": 200,
+          "retained": 78,
+          "swapped": 6
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          655,
+          849,
+          799,
+          789,
+          685,
+          1068,
+          1834,
+          738,
+          887,
+          845,
+          963,
+          759,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 33.88,
+        "matched_frames": 122155,
+        "runs": 1467,
+        "frames_in_runs_ge_10s": 77770
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 3,
+        "field": 4603,
+        "field_correct": 4335,
+        "field_unknown": 157,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "B",
+        "220": "F"
+      },
+      "predictions": "9cfd483d97610bbdf26085680f834121200d3f34485cf266e1cb810f0e41d167",
+      "decisions": []
+    },
+    "m22-one-memory": {
+      "frames": 6000,
+      "tracks": 333,
+      "gt": 132000,
+      "pred": 146506,
+      "tp": 122070,
+      "fp": 24436,
+      "fn": 9930,
+      "idtp": 41321,
+      "idfp": 105185,
+      "idfn": 90679,
+      "idf1": 0.29673328402260635,
+      "fixed_box_idf1_ceiling": 0.8766058899987792,
+      "local_switches": 580,
+      "matched_returns": 1293,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.29673328402260635,
+        "IDSW": 453,
+        "Frag": 1173,
+        "HOTA": 0.31697273432811524,
+        "DetA": 0.6073477516133479,
+        "AssA": 0.1662930274995237
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 72,
+          "retained": 29,
+          "swapped": 8
+        },
+        "different": {
+          "events": 306,
+          "complete": 199,
+          "retained": 94,
+          "swapped": 8
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          655,
+          849,
+          799,
+          789,
+          688,
+          1068,
+          1834,
+          738,
+          887,
+          845,
+          963,
+          759,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 33.88,
+        "matched_frames": 122070,
+        "runs": 1492,
+        "frames_in_runs_ge_10s": 77799
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 472,
+        "keeper_unknown": 2,
+        "players_as_ref": 3,
+        "field": 4605,
+        "field_correct": 4330,
+        "field_unknown": 153,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "?",
+        "220": "F"
+      },
+      "predictions": "386b6e48a5fa645f2f1405bbf58e06f8c77beac511fef8076398d418bccd0141",
+      "decisions": []
+    },
+    "m22-one-guard_color": {
+      "frames": 6000,
+      "tracks": 417,
+      "gt": 132000,
+      "pred": 143818,
+      "tp": 121593,
+      "fp": 22225,
+      "fn": 10407,
+      "idtp": 41739,
+      "idfp": 102079,
+      "idfn": 90261,
+      "idf1": 0.30265609931186505,
+      "fixed_box_idf1_ceiling": 0.8816900999934739,
+      "local_switches": 574,
+      "matched_returns": 1281,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.30265609931186505,
+        "IDSW": 441,
+        "Frag": 1155,
+        "HOTA": 0.3211355292339742,
+        "DetA": 0.6164405595074809,
+        "AssA": 0.16815646847172516
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 72,
+          "retained": 29,
+          "swapped": 6
+        },
+        "different": {
+          "events": 306,
+          "complete": 190,
+          "retained": 80,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          430,
+          760,
+          799,
+          783,
+          833,
+          1068,
+          1321,
+          738,
+          897,
+          863,
+          923,
+          759,
+          507,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 33.92,
+        "matched_frames": 121593,
+        "runs": 1480,
+        "frames_in_runs_ge_10s": 75576
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 2,
+        "field": 4598,
+        "field_correct": 4417,
+        "field_unknown": 93,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "?",
+        "220": "F"
+      },
+      "predictions": "dea6313dbfe76093c497d0a793cec71d611209486b2d41f75874d3b4207c2a1f",
+      "decisions": []
+    },
+    "m22-one-guard": {
+      "frames": 6000,
+      "tracks": 368,
+      "gt": 132000,
+      "pred": 144068,
+      "tp": 121861,
+      "fp": 22207,
+      "fn": 10139,
+      "idtp": 45792,
+      "idfp": 98276,
+      "idfn": 86208,
+      "idf1": 0.3317443528406045,
+      "fixed_box_idf1_ceiling": 0.8828332150049988,
+      "local_switches": 566,
+      "matched_returns": 1280,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.3317443528406045,
+        "IDSW": 414,
+        "Frag": 1156,
+        "HOTA": 0.33914526844355436,
+        "DetA": 0.6169754979814112,
+        "AssA": 0.18725310619029015
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 72,
+          "retained": 34,
+          "swapped": 5
+        },
+        "different": {
+          "events": 306,
+          "complete": 196,
+          "retained": 97,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          655,
+          760,
+          799,
+          776,
+          688,
+          1068,
+          1321,
+          738,
+          897,
+          863,
+          978,
+          759,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 33.24,
+        "matched_frames": 121861,
+        "runs": 1490,
+        "frames_in_runs_ge_10s": 77287
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 2,
+        "field": 4600,
+        "field_correct": 4432,
+        "field_unknown": 87,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "?",
+        "220": "F"
+      },
+      "predictions": "06b033d1871c022a9b1c63bb9c3ab0bbdeaa4358091893002aa3af0ea9940e48",
+      "decisions": []
+    },
+    "m22-one-review": {
+      "frames": 6000,
+      "tracks": 368,
+      "gt": 132000,
+      "pred": 144068,
+      "tp": 121834,
+      "fp": 22234,
+      "fn": 10166,
+      "idtp": 47027,
+      "idfp": 97041,
+      "idfn": 84973,
+      "idf1": 0.3406914238520944,
+      "fixed_box_idf1_ceiling": 0.882637611023371,
+      "local_switches": 566,
+      "matched_returns": 1281,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.3406914238520944,
+        "IDSW": 414,
+        "Frag": 1156,
+        "HOTA": 0.34306848306702775,
+        "DetA": 0.6164749890709904,
+        "AssA": 0.1917191871473467
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 72,
+          "retained": 35,
+          "swapped": 4
+        },
+        "different": {
+          "events": 306,
+          "complete": 195,
+          "retained": 98,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          2626,
+          895,
+          990,
+          527,
+          655,
+          760,
+          799,
+          776,
+          688,
+          1068,
+          1321,
+          738,
+          897,
+          863,
+          978,
+          759,
+          521,
+          700,
+          798,
+          1168,
+          987,
+          1478
+        ],
+        "median_peak_s": 33.24,
+        "matched_frames": 121834,
+        "runs": 1491,
+        "frames_in_runs_ge_10s": 77287
+      },
+      "kit": {
+        "keeper": 474,
+        "keeper_correct": 474,
+        "keeper_unknown": 0,
+        "players_as_ref": 2,
+        "field": 4600,
+        "field_correct": 4432,
+        "field_unknown": 87,
+        "other_ref_at_audit": 2
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "F",
+        "160": "F",
+        "180": "F",
+        "200": "?",
+        "220": "F"
+      },
+      "predictions": "ca8cecd77e7279ba619f923556a184cfc5389ee463ef3eaf62f0a81b8f15b2f5",
+      "decisions": [
+        {
+          "frame": 2250,
+          "ids": [
+            15,
+            135
+          ],
+          "contrast": -0.2876996099948883,
+          "gain": 2.4497895368622147
+        }
+      ]
+    },
+    "m22-half-guard": {
+      "frames": 6000,
+      "tracks": 335,
+      "gt": 132000,
+      "pred": 143119,
+      "tp": 114676,
+      "fp": 28443,
+      "fn": 17324,
+      "idtp": 37747,
+      "idfp": 105372,
+      "idfn": 94253,
+      "idf1": 0.2744048938822837,
+      "fixed_box_idf1_ceiling": 0.833646531137435,
+      "local_switches": 626,
+      "matched_returns": 1609,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.2744048938822837,
+        "IDSW": 494,
+        "Frag": 1520,
+        "HOTA": 0.2902171498249418,
+        "DetA": 0.559401959214421,
+        "AssA": 0.15142824728728801
+      },
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 48,
+          "retained": 21,
+          "swapped": 2
+        },
+        "different": {
+          "events": 306,
+          "complete": 117,
+          "retained": 47,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          1628,
+          875,
+          546,
+          556,
+          328,
+          898,
+          554,
+          741,
+          507,
+          1041,
+          1251,
+          1118,
+          754,
+          797,
+          1017,
+          740,
+          546,
+          828,
+          546,
+          1142,
+          1298,
+          1669
+        ],
+        "median_peak_s": 32.5,
+        "matched_frames": 114676,
+        "runs": 1817,
+        "frames_in_runs_ge_10s": 65032
+      },
+      "kit": {
+        "keeper": 236,
+        "keeper_correct": 236,
+        "keeper_unknown": 0,
+        "players_as_ref": 1,
+        "field": 2300,
+        "field_correct": 2157,
+        "field_unknown": 85,
+        "other_ref_at_audit": 1
+      },
+      "officials": {
+        "0": "F",
+        "20": "F",
+        "40": "F",
+        "60": "F",
+        "120": "F",
+        "140": "?",
+        "160": "F",
+        "180": "F",
+        "200": "B",
+        "220": "F"
+      },
+      "predictions": "0e67b2cf3602a3ec1a41e2911be184e2ac381745b9593b8c91a5c9fcd6223b72",
+      "decisions": []
+    },
+    "m22-half-guard-short": {
+      "frames": 750,
+      "tracks": 68,
+      "gt": 16500,
+      "pred": 17458,
+      "tp": 13788,
+      "fp": 3670,
+      "fn": 2712,
+      "idtp": 9975,
+      "idfp": 7483,
+      "idfn": 6525,
+      "idf1": 0.5874904293539077,
+      "fixed_box_idf1_ceiling": 0.812061958890394,
+      "local_switches": 96,
+      "matched_returns": 271,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.5874904293539077,
+        "IDSW": 73,
+        "Frag": 258,
+        "HOTA": 0.48258297760664515,
+        "DetA": 0.5380961721667588,
+        "AssA": 0.43387033187573626
+      },
+      "crossings": {
+        "same": {
+          "events": 21,
+          "complete": 9,
+          "retained": 4,
+          "swapped": 0
+        },
+        "different": {
+          "events": 35,
+          "complete": 13,
+          "retained": 6,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          317,
+          255,
+          364,
+          245,
+          71,
+          248,
+          124,
+          297,
+          338,
+          414,
+          283,
+          236,
+          441,
+          106,
+          309,
+          181,
+          189,
+          194,
+          83,
+          272,
+          534,
+          319
+        ],
+        "median_peak_s": 10.54,
+        "matched_frames": 13788,
+        "runs": 318,
+        "frames_in_runs_ge_10s": 4471
+      },
+      "kit": {
+        "keeper": 30,
+        "keeper_correct": 30,
+        "keeper_unknown": 0,
+        "players_as_ref": 0,
+        "field": 288,
+        "field_correct": 281,
+        "field_unknown": 4,
+        "other_ref_at_audit": 0
+      },
+      "officials": {
+        "0": "F",
+        "20": "F"
+      },
+      "predictions": "38e12f56804df0c94634a77bbd54c776922ef9c88519a16855bd5fb1088249fc",
+      "decisions": []
+    },
+    "m22-one-guard-short": {
+      "frames": 750,
+      "tracks": 77,
+      "gt": 16500,
+      "pred": 17733,
+      "tp": 14794,
+      "fp": 2939,
+      "fn": 1706,
+      "idtp": 11485,
+      "idfp": 6248,
+      "idfn": 5015,
+      "idf1": 0.6709899804282418,
+      "fixed_box_idf1_ceiling": 0.8643122133613764,
+      "local_switches": 80,
+      "matched_returns": 220,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.6709899804282418,
+        "IDSW": 61,
+        "Frag": 200,
+        "HOTA": 0.5493258465004326,
+        "DetA": 0.5967083717343048,
+        "AssA": 0.5068902786243029
+      },
+      "crossings": {
+        "same": {
+          "events": 21,
+          "complete": 13,
+          "retained": 7,
+          "swapped": 1
+        },
+        "different": {
+          "events": 35,
+          "complete": 21,
+          "retained": 7,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          615,
+          275,
+          395,
+          222,
+          83,
+          130,
+          108,
+          297,
+          304,
+          430,
+          750,
+          236,
+          452,
+          124,
+          281,
+          178,
+          389,
+          217,
+          109,
+          291,
+          534,
+          711
+        ],
+        "median_peak_s": 11.44,
+        "matched_frames": 14794,
+        "runs": 258,
+        "frames_in_runs_ge_10s": 6332
+      },
+      "kit": {
+        "keeper": 60,
+        "keeper_correct": 60,
+        "keeper_unknown": 0,
+        "players_as_ref": 0,
+        "field": 574,
+        "field_correct": 568,
+        "field_unknown": 2,
+        "other_ref_at_audit": 0
+      },
+      "officials": {
+        "0": "F",
+        "20": "F"
+      },
+      "predictions": "4a1a68f40f7ee51fec9ac74601570a1350d9199e86141bb4cc437d955c69fd52",
+      "decisions": []
+    },
+    "m22-double-guard": {
+      "frames": 750,
+      "tracks": 73,
+      "gt": 16500,
+      "pred": 17924,
+      "tp": 15500,
+      "fp": 2424,
+      "fn": 1000,
+      "idtp": 12194,
+      "idfp": 5730,
+      "idfn": 4306,
+      "idf1": 0.7084592145015106,
+      "fixed_box_idf1_ceiling": 0.9005345108064141,
+      "local_switches": 78,
+      "matched_returns": 204,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.7084592145015106,
+        "IDSW": 60,
+        "Frag": 187,
+        "HOTA": 0.5847978865425801,
+        "DetA": 0.6360952174654078,
+        "AssA": 0.5388982731773346
+      },
+      "crossings": {
+        "same": {
+          "events": 21,
+          "complete": 14,
+          "retained": 6,
+          "swapped": 2
+        },
+        "different": {
+          "events": 35,
+          "complete": 27,
+          "retained": 12,
+          "swapped": 0
+        }
+      },
+      "continuity": {
+        "longest_frames_by_player": [
+          618,
+          220,
+          345,
+          122,
+          144,
+          128,
+          142,
+          297,
+          316,
+          445,
+          750,
+          481,
+          201,
+          128,
+          467,
+          348,
+          384,
+          238,
+          125,
+          291,
+          531,
+          750
+        ],
+        "median_peak_s": 12.26,
+        "matched_frames": 15500,
+        "runs": 248,
+        "frames_in_runs_ge_10s": 6878
+      },
+      "kit": {
+        "keeper": 120,
+        "keeper_correct": 120,
+        "keeper_unknown": 0,
+        "players_as_ref": 0,
+        "field": 1149,
+        "field_correct": 1141,
+        "field_unknown": 0,
+        "other_ref_at_audit": 0
+      },
+      "officials": {
+        "0": "F",
+        "20": "F"
+      },
+      "predictions": "85aafe2733b6157d4fb542ac3d2632d5779dcf60b7776aa3fb3e1ec2c84b0451",
+      "decisions": []
+    }
+  }
+}
