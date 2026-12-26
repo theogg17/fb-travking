@@ -48,6 +48,7 @@ def main():
     p.add_argument('--start', type=int, default=0)
     p.add_argument('--step', type=int, default=250)
     p.add_argument('--stop', type=int)
+    p.add_argument('--seek117092', action='store_true')
     args = p.parse_args()
     cfg = profile(args.profile)
     if digest(args.video) != cfg['video_sha256'] or digest(args.weights) != WEIGHTS:
@@ -66,8 +67,13 @@ def main():
     temp = args.out/'frames.partial'
     count = 0
     from math import gcd
+    if args.seek117092:
+        from scripts.seek117092 import seek
+        decoded = seek(args.video,meta['video'],args.start,args.step,args.stop)
+    else:
+        decoded = frames(args.video,gcd(args.start,args.step),args.stop)
     with temp.open('w') as f:
-        for i,pts,base,ms,rgb in frames(args.video,gcd(args.start,args.step),args.stop):
+        for i,pts,base,ms,rgb in decoded:
             if i < args.start or (i-args.start) % args.step:
                 continue
             if list(rgb.shape[1::-1]) != cfg['wh']:
