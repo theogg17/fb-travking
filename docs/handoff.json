@@ -1,0 +1,64 @@
+{
+  "seq": {
+    "totals": {
+      "frames": 60,
+      "people": 1430,
+      "review": 50,
+      "projected": 1430,
+      "unstable": 0
+    },
+    "video": "a6e2d315b64a65bd659f3fd09c968bbc73563d122e6a9946c23175912d95ad44",
+    "weights": "749ff6071828aaffac63e204c4f4135ed3d6cdae4d702e086c360edc3b5768c8",
+    "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+    "calibration": "f72cd1e86cc566a868d17e118723a43daf6df1aa31a930902f63e1d4b6647712",
+    "input_hash": "4304624f130ac972bbe82a65f820bb136ef26c233caa4ed1270cc362830aea60",
+    "output_hash": "9a19c897ff6082061df163e4d86c156be2b204e1cbe24b8eed5bd49d045821d8",
+    "step": 1,
+    "start": 0,
+    "schema": "m1.1",
+    "physical_metrics": false,
+    "players": {
+      "tp": 1289,
+      "fp": 91,
+      "fn": 31,
+      "tp_with_xy": 1289
+    },
+    "all": {
+      "tp": 1297,
+      "fp": 133,
+      "fn": 23,
+      "tp_with_xy": 1297
+    }
+  },
+  "check": {
+    "totals": {
+      "frames": 24,
+      "people": 569,
+      "review": 37,
+      "projected": 559,
+      "unstable": 0
+    },
+    "video": "a6e2d315b64a65bd659f3fd09c968bbc73563d122e6a9946c23175912d95ad44",
+    "weights": "749ff6071828aaffac63e204c4f4135ed3d6cdae4d702e086c360edc3b5768c8",
+    "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+    "calibration": "f72cd1e86cc566a868d17e118723a43daf6df1aa31a930902f63e1d4b6647712",
+    "input_hash": "b40551608ca660e73e3a8fe643f840c3d2a2cbc63bc5a5051ccfa8e56c4fb006",
+    "output_hash": "01053980072bd71660c357cfc976c1ea1aa66c434c2d9cbafcec048000ba3942",
+    "step": 250,
+    "start": 125,
+    "schema": "m1.1",
+    "physical_metrics": false,
+    "players": {
+      "tp": 495,
+      "fp": 37,
+      "fn": 33,
+      "tp_with_xy": 494
+    },
+    "all": {
+      "tp": 504,
+      "fp": 65,
+      "fn": 24,
+      "tp_with_xy": 503
+    }
+  }
+}

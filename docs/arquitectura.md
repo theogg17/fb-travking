@@ -1,6 +1,6 @@
 # Arquitectura y decisiones M0
 
-Estado propuesto. Solo están implementados el inventario y la auditoría de Metrica. Alcance inicial: análisis offline de fútbol 11 con una toma panorámica fija por tiempo. Aceptar cámaras diferentes mediante perfiles y calibración por grabación. Posponer transmisiones con cortes y zoom. El procesamiento offline permite resolver identidades usando fotogramas anteriores y posteriores.
+El [contrato operativo M1](M1-M2.md) implementa detección y geometría estimada para 117092. La arquitectura restante es una propuesta. Alcance inicial: análisis offline de fútbol 11 con una toma panorámica fija por tiempo. Aceptar cámaras diferentes mediante perfiles y calibración por grabación. Posponer transmisiones con cortes y zoom. El procesamiento offline permite resolver identidades usando fotogramas anteriores y posteriores.
 
 ```mermaid
 flowchart TD
