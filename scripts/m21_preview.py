@@ -10,6 +10,7 @@ import numpy as np
 from scripts.handoff import VIDEO_HASH,digest
 from scripts.seek117092 import seek
 from scripts.m21_track import POLICIES
+from scripts.m22_cross import POLICY as CROSS
 
 LIGHT = (236,239,237)
 MUTED = (177,179,161)
@@ -70,7 +71,7 @@ def compose(rgb,row,idx,offset,policy):
                   (round((x+1040)*scale),round((y+344-352)*scale)),LIGHT,1)
     im[68:518] = top
     im[534:878,18:1058] = zoom
-    label(im,'M2.1   /   SEGUIMIENTO',26,44,.85,ACCENT,2)
+    label(im,'M2.2   /   CRUCES' if policy==CROSS else 'M2.1   /   SEGUIMIENTO',26,44,.85,ACCENT,2)
     label(im,f'117092    |    {idx:02d} / 04    |    {row["ms"]/1000:.2f} s    |    Cuadro {row["frame"]}',716,42,.7)
     label(im,'DETALLE   /   0.4x',1090,576,.8,ACCENT,2)
     label(im,policy,1090,616,.68)
@@ -87,7 +88,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument('video',type=Path)
     p.add_argument('root',type=Path)
-    p.add_argument('policy',choices=POLICIES)
+    p.add_argument('policy',choices=POLICIES+(CROSS,))
     p.add_argument('output',type=Path)
     a = p.parse_args()
     if a.output.exists() or digest(a.video)!=VIDEO_HASH:
