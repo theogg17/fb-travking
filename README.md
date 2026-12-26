@@ -2,7 +2,7 @@
 
 Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
 
-**M2 en desarrollo** · [Plan y primera comparación de identidad](docs/M2.md) · [Mediciones](docs/m2-start.json). Dos métodos automáticos sobre un bloque de estrés de 2,4 s. La revisión por clic y la validación larga siguen pendientes.
+**M2 en desarrollo** · [Plan de identidad](docs/M2.md) · [M2.1 y resultados](docs/M21.md) · [Cómo reproducir el visor](docs/M21-protocolo.md). Siete políticas en cuatro ventanas densas y cuatro métodos en una pasada experimental de cuatro minutos. En M2.2 se probará la apariencia para recuperar identidades.
 
 **M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. La captura local sigue pendiente. Ver M1 para los resultados de inferencia.
 

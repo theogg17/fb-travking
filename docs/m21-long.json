@@ -1,0 +1,209 @@
+{
+  "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+  "results": {
+    "forward": {
+      "frames": 6000,
+      "tracks": 469,
+      "gt": 132000,
+      "pred": 140414,
+      "tp": 116094,
+      "fp": 24320,
+      "fn": 15906,
+      "idtp": 34142,
+      "idfp": 106272,
+      "idfn": 97858,
+      "idf1": 0.2506625944334726,
+      "fixed_box_idf1_ceiling": 0.8523350488594565,
+      "local_switches": 615,
+      "matched_returns": 2127,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.2506625944334726,
+        "IDSW": 556,
+        "Frag": 1986,
+        "HOTA": 0.2677165779164984,
+        "DetA": 0.5760055434671061,
+        "AssA": 0.12525935529789764
+      },
+      "sources": {
+        "observed": 5623,
+        "flow": 134791
+      },
+      "strata": {
+        "anchors": {
+          "tp": 5034,
+          "fp": 589,
+          "fn": 246,
+          "frames": 240
+        },
+        "between": {
+          "tp": 111060,
+          "fp": 23731,
+          "fn": 15660,
+          "frames": 5760
+        }
+      },
+      "schema": "m2.1-flow",
+      "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+      "interval": 25,
+      "policy": "forward",
+      "cache": "635328e80db986818e789aa5e9966cfddd532db87208c714f7361b3ce9099c4f",
+      "flow": "3c0755392b769aae36640c080c56335784351e6bd8cdd03bf06e453cc4deb942",
+      "predictions": "3876d922c0d4a32f2dd8effc4f913a9fc7ddd08d7e70f72687cb1be8269c0726"
+    },
+    "bidirectional": {
+      "frames": 6000,
+      "tracks": 509,
+      "gt": 132000,
+      "pred": 140465,
+      "tp": 121247,
+      "fp": 19218,
+      "fn": 10753,
+      "idtp": 35751,
+      "idfp": 104714,
+      "idfn": 96249,
+      "idf1": 0.26242636668929953,
+      "fixed_box_idf1_ceiling": 0.8900005505294258,
+      "local_switches": 622,
+      "matched_returns": 1284,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.26242636668929953,
+        "IDSW": 538,
+        "Frag": 1166,
+        "HOTA": 0.28593060421715905,
+        "DetA": 0.619380724957949,
+        "AssA": 0.13294124825020098
+      },
+      "sources": {
+        "observed": 5623,
+        "flow_both": 122736,
+        "flow": 12106
+      },
+      "strata": {
+        "anchors": {
+          "tp": 5034,
+          "fp": 589,
+          "fn": 246,
+          "frames": 240
+        },
+        "between": {
+          "tp": 116213,
+          "fp": 18629,
+          "fn": 10507,
+          "frames": 5760
+        }
+      },
+      "schema": "m2.1-flow",
+      "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+      "interval": 25,
+      "policy": "bidirectional",
+      "cache": "635328e80db986818e789aa5e9966cfddd532db87208c714f7361b3ce9099c4f",
+      "flow": "3c0755392b769aae36640c080c56335784351e6bd8cdd03bf06e453cc4deb942",
+      "predictions": "490b1c8a834184187c2733c73c4e9e8a3526bdf315eed1b809c8549a5ea359ed"
+    },
+    "bidirectional_low": {
+      "frames": 6000,
+      "tracks": 478,
+      "gt": 132000,
+      "pred": 142515,
+      "tp": 121767,
+      "fp": 20748,
+      "fn": 10233,
+      "idtp": 37425,
+      "idfp": 105090,
+      "idfn": 94575,
+      "idf1": 0.27266269602753945,
+      "fixed_box_idf1_ceiling": 0.8871427790831102,
+      "local_switches": 611,
+      "matched_returns": 1279,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.27266269602753945,
+        "IDSW": 521,
+        "Frag": 1159,
+        "HOTA": 0.29390026156269855,
+        "DetA": 0.6167254290635994,
+        "AssA": 0.14097855464438633
+      },
+      "sources": {
+        "observed": 5623,
+        "flow_both": 125448,
+        "flow": 11362,
+        "observed_low": 82
+      },
+      "strata": {
+        "anchors": {
+          "tp": 5060,
+          "fp": 645,
+          "fn": 220,
+          "frames": 240
+        },
+        "between": {
+          "tp": 116707,
+          "fp": 20103,
+          "fn": 10013,
+          "frames": 5760
+        }
+      },
+      "schema": "m2.1-flow",
+      "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+      "interval": 25,
+      "policy": "bidirectional_low",
+      "cache": "635328e80db986818e789aa5e9966cfddd532db87208c714f7361b3ce9099c4f",
+      "flow": "3c0755392b769aae36640c080c56335784351e6bd8cdd03bf06e453cc4deb942",
+      "predictions": "c343a1acc8f3bd27bbacf9152eccb11f5f5cc1be8d8e8feaba44e3d3ea11d548"
+    },
+    "kalman_flow": {
+      "frames": 6000,
+      "tracks": 528,
+      "gt": 132000,
+      "pred": 142314,
+      "tp": 116512,
+      "fp": 25802,
+      "fn": 15488,
+      "idtp": 35186,
+      "idfp": 107128,
+      "idfn": 96814,
+      "idf1": 0.25653812783889995,
+      "fixed_box_idf1_ceiling": 0.8494790641381774,
+      "local_switches": 655,
+      "matched_returns": 2151,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.25653812783889995,
+        "IDSW": 580,
+        "Frag": 2006,
+        "HOTA": 0.2705142196512066,
+        "DetA": 0.5752331566354006,
+        "AssA": 0.12805767651024666
+      },
+      "sources": {
+        "observed": 5623,
+        "flow": 136615,
+        "observed_low": 76
+      },
+      "strata": {
+        "anchors": {
+          "tp": 5061,
+          "fp": 638,
+          "fn": 219,
+          "frames": 240
+        },
+        "between": {
+          "tp": 111451,
+          "fp": 25164,
+          "fn": 15269,
+          "frames": 5760
+        }
+      },
+      "schema": "m2.1-flow",
+      "profile": "a29fff4ccebb56b45fa50efa53393c427c0f5541994db8fa3626de678a0437f0",
+      "interval": 25,
+      "policy": "kalman_flow",
+      "cache": "635328e80db986818e789aa5e9966cfddd532db87208c714f7361b3ce9099c4f",
+      "flow": "3c0755392b769aae36640c080c56335784351e6bd8cdd03bf06e453cc4deb942",
+      "predictions": "a2ab14b8497c5ac18c3a1606c2ecf642c201e96ed2b3a0174008c40cf7c2d20d"
+    }
+  }
+}
