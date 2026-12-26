@@ -26,6 +26,8 @@ El primero de los scripts regenera `data/soccertrack-v1.2/assets.csv` desde meta
 
 ## M1 · Detección y geometría
 
+**Configuración actual para SoccerTrack 117092** · [Resultados y ejecución](docs/Panorama.md) · [Perfil](profiles/117092.json) · [Laboratorio para otros videos](profiles/README.md). Detector Medium con nueve recortes y revisión separada de posibles árbitros. La comparación usa dos muestras del mismo partido. La validación externa y la calibración métrica panorámica siguen abiertas.
+
 [Resultados, límites y comandos reproducibles](docs/M1.md). Primer ensayo realizado con un clip de cámara móvil, dos tamaños de RF-DETR y dos modos de inferencia. [Segundo ensayo sobre SoccerTrack](docs/SoccerTrack.md) con 528 cajas de referencia en panorámica nocturna. El mapa siguiente corresponde al primer clip. El mapa muestra personas proyectadas en el instante 14 s. Los números son locales a ese cuadro.
 
 ![Mapa generado con RF-DETR Small](docs/map.png)
