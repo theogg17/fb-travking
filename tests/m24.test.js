@@ -54,3 +54,17 @@ test('manual boundaries limit replacements and swaps',()=>{
  add(1);add(2);assign(1,1);assign(1,2,3,true);send('swap',{t:1,b:2,f:1});
  assert.equal(at(1,3),2);assert.equal(at(2,3),1);
 });
+test('guided interval has exact bounds, conflict check and reversible progress',()=>{
+ const {add,send,at,save,engine,s}=fixture();
+ add(8);
+ const q={t:1,lo:0,hi:2,f:1,id:1};
+ send('range',q);
+ assert.equal(at(1,1),1);assert.equal(at(1,3),null);
+ assert.throws(()=>send('range',{...q,t:2}),/Conflicto/);
+ assert.throws(()=>send('range',{...q,hi:4}),/cortes/);
+ assert.throws(()=>send('range',{...q,hi:3}),/Intervalo/);
+ send('defer',{...q,t:2});assert.equal(s.state.marks['2/0/2'],-1);
+ send('undo');assert.equal(s.state.marks['2/0/2'],undefined);
+ send('undo');assert.equal(at(1,1),null);send('redo');
+ assert.deepEqual(engine.session(save()).state,s.state);
+});

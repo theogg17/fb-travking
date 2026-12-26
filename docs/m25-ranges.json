@@ -1,0 +1,1018 @@
+{
+  "m23_whole": {
+    "n": 361,
+    "priority": {
+      "22": {
+        "idtp": 57771,
+        "idf1": 0.41728032127933895,
+        "tracks": 379,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 60356,
+        "correct": 50349,
+        "nominal_recall": 0.3814318181818182,
+        "nominal_precision": 0.8342004108953542
+      },
+      "24": {
+        "idtp": 57771,
+        "idf1": 0.41728032127933895,
+        "tracks": 379,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 60356,
+        "correct": 50349,
+        "nominal_recall": 0.3814318181818182,
+        "nominal_precision": 0.8342004108953542
+      },
+      "27": {
+        "idtp": 61340,
+        "idf1": 0.44305923226661564,
+        "tracks": 377,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 66294,
+        "correct": 55108,
+        "nominal_recall": 0.41748484848484846,
+        "nominal_precision": 0.831266781307509
+      },
+      "32": {
+        "idtp": 62214,
+        "idf1": 0.4493721401407764,
+        "tracks": 376,
+        "blocked": 7,
+        "unresolved": 0,
+        "named": 71271,
+        "correct": 59345,
+        "nominal_recall": 0.44958333333333333,
+        "nominal_precision": 0.8326668630999986
+      },
+      "42": {
+        "idtp": 69957,
+        "idf1": 0.5052998811815395,
+        "tracks": 369,
+        "blocked": 8,
+        "unresolved": 1,
+        "named": 81959,
+        "correct": 68520,
+        "nominal_recall": 0.519090909090909,
+        "nominal_precision": 0.8360277699825522
+      },
+      "72": {
+        "idtp": 78451,
+        "idf1": 0.5666521002697793,
+        "tracks": 356,
+        "blocked": 22,
+        "unresolved": 3,
+        "named": 93533,
+        "correct": 78212,
+        "nominal_recall": 0.5925151515151516,
+        "nominal_precision": 0.8361968503095164
+      },
+      "122": {
+        "idtp": 80586,
+        "idf1": 0.5820732196191308,
+        "tracks": 346,
+        "blocked": 47,
+        "unresolved": 18,
+        "named": 96135,
+        "correct": 80335,
+        "nominal_recall": 0.6085984848484849,
+        "nominal_precision": 0.8356477869662454
+      },
+      "222": {
+        "idtp": 80694,
+        "idf1": 0.5828533043449997,
+        "tracks": 339,
+        "blocked": 56,
+        "unresolved": 102,
+        "named": 96311,
+        "correct": 80443,
+        "nominal_recall": 0.6094166666666667,
+        "nominal_precision": 0.8352420803438859
+      },
+      "361": {
+        "idtp": 80726,
+        "idf1": 0.5830844405600719,
+        "tracks": 334,
+        "blocked": 58,
+        "unresolved": 234,
+        "named": 96372,
+        "correct": 80474,
+        "nominal_recall": 0.6096515151515152,
+        "nominal_precision": 0.835035072427676
+      }
+    }
+  },
+  "m23_segment": {
+    "n": 398,
+    "priority": {
+      "22": {
+        "idtp": 51419,
+        "idf1": 0.3713997825874977,
+        "tracks": 385,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 54166,
+        "correct": 43635,
+        "nominal_recall": 0.3305681818181818,
+        "nominal_precision": 0.8055791455894842
+      },
+      "24": {
+        "idtp": 53365,
+        "idf1": 0.3854557536665788,
+        "tracks": 384,
+        "blocked": 4,
+        "unresolved": 0,
+        "named": 56129,
+        "correct": 45581,
+        "nominal_recall": 0.34531060606060604,
+        "nominal_precision": 0.8120757540665253
+      },
+      "27": {
+        "idtp": 54656,
+        "idf1": 0.3947806553433998,
+        "tracks": 384,
+        "blocked": 6,
+        "unresolved": 0,
+        "named": 57943,
+        "correct": 47254,
+        "nominal_recall": 0.35798484848484846,
+        "nominal_precision": 0.8155256027475277
+      },
+      "32": {
+        "idtp": 58634,
+        "idf1": 0.42351377607956864,
+        "tracks": 383,
+        "blocked": 7,
+        "unresolved": 0,
+        "named": 63920,
+        "correct": 52809,
+        "nominal_recall": 0.4000681818181818,
+        "nominal_precision": 0.8261733416770963
+      },
+      "42": {
+        "idtp": 63810,
+        "idf1": 0.4609000588675048,
+        "tracks": 379,
+        "blocked": 8,
+        "unresolved": 1,
+        "named": 74209,
+        "correct": 60945,
+        "nominal_recall": 0.4617045454545455,
+        "nominal_precision": 0.8212615720465173
+      },
+      "72": {
+        "idtp": 76473,
+        "idf1": 0.5523649929756259,
+        "tracks": 371,
+        "blocked": 18,
+        "unresolved": 3,
+        "named": 89994,
+        "correct": 75389,
+        "nominal_recall": 0.5711287878787878,
+        "nominal_precision": 0.8377114029824211
+      },
+      "122": {
+        "idtp": 82730,
+        "idf1": 0.5975593460289714,
+        "tracks": 355,
+        "blocked": 41,
+        "unresolved": 8,
+        "named": 96968,
+        "correct": 81624,
+        "nominal_recall": 0.6183636363636363,
+        "nominal_precision": 0.8417622308390397
+      },
+      "222": {
+        "idtp": 83183,
+        "idf1": 0.600831368073588,
+        "tracks": 347,
+        "blocked": 65,
+        "unresolved": 73,
+        "named": 97606,
+        "correct": 82089,
+        "nominal_recall": 0.6218863636363636,
+        "nominal_precision": 0.8410241173698338
+      },
+      "398": {
+        "idtp": 83238,
+        "idf1": 0.6012286334432434,
+        "tracks": 339,
+        "blocked": 69,
+        "unresolved": 237,
+        "named": 97705,
+        "correct": 82143,
+        "nominal_recall": 0.6222954545454545,
+        "nominal_precision": 0.8407246302645719
+      }
+    }
+  },
+  "m23_gap": {
+    "n": 588,
+    "priority": {
+      "22": {
+        "idtp": 56656,
+        "idf1": 0.4092266687854153,
+        "tracks": 388,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 42040,
+        "correct": 39850,
+        "nominal_recall": 0.3018939393939394,
+        "nominal_precision": 0.94790675547098
+      },
+      "24": {
+        "idtp": 58912,
+        "idf1": 0.4255217719480088,
+        "tracks": 387,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 44653,
+        "correct": 42104,
+        "nominal_recall": 0.31896969696969696,
+        "nominal_precision": 0.9429153696280205
+      },
+      "27": {
+        "idtp": 60248,
+        "idf1": 0.43517170892727514,
+        "tracks": 387,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 48454,
+        "correct": 45827,
+        "nominal_recall": 0.34717424242424244,
+        "nominal_precision": 0.9457836298344822
+      },
+      "32": {
+        "idtp": 60188,
+        "idf1": 0.43473832852401467,
+        "tracks": 389,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 53329,
+        "correct": 50495,
+        "nominal_recall": 0.3825378787878788,
+        "nominal_precision": 0.946858182227306
+      },
+      "42": {
+        "idtp": 62058,
+        "idf1": 0.4482453510922992,
+        "tracks": 390,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 61503,
+        "correct": 57856,
+        "nominal_recall": 0.4383030303030303,
+        "nominal_precision": 0.9407020795733542
+      },
+      "72": {
+        "idtp": 77286,
+        "idf1": 0.5582372974398052,
+        "tracks": 388,
+        "blocked": 10,
+        "unresolved": 0,
+        "named": 81304,
+        "correct": 76601,
+        "nominal_recall": 0.580310606060606,
+        "nominal_precision": 0.9421553675095936
+      },
+      "122": {
+        "idtp": 94019,
+        "idf1": 0.679099868902428,
+        "tracks": 381,
+        "blocked": 17,
+        "unresolved": 2,
+        "named": 99326,
+        "correct": 93762,
+        "nominal_recall": 0.7103181818181818,
+        "nominal_precision": 0.9439824416567666
+      },
+      "222": {
+        "idtp": 103356,
+        "idf1": 0.7465410826564775,
+        "tracks": 370,
+        "blocked": 46,
+        "unresolved": 10,
+        "named": 109813,
+        "correct": 102987,
+        "nominal_recall": 0.7802045454545454,
+        "nominal_precision": 0.9378397821751523
+      },
+      "588": {
+        "idtp": 104580,
+        "idf1": 0.7553820428829909,
+        "tracks": 347,
+        "blocked": 78,
+        "unresolved": 296,
+        "named": 111402,
+        "correct": 104211,
+        "nominal_recall": 0.7894772727272727,
+        "nominal_precision": 0.9354499919211504
+      }
+    },
+    "chronological": {
+      "22": {
+        "idtp": 53689,
+        "idf1": 0.3877960078441853,
+        "tracks": 388,
+        "blocked": 1,
+        "unresolved": 11,
+        "named": 1574,
+        "correct": 1441,
+        "nominal_recall": 0.010916666666666667,
+        "nominal_precision": 0.9155019059720457
+      },
+      "24": {
+        "idtp": 53689,
+        "idf1": 0.3877960078441853,
+        "tracks": 388,
+        "blocked": 2,
+        "unresolved": 11,
+        "named": 1899,
+        "correct": 1765,
+        "nominal_recall": 0.01337121212121212,
+        "nominal_precision": 0.9294365455502897
+      },
+      "27": {
+        "idtp": 53189,
+        "idf1": 0.3841845044836814,
+        "tracks": 389,
+        "blocked": 3,
+        "unresolved": 12,
+        "named": 2411,
+        "correct": 2261,
+        "nominal_recall": 0.01712878787878788,
+        "nominal_precision": 0.9377851513894649
+      },
+      "32": {
+        "idtp": 53189,
+        "idf1": 0.3841845044836814,
+        "tracks": 390,
+        "blocked": 3,
+        "unresolved": 16,
+        "named": 2761,
+        "correct": 2588,
+        "nominal_recall": 0.019606060606060606,
+        "nominal_precision": 0.9373415429192321
+      },
+      "42": {
+        "idtp": 53189,
+        "idf1": 0.3841845044836814,
+        "tracks": 389,
+        "blocked": 3,
+        "unresolved": 22,
+        "named": 4435,
+        "correct": 4166,
+        "nominal_recall": 0.03156060606060606,
+        "nominal_precision": 0.9393461104847801
+      },
+      "72": {
+        "idtp": 52850,
+        "idf1": 0.3817359052052598,
+        "tracks": 387,
+        "blocked": 5,
+        "unresolved": 30,
+        "named": 11154,
+        "correct": 10181,
+        "nominal_recall": 0.07712878787878788,
+        "nominal_precision": 0.9127667204590282
+      },
+      "122": {
+        "idtp": 52638,
+        "idf1": 0.38020462778040615,
+        "tracks": 383,
+        "blocked": 15,
+        "unresolved": 47,
+        "named": 17982,
+        "correct": 16612,
+        "nominal_recall": 0.12584848484848485,
+        "nominal_precision": 0.9238127015904793
+      },
+      "222": {
+        "idtp": 54327,
+        "idf1": 0.39240428613218825,
+        "tracks": 376,
+        "blocked": 23,
+        "unresolved": 99,
+        "named": 41710,
+        "correct": 38004,
+        "nominal_recall": 0.2879090909090909,
+        "nominal_precision": 0.9111484056581156
+      },
+      "588": {
+        "idtp": 94747,
+        "idf1": 0.6843582177953217,
+        "tracks": 335,
+        "blocked": 66,
+        "unresolved": 296,
+        "named": 100387,
+        "correct": 93961,
+        "nominal_recall": 0.7118257575757576,
+        "nominal_precision": 0.9359877274945959
+      }
+    },
+    "random": {
+      "22": {
+        "mean": 0.3825730516842246,
+        "low": 0.3730032900795614,
+        "high": 0.3877960078441853
+      },
+      "24": {
+        "mean": 0.3820631074097215,
+        "low": 0.3730032900795614,
+        "high": 0.38636585251342576
+      },
+      "27": {
+        "mean": 0.38122379402874035,
+        "low": 0.36810609152271817,
+        "high": 0.38636585251342576
+      },
+      "32": {
+        "mean": 0.38003416482179037,
+        "low": 0.36810609152271817,
+        "high": 0.3844734247525217
+      },
+      "42": {
+        "mean": 0.3785635606533932,
+        "low": 0.3691606505039853,
+        "high": 0.3844734247525217
+      },
+      "72": {
+        "mean": 0.37656856619705087,
+        "low": 0.36911008945693824,
+        "high": 0.39513458267272916
+      },
+      "122": {
+        "mean": 0.38233974856713604,
+        "low": 0.37116142336570446,
+        "high": 0.4013969294998429
+      },
+      "222": {
+        "mean": 0.41903045580783915,
+        "low": 0.3895728674975532,
+        "high": 0.4382198177635404
+      },
+      "588": {
+        "mean": 0.6676123990133372,
+        "low": 0.6292900145543585,
+        "high": 0.712650735121509
+      }
+    },
+    "verified": {
+      "22": {
+        "version": "1.3.0",
+        "IDF1": 0.4092266687854153,
+        "IDSW": 358,
+        "Frag": 984,
+        "HOTA": 0.4017690265646844,
+        "DetA": 0.650711464396311,
+        "AssA": 0.24882883613397921
+      },
+      "72": {
+        "version": "1.3.0",
+        "IDF1": 0.5582372974398052,
+        "IDSW": 378,
+        "Frag": 984,
+        "HOTA": 0.4753156207493546,
+        "DetA": 0.6502138452410637,
+        "AssA": 0.3483278448007232
+      },
+      "122": {
+        "version": "1.3.0",
+        "IDF1": 0.679099868902428,
+        "IDSW": 386,
+        "Frag": 984,
+        "HOTA": 0.542478968266432,
+        "DetA": 0.649826476068852,
+        "AssA": 0.4533924866699464
+      },
+      "222": {
+        "version": "1.3.0",
+        "IDF1": 0.7465410826564775,
+        "IDSW": 378,
+        "Frag": 984,
+        "HOTA": 0.5835390470222608,
+        "DetA": 0.6496116265347353,
+        "AssA": 0.5244342734963441
+      },
+      "588": {
+        "version": "1.3.0",
+        "IDF1": 0.7553820428829909,
+        "IDSW": 329,
+        "Frag": 984,
+        "HOTA": 0.5890176551889775,
+        "DetA": 0.6495453743420077,
+        "AssA": 0.5343260612324229
+      }
+    }
+  },
+  "m23_short": {
+    "n": 989,
+    "priority": {
+      "22": {
+        "idtp": 51096,
+        "idf1": 0.3690667514166122,
+        "tracks": 389,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 5500,
+        "correct": 5425,
+        "nominal_recall": 0.04109848484848485,
+        "nominal_precision": 0.9863636363636363
+      },
+      "24": {
+        "idtp": 51244,
+        "idf1": 0.37013575641132135,
+        "tracks": 389,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 6000,
+        "correct": 5925,
+        "nominal_recall": 0.044886363636363634,
+        "nominal_precision": 0.9875
+      },
+      "27": {
+        "idtp": 51106,
+        "idf1": 0.3691389814838223,
+        "tracks": 389,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 6750,
+        "correct": 6675,
+        "nominal_recall": 0.05056818181818182,
+        "nominal_precision": 0.9888888888888889
+      },
+      "32": {
+        "idtp": 50856,
+        "idf1": 0.3673332298035703,
+        "tracks": 391,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 8000,
+        "correct": 7896,
+        "nominal_recall": 0.05981818181818182,
+        "nominal_precision": 0.987
+      },
+      "42": {
+        "idtp": 51582,
+        "idf1": 0.37257713268302195,
+        "tracks": 392,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 10500,
+        "correct": 10388,
+        "nominal_recall": 0.0786969696969697,
+        "nominal_precision": 0.9893333333333333
+      },
+      "72": {
+        "idtp": 52610,
+        "idf1": 0.38000238359221794,
+        "tracks": 396,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 18000,
+        "correct": 17819,
+        "nominal_recall": 0.13499242424242425,
+        "nominal_precision": 0.9899444444444444
+      },
+      "122": {
+        "idtp": 50581,
+        "idf1": 0.3653469029552932,
+        "tracks": 401,
+        "blocked": 0,
+        "unresolved": 1,
+        "named": 30250,
+        "correct": 29899,
+        "nominal_recall": 0.22650757575757577,
+        "nominal_precision": 0.9883966942148761
+      },
+      "222": {
+        "idtp": 58928,
+        "idf1": 0.42563734005554493,
+        "tracks": 403,
+        "blocked": 1,
+        "unresolved": 2,
+        "named": 54750,
+        "correct": 53720,
+        "nominal_recall": 0.406969696969697,
+        "nominal_precision": 0.9811872146118722
+      },
+      "989": {
+        "idtp": 117904,
+        "idf1": 0.8516213844336982,
+        "tracks": 343,
+        "blocked": 66,
+        "unresolved": 304,
+        "named": 122303,
+        "correct": 117468,
+        "nominal_recall": 0.8899090909090909,
+        "nominal_precision": 0.960467036785688
+      }
+    }
+  },
+  "strong40_whole": {
+    "n": 198,
+    "priority": {
+      "22": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "blocked": 4,
+        "unresolved": 0,
+        "named": 82907,
+        "correct": 50721,
+        "nominal_recall": 0.38425,
+        "nominal_precision": 0.6117818760780152
+      },
+      "24": {
+        "idtp": 67426,
+        "idf1": 0.48701845117066883,
+        "tracks": 212,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 85157,
+        "correct": 52935,
+        "nominal_recall": 0.40102272727272725,
+        "nominal_precision": 0.6216165435607173
+      },
+      "27": {
+        "idtp": 67426,
+        "idf1": 0.48701845117066883,
+        "tracks": 212,
+        "blocked": 7,
+        "unresolved": 0,
+        "named": 86982,
+        "correct": 54752,
+        "nominal_recall": 0.41478787878787876,
+        "nominal_precision": 0.6294635671748178
+      },
+      "32": {
+        "idtp": 69930,
+        "idf1": 0.5051048600000723,
+        "tracks": 210,
+        "blocked": 9,
+        "unresolved": 0,
+        "named": 91531,
+        "correct": 58704,
+        "nominal_recall": 0.44472727272727275,
+        "nominal_precision": 0.6413564803181436
+      },
+      "42": {
+        "idtp": 72224,
+        "idf1": 0.521674437418064,
+        "tracks": 208,
+        "blocked": 16,
+        "unresolved": 0,
+        "named": 94815,
+        "correct": 61580,
+        "nominal_recall": 0.4665151515151515,
+        "nominal_precision": 0.6494752939935664
+      },
+      "72": {
+        "idtp": 73501,
+        "idf1": 0.5308982170007909,
+        "tracks": 200,
+        "blocked": 24,
+        "unresolved": 13,
+        "named": 97433,
+        "correct": 63499,
+        "nominal_recall": 0.4810530303030303,
+        "nominal_precision": 0.6517196432420227
+      },
+      "122": {
+        "idtp": 73501,
+        "idf1": 0.5308982170007909,
+        "tracks": 197,
+        "blocked": 27,
+        "unresolved": 57,
+        "named": 97612,
+        "correct": 63541,
+        "nominal_recall": 0.48137121212121214,
+        "nominal_precision": 0.6509548006392657
+      },
+      "198": {
+        "idtp": 73501,
+        "idf1": 0.5308982170007909,
+        "tracks": 197,
+        "blocked": 28,
+        "unresolved": 132,
+        "named": 97612,
+        "correct": 63541,
+        "nominal_recall": 0.48137121212121214,
+        "nominal_precision": 0.6509548006392657
+      }
+    }
+  },
+  "strong40_segment": {
+    "n": 430,
+    "priority": {
+      "22": {
+        "idtp": 57028,
+        "idf1": 0.4119136272856302,
+        "tracks": 228,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 52291,
+        "correct": 43635,
+        "nominal_recall": 0.3305681818181818,
+        "nominal_precision": 0.8344648218622708
+      },
+      "24": {
+        "idtp": 58974,
+        "idf1": 0.42596959836471127,
+        "tracks": 228,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 56079,
+        "correct": 47398,
+        "nominal_recall": 0.35907575757575755,
+        "nominal_precision": 0.845200520694021
+      },
+      "27": {
+        "idtp": 63654,
+        "idf1": 0.45977326981902755,
+        "tracks": 228,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 61380,
+        "correct": 52469,
+        "nominal_recall": 0.39749242424242426,
+        "nominal_precision": 0.8548224177256435
+      },
+      "32": {
+        "idtp": 66310,
+        "idf1": 0.47895757567002417,
+        "tracks": 228,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 65555,
+        "correct": 56582,
+        "nominal_recall": 0.4286515151515152,
+        "nominal_precision": 0.8631225688353291
+      },
+      "42": {
+        "idtp": 69798,
+        "idf1": 0.5041514231128992,
+        "tracks": 230,
+        "blocked": 7,
+        "unresolved": 1,
+        "named": 74269,
+        "correct": 63586,
+        "nominal_recall": 0.4817121212121212,
+        "nominal_precision": 0.8561580201699228
+      },
+      "72": {
+        "idtp": 80160,
+        "idf1": 0.5789962187559815,
+        "tracks": 229,
+        "blocked": 16,
+        "unresolved": 3,
+        "named": 90943,
+        "correct": 78908,
+        "nominal_recall": 0.5977878787878788,
+        "nominal_precision": 0.867664361193275
+      },
+      "122": {
+        "idtp": 87682,
+        "idf1": 0.6333276753114019,
+        "tracks": 229,
+        "blocked": 37,
+        "unresolved": 6,
+        "named": 99452,
+        "correct": 86580,
+        "nominal_recall": 0.6559090909090909,
+        "nominal_precision": 0.8705707275871777
+      },
+      "222": {
+        "idtp": 88839,
+        "idf1": 0.6416846940876079,
+        "tracks": 227,
+        "blocked": 65,
+        "unresolved": 60,
+        "named": 100818,
+        "correct": 87738,
+        "nominal_recall": 0.6646818181818182,
+        "nominal_precision": 0.8702612628697256
+      },
+      "430": {
+        "idtp": 88914,
+        "idf1": 0.6422264195916835,
+        "tracks": 225,
+        "blocked": 72,
+        "unresolved": 250,
+        "named": 100968,
+        "correct": 87812,
+        "nominal_recall": 0.6652424242424242,
+        "nominal_precision": 0.8697012914982964
+      }
+    }
+  },
+  "strong40_gap": {
+    "n": 592,
+    "priority": {
+      "22": {
+        "idtp": 64469,
+        "idf1": 0.4656600202966489,
+        "tracks": 227,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 42027,
+        "correct": 39850,
+        "nominal_recall": 0.3018939393939394,
+        "nominal_precision": 0.9481999666880815
+      },
+      "24": {
+        "idtp": 66725,
+        "idf1": 0.48195512345924235,
+        "tracks": 227,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 44640,
+        "correct": 42104,
+        "nominal_recall": 0.31896969696969696,
+        "nominal_precision": 0.9431899641577061
+      },
+      "27": {
+        "idtp": 68051,
+        "idf1": 0.49153283037129863,
+        "tracks": 228,
+        "blocked": 2,
+        "unresolved": 0,
+        "named": 48441,
+        "correct": 45827,
+        "nominal_recall": 0.34717424242424244,
+        "nominal_precision": 0.9460374476166883
+      },
+      "32": {
+        "idtp": 64732,
+        "idf1": 0.46755967106427393,
+        "tracks": 230,
+        "blocked": 3,
+        "unresolved": 0,
+        "named": 53316,
+        "correct": 50495,
+        "nominal_recall": 0.3825378787878788,
+        "nominal_precision": 0.9470890539425313
+      },
+      "42": {
+        "idtp": 63411,
+        "idf1": 0.45801807918582266,
+        "tracks": 233,
+        "blocked": 5,
+        "unresolved": 0,
+        "named": 61490,
+        "correct": 57856,
+        "nominal_recall": 0.4383030303030303,
+        "nominal_precision": 0.9409009595056107
+      },
+      "72": {
+        "idtp": 77553,
+        "idf1": 0.5601658402343144,
+        "tracks": 234,
+        "blocked": 10,
+        "unresolved": 0,
+        "named": 81291,
+        "correct": 76601,
+        "nominal_recall": 0.580310606060606,
+        "nominal_precision": 0.9423060363385861
+      },
+      "122": {
+        "idtp": 94019,
+        "idf1": 0.679099868902428,
+        "tracks": 233,
+        "blocked": 17,
+        "unresolved": 2,
+        "named": 99313,
+        "correct": 93762,
+        "nominal_recall": 0.7103181818181818,
+        "nominal_precision": 0.9441060082768621
+      },
+      "222": {
+        "idtp": 103302,
+        "idf1": 0.746151040293543,
+        "tracks": 225,
+        "blocked": 46,
+        "unresolved": 10,
+        "named": 109744,
+        "correct": 102933,
+        "nominal_recall": 0.7797954545454545,
+        "nominal_precision": 0.937937381542499
+      },
+      "592": {
+        "idtp": 104668,
+        "idf1": 0.7560176674744395,
+        "tracks": 223,
+        "blocked": 77,
+        "unresolved": 297,
+        "named": 111477,
+        "correct": 104299,
+        "nominal_recall": 0.7901439393939393,
+        "nominal_precision": 0.935610036150955
+      }
+    }
+  },
+  "strong40_short": {
+    "n": 993,
+    "priority": {
+      "22": {
+        "idtp": 62498,
+        "idf1": 0.4514234740495426,
+        "tracks": 221,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 5500,
+        "correct": 5425,
+        "nominal_recall": 0.04109848484848485,
+        "nominal_precision": 0.9863636363636363
+      },
+      "24": {
+        "idtp": 62248,
+        "idf1": 0.44961772236929065,
+        "tracks": 221,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 6000,
+        "correct": 5925,
+        "nominal_recall": 0.044886363636363634,
+        "nominal_precision": 0.9875
+      },
+      "27": {
+        "idtp": 62166,
+        "idf1": 0.449025435818168,
+        "tracks": 221,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 6750,
+        "correct": 6675,
+        "nominal_recall": 0.05056818181818182,
+        "nominal_precision": 0.9888888888888889
+      },
+      "32": {
+        "idtp": 61916,
+        "idf1": 0.4472196841379161,
+        "tracks": 223,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 8000,
+        "correct": 7896,
+        "nominal_recall": 0.05981818181818182,
+        "nominal_precision": 0.987
+      },
+      "42": {
+        "idtp": 62383,
+        "idf1": 0.4505928282766267,
+        "tracks": 224,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 10500,
+        "correct": 10388,
+        "nominal_recall": 0.0786969696969697,
+        "nominal_precision": 0.9893333333333333
+      },
+      "72": {
+        "idtp": 63201,
+        "idf1": 0.45650124777441103,
+        "tracks": 228,
+        "blocked": 0,
+        "unresolved": 0,
+        "named": 18000,
+        "correct": 17819,
+        "nominal_recall": 0.13499242424242425,
+        "nominal_precision": 0.9899444444444444
+      },
+      "122": {
+        "idtp": 60547,
+        "idf1": 0.4373313879368565,
+        "tracks": 233,
+        "blocked": 0,
+        "unresolved": 1,
+        "named": 30250,
+        "correct": 29899,
+        "nominal_recall": 0.22650757575757577,
+        "nominal_precision": 0.9883966942148761
+      },
+      "222": {
+        "idtp": 63156,
+        "idf1": 0.4561762124719657,
+        "tracks": 235,
+        "blocked": 1,
+        "unresolved": 2,
+        "named": 54750,
+        "correct": 53720,
+        "nominal_recall": 0.406969696969697,
+        "nominal_precision": 0.9811872146118722
+      },
+      "993": {
+        "idtp": 117904,
+        "idf1": 0.8516213844336982,
+        "tracks": 224,
+        "blocked": 66,
+        "unresolved": 305,
+        "named": 122303,
+        "correct": 117468,
+        "nominal_recall": 0.8899090909090909,
+        "nominal_precision": 0.960467036785688
+      }
+    }
+  }
+}

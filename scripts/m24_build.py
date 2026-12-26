@@ -23,7 +23,7 @@ def proxy(video, out):
                     '-g', '25', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out)], check=True)
 
 
-def build(source, video, out):
+def build(source, video, out, guided=False):
     if digest(source) != BASE:
         raise ValueError('Expected double / balanced 117092')
     info = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_streams',
@@ -48,8 +48,16 @@ def build(source, video, out):
     for frame in frames:
         for box in frame:
             box.extend(np.round(next(xy), 2).tolist())
-    payload = json.dumps(dict(base=BASE, frames=frames), separators=(',', ':'), allow_nan=False)
+    extra = {}
+    if guided:
+        from scripts.m25_plan import blocks, read
+        extra['tasks'] = blocks(read(source),'gap')
+    payload = json.dumps(dict(base=BASE, frames=frames, **extra), separators=(',', ':'), allow_nan=False)
     html = Path('templates/m24.html').read_text().replace('__ENGINE__', Path('scripts/m24.js').read_text())
+    if guided:
+        html = html.replace('M2.4','M2.5').replace('fb24-', 'fb25-').replace(
+            '117092-revision-', '117092-m25-').replace('<div class="grid">',Path(
+            'templates/m25_panel.html').read_text()+'<div class="grid">',1)
     html = html.replace('__DATA__', payload.replace('<', r'\u003c'))
     with out.open('x') as f:
         f.write(html.replace('__VIDEO__', base64.b64encode(video.read_bytes()).decode()))
@@ -60,7 +68,8 @@ if __name__ == '__main__':
     for name in ['source', 'video', 'out']:
         p.add_argument(name, type=Path)
     p.add_argument('--original', type=Path, help='Create a new proxy from the original')
+    p.add_argument('--guided', action='store_true')
     args = p.parse_args()
     if args.original:
         proxy(args.original, args.video)
-    build(args.source, args.video, args.out)
+    build(args.source, args.video, args.out, args.guided)

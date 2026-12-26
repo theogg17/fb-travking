@@ -1,0 +1,17 @@
+{
+  "video": "a6e2d315b64a65bd659f3fd09c968bbc73563d122e6a9946c23175912d95ad44",
+  "people": "2134fc5ca2f5927d07531f441786c588f0738ae782bbacbd02f78cbc2a716f71",
+  "clip": "117092",
+  "width": 3840,
+  "height": 1906,
+  "frames": 6000,
+  "time_base": "1/90000",
+  "first_pts": 0,
+  "pts_step": 3600,
+  "fps": 25,
+  "keys": [
+    "frame",
+    "pts"
+  ],
+  "ball_status": "not_processed"
+}

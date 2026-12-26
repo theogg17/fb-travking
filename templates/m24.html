@@ -60,24 +60,26 @@ function tick(){
 }
 for(const event of ['click','keydown','pointerdown','input','wheel']) document.addEventListener(event,()=>{tick();active=last;if(event==='click')clicks++},true);
 setInterval(tick,1000);
-function doc(){tick();return S.save({clicks,ms:Math.floor(ms),f})}
+let cursor=0;
+function doc(){tick();return S.save({clicks,ms:Math.floor(ms),f,...(D.tasks?{cursor}:{})})}
 function backup(){try{localStorage.setItem(key,JSON.stringify(doc()))}catch{message('Sin copia local. Guardá el JSON antes de cerrar.',true)}}
 function restore(data){
  const fresh=E.session(data);
- S=fresh;({clicks,ms}=S.stats);last=active=performance.now();selected=null;
+ cursor=D.tasks?.[fresh.stats.cursor]?fresh.stats.cursor:0;S=fresh;({clicks,ms}=S.stats);last=active=performance.now();selected=null;
  $('author').value=S.events.at(-1)?.author||'Analista';
  roster();seek(S.stats.f);dirty=false;message('Sesión recuperada · '+S.events.length+' acciones');
 }
-const words={add:'Ficha creada',sub:'Sustitución',swap:'Intercambio',split:'Corte',assign:'Asignación',undo:'Deshacer',redo:'Rehacer'};
+const words={defer:'Duda',range:'Tramo confirmado',add:'Ficha creada',sub:'Sustitución',swap:'Intercambio',split:'Corte',assign:'Asignación',undo:'Deshacer',redo:'Rehacer'};
 function act(c){
  video.pause();
  try{
   S.apply({...c,f,author:$('author').value.trim(),...doc().stats});
   dirty=true;roster();if(['add','sub'].includes(c.op)) $('player').value=Object.keys(state().people).at(-1);
-  draw();message(words[c.op]+' · cuadro '+f);backup();
+  draw();message(words[c.op]+' · cuadro '+f);backup();return true;
  }catch(e){message(e.message,true)}
 }
 function roster(){
+ if(D.tasks) refreshTasks();
  const before=$('player').value;
  $('player').replaceChildren(new Option('Elegir ficha…',''),...Object.entries(state().people).map(([k,p])=>new Option(label(p)+' · '+p.start+'–'+(p.end-1),k)));
  $('player').value=state().people[before]?before:'';
@@ -99,8 +101,21 @@ function pitch(g){
  for(const side of [1,-1]){const x=side===1?14:686;g.strokeRect(x,99,106*side,258);g.strokeRect(x,169,35*side,118)}
 }
 function point(r){return [14+6.4*r[7],10+6.4*r[8]]}
+let previewEnd=null;
+function detail(a){
+ const g=$('detail').getContext('2d');
+ g.fillStyle='#091216';g.fillRect(0,0,288,188);
+ if(!a||video.readyState<2||video.seeking){
+  g.fillStyle='#bad1db';g.font='16px system-ui';g.fillText('Sin vista del jugador',58,98);return;
+ }
+ const [,,,x,y,u,v]=a, w=Math.max(64,(v-y)*3.1);
+ const scale=288/w, left=144-scale*(x+u)/2,top=94-scale*(y+v)/2;
+ g.drawImage(video,left,top,1536*scale,492*scale);
+ g.strokeStyle='#ffdc64';g.lineWidth=2;g.strokeRect(left+x*scale-3,top+y*scale-3,(u-x)*scale+6,(v-y)*scale+6);
+}
 function draw(){
  const row=D.frames[f], a=row.find(r=>r[0]===selected), g=screenCtx;
+ if(D.tasks)detail(a);
  g.clearRect(0,0,1536,492);pitch(field);g.font='bold 15px system-ui';field.font='bold 16px system-ui';field.textAlign='center';
  let named=0;
  for(const r of [...row].sort((a,b)=>(a[0]===selected)-(b[0]===selected))){
@@ -145,19 +160,21 @@ for(const id of ['map','screen']) $(id).onclick=e=>{
  message(hits.length?'Hay varias personas. Elegí una en Edición.':'Sin detección en ese punto',true);
 };
 function seek(i){
+ previewEnd=null;
  video.pause();if(!Number.isInteger(i))return;
  f=Math.max(0,Math.min(end,i));video.currentTime=(f+.25)/25;
  $('candidates').replaceChildren();draw();
 }
 function toggle(){if(video.paused){$('candidates').replaceChildren();video.play().catch(e=>message(e.message,true))}else video.pause()}
 video.onplay=()=>{$('play').textContent='Pausar'};
-video.onpause=()=>{$('play').textContent='Reproducir';if(!video.seeking)f=Math.min(end,Math.floor(video.currentTime*25+.0001));draw()};
+video.onpause=()=>{previewEnd=null;$('play').textContent='Reproducir';if(!video.seeking)f=Math.min(end,Math.floor(video.currentTime*25+.0001));draw()};
 function sync(_,m){
  if(!video.paused&&!video.seeking){f=Math.min(end,Math.floor(25*m.mediaTime+.001));draw()}
+ if(previewEnd!==null && f>=previewEnd){video.pause();goTask(cursor)}
  video.requestVideoFrameCallback(sync);
 }
 if(video.requestVideoFrameCallback)video.requestVideoFrameCallback(sync);
-else video.ontimeupdate=()=>{if(!video.paused){f=Math.min(end,Math.floor(video.currentTime*25));draw()}};
+else video.ontimeupdate=()=>{if(!video.paused){f=Math.min(end,Math.floor(video.currentTime*25));draw();if(previewEnd!==null && f>=previewEnd){video.pause();goTask(cursor)}}};
 $('seek').oninput=e=>seek(+e.target.value);$('frame').onchange=e=>{seek(+e.target.value);e.target.value=f};
 $('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1);$('play').onclick=toggle;
 $('speed').onchange=e=>video.playbackRate=+e.target.value;$('all').onchange=draw;
@@ -211,6 +228,56 @@ $('open').onchange=async e=>{
  }catch(err){message('No se abrió la sesión. '+err.message,true)}
 };
 window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+function taskKey(q){return [q.t,q.lo,q.hi].join('/')}
+function taskStatus(q){
+ const id=state().marks[taskKey(q)];
+ if(id===-1)return -1;
+ if(id && state().tracks[q.t].some(([l,h,x])=>l<=q.lo && h>=q.hi && x===id))return id;
+ return 0;
+}
+function refreshTasks(){
+ const tasks=D.tasks, q=tasks[cursor], id=taskStatus(q);
+ $('taskCount').textContent=tasks.filter(q=>taskStatus(q)>0).length+' confirmados · '+tasks.filter(q=>taskStatus(q)<0).length+' dudas';
+ $('task').textContent=(cursor+1)+' / '+tasks.length+'  ·  T'+q.t+'  ·  '+stamp(q.lo)+' – '+stamp(q.hi-1)+'  ·  '+(id>0?label(state().people[id]):id<0?'Duda':'Por revisar');
+}
+function goTask(i){
+ cursor=Math.min(D.tasks.length-1,Math.max(0,i));
+ const q=D.tasks[cursor];
+ seek(q.f);choose(q.t);refreshTasks();
+ const box=D.frames[q.f].find(r=>r[0]===q.t);
+ $('player').value='';
+ $('pan').scrollLeft=box[3]*$('screen').clientWidth/1536-$('pan').clientWidth/2;
+ message('Revisá T'+q.t+' y elegí la ficha en Plantel. Podés dejar una duda.');
+ backup();
+}
+if(D.tasks){
+ video.addEventListener('seeked',draw);
+ $('around').onclick=()=>{
+  const q=D.tasks[cursor];selected=q.t;
+  const start=Math.max(0,Math.min(end-75,q.f-37));
+  seek(start);
+  const playPreview=()=>{previewEnd=start+74;video.play().catch(e=>message(e.message,true))};
+  if(video.seeking)video.addEventListener('seeked',playPreview,{once:true});else playPreview();
+ };
+ $('firstTask').onclick=()=>goTask(cursor);
+ $('earlier').onclick=()=>goTask(cursor-1);
+ $('later').onclick=()=>goTask(cursor+1);
+ $('doubt').onclick=()=>{
+  const i=D.tasks.findIndex((q,j)=>j>cursor && taskStatus(q)<0);
+  const j=i<0?D.tasks.findIndex(q=>taskStatus(q)<0):i;
+  if(j<0)return message('Sin dudas registradas');goTask(j);
+ };
+ $('bounds').onclick=()=>{const q=D.tasks[cursor];seek(f===q.lo?q.hi-1:q.lo);choose(q.t)};
+ for(const op of ['range','defer'])$(op).onclick=()=>{
+  const {lo,hi,t}=D.tasks[cursor];
+  if(selected!==t || f<lo || f>=hi || !D.frames[f].some(r=>r[0]===t))
+    return message('Primero pulsá Ver caso para volver a la selección correcta.',true);
+  if(act({op,t,lo,hi,id:+$('player').value})){
+    if(cursor<D.tasks.length-1)goTask(cursor+1);
+    else message('Fin de la lista. Guardá la sesión.');
+  }
+ };
+}
 roster();draw();
 try{const old=localStorage.getItem(key);if(old)restore(JSON.parse(old))}catch{message('Copia local no disponible. Usá Guardar sesión.',true)}
 </script></html>

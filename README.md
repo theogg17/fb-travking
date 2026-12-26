@@ -8,6 +8,8 @@ Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de u
 
 [M2.4 · Editor de identidades](docs/M24.md) · Selección por clic, mapa sincronizado, revisión por cuadro, plantel y exportación reproducible. Pendiente medir intervención humana en partidos completos.
 
+[M2.5 · Diagnóstico y revisión guiada](docs/M25.md) · Desarrollo en 117092. Simulación reproducible y reloj para M3. Aceptación humana y externa pendiente.
+
 **M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. La captura local sigue pendiente. Ver M1 para los resultados de inferencia.
 
 1. [Fuentes y adquisición](docs/fuentes.md) · decisión, comparación, licencias y descargas.

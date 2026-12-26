@@ -1,0 +1,860 @@
+{
+  "base": "cdca46ff34a7019ae736250d20407bbdea29146505d8a895a2e208a715ba6b2c",
+  "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+  "selected": "strong40",
+  "variants": {
+    "m23": {
+      "idtp": 53689,
+      "idf1": 0.3877960078441853,
+      "tracks": 381
+    },
+    "local": {
+      "idtp": 47373,
+      "idf1": 0.3421754973943003,
+      "tracks": 549
+    },
+    "motion": {
+      "idtp": 51212,
+      "idf1": 0.3699046201962491,
+      "tracks": 388
+    },
+    "kit": {
+      "idtp": 51906,
+      "idf1": 0.3749173868606285,
+      "tracks": 400
+    },
+    "extended": {
+      "idtp": 51617,
+      "idf1": 0.37282993791825725,
+      "tracks": 285
+    },
+    "gaps": {
+      "idtp": 52888,
+      "idf1": 0.3820103794606581,
+      "tracks": 372
+    },
+    "flow": {
+      "idtp": 41097,
+      "idf1": 0.29684390721325565,
+      "tracks": 586
+    },
+    "light": {
+      "idtp": 47848,
+      "idf1": 0.345606425586779,
+      "tracks": 537
+    },
+    "appearance": {
+      "idtp": 52390,
+      "idf1": 0.37841332211359624,
+      "tracks": 485
+    },
+    "persist": {
+      "idtp": 58284,
+      "idf1": 0.42098572372721593,
+      "tracks": 350
+    },
+    "memory": {
+      "idtp": 56944,
+      "idf1": 0.4113068947210655,
+      "tracks": 375
+    },
+    "long": {
+      "idtp": 61599,
+      "idf1": 0.44492999100735664,
+      "tracks": 231
+    },
+    "sticky": {
+      "idtp": 64630,
+      "idf1": 0.46682292437873113,
+      "tracks": 224
+    },
+    "sticky40": {
+      "idtp": 61978,
+      "idf1": 0.44766751055461856,
+      "tracks": 232
+    },
+    "sticky75": {
+      "idtp": 61783,
+      "idf1": 0.4462590242440221,
+      "tracks": 232
+    },
+    "strong": {
+      "idtp": 64639,
+      "idf1": 0.4668879314392202,
+      "tracks": 210
+    },
+    "strong40": {
+      "idtp": 65212,
+      "idf1": 0.47102671429035764,
+      "tracks": 213
+    },
+    "strong75": {
+      "idtp": 65212,
+      "idf1": 0.47102671429035764,
+      "tracks": 214
+    },
+    "quality": {
+      "idtp": 56646,
+      "idf1": 0.4091544387182052,
+      "tracks": 562
+    },
+    "clean": {
+      "idtp": 58737,
+      "idf1": 0.42425774577183245,
+      "tracks": 794
+    },
+    "select": {
+      "idtp": 56626,
+      "idf1": 0.40900997858378507,
+      "tracks": 1111
+    },
+    "trust": {
+      "idtp": 58538,
+      "idf1": 0.4228203674343519,
+      "tracks": 547
+    },
+    "deep": {
+      "idtp": 59015,
+      "idf1": 0.4262657416402726,
+      "tracks": 642
+    },
+    "continuity": {
+      "idtp": 59114,
+      "idf1": 0.42698081930565235,
+      "tracks": 154
+    },
+    "visual": {
+      "idtp": 55260,
+      "idf1": 0.3991433514028885,
+      "tracks": 171
+    },
+    "consistent": {
+      "idtp": 61211,
+      "idf1": 0.4421274643996056,
+      "tracks": 168
+    },
+    "consistent40": {
+      "idtp": 61567,
+      "idf1": 0.4446988547922844,
+      "tracks": 187
+    },
+    "consistent75": {
+      "idtp": 60921,
+      "idf1": 0.44003279245051335,
+      "tracks": 190
+    },
+    "direct": {
+      "idtp": 47469,
+      "idf1": 0.3428689060395171,
+      "tracks": 107
+    },
+    "short": {
+      "idtp": 61120,
+      "idf1": 0.44147017078799394,
+      "tracks": 237
+    },
+    "path": {
+      "idtp": 49861,
+      "idf1": 0.36014633811616764,
+      "tracks": 110
+    },
+    "color": {
+      "idtp": 56651,
+      "idf1": 0.4091905537518103,
+      "tracks": 124
+    }
+  },
+  "verified": {
+    "m23": {
+      "frames": 6000,
+      "tracks": 381,
+      "gt": 132000,
+      "pred": 144893,
+      "tp": 125617,
+      "fp": 19276,
+      "fn": 6383,
+      "idtp": 53689,
+      "idfp": 91204,
+      "idfn": 78311,
+      "idf1": 0.3877960078441853,
+      "fixed_box_idf1_ceiling": 0.907332435272831,
+      "local_switches": 480,
+      "matched_returns": 1127,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.3877960078441853,
+        "IDSW": 351,
+        "Frag": 984,
+        "HOTA": 0.3895440651147579,
+        "DetA": 0.6504305330345357,
+        "AssA": 0.23393686188223797
+      }
+    },
+    "strong40": {
+      "frames": 6000,
+      "tracks": 213,
+      "gt": 132000,
+      "pred": 144893,
+      "tp": 125617,
+      "fp": 19276,
+      "fn": 6383,
+      "idtp": 65212,
+      "idfp": 79681,
+      "idfn": 66788,
+      "idf1": 0.47102671429035764,
+      "fixed_box_idf1_ceiling": 0.907332435272831,
+      "local_switches": 454,
+      "matched_returns": 1127,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.47102671429035764,
+        "IDSW": 317,
+        "Frag": 984,
+        "HOTA": 0.4252226928581222,
+        "DetA": 0.6477377066823751,
+        "AssA": 0.2796588881615845
+      }
+    },
+    "sticky40": {
+      "frames": 6000,
+      "tracks": 232,
+      "gt": 132000,
+      "pred": 144893,
+      "tp": 125617,
+      "fp": 19276,
+      "fn": 6383,
+      "idtp": 61978,
+      "idfp": 82915,
+      "idfn": 70022,
+      "idf1": 0.44766751055461856,
+      "fixed_box_idf1_ceiling": 0.907332435272831,
+      "local_switches": 443,
+      "matched_returns": 1127,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.44766751055461856,
+        "IDSW": 307,
+        "Frag": 984,
+        "HOTA": 0.411522456757468,
+        "DetA": 0.6501134341073008,
+        "AssA": 0.26107523655214737
+      }
+    },
+    "strong": {
+      "frames": 6000,
+      "tracks": 210,
+      "gt": 132000,
+      "pred": 144893,
+      "tp": 125617,
+      "fp": 19276,
+      "fn": 6383,
+      "idtp": 64639,
+      "idfp": 80254,
+      "idfn": 67361,
+      "idf1": 0.4668879314392202,
+      "fixed_box_idf1_ceiling": 0.907332435272831,
+      "local_switches": 491,
+      "matched_returns": 1127,
+      "trackeval": {
+        "version": "1.3.0",
+        "IDF1": 0.4668879314392202,
+        "IDSW": 354,
+        "Frag": 984,
+        "HOTA": 0.4242081346464648,
+        "DetA": 0.647177793666191,
+        "AssA": 0.27855853422349436
+      }
+    }
+  },
+  "diagnostic": {
+    "m23": {
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 88,
+          "retained": 55,
+          "swapped": 5
+        },
+        "different": {
+          "events": 306,
+          "complete": 243,
+          "retained": 159,
+          "swapped": 0
+        }
+      },
+      "transitions": {
+        "different": 283,
+        "same": 112,
+        "keeper": 10
+      },
+      "minority": 19115,
+      "matched_tracks": 137,
+      "mixed": 63,
+      "players": {
+        "1": {
+          "matched": 5851,
+          "tracks": 5,
+          "longest_total": 2935
+        },
+        "2": {
+          "matched": 5818,
+          "tracks": 12,
+          "longest_total": 2761
+        },
+        "3": {
+          "matched": 5696,
+          "tracks": 14,
+          "longest_total": 2102
+        },
+        "4": {
+          "matched": 5532,
+          "tracks": 15,
+          "longest_total": 1759
+        },
+        "5": {
+          "matched": 5369,
+          "tracks": 34,
+          "longest_total": 1048
+        },
+        "6": {
+          "matched": 5720,
+          "tracks": 13,
+          "longest_total": 2269
+        },
+        "7": {
+          "matched": 5681,
+          "tracks": 15,
+          "longest_total": 2261
+        },
+        "8": {
+          "matched": 5805,
+          "tracks": 15,
+          "longest_total": 1939
+        },
+        "9": {
+          "matched": 5734,
+          "tracks": 11,
+          "longest_total": 2522
+        },
+        "10": {
+          "matched": 5689,
+          "tracks": 13,
+          "longest_total": 1817
+        },
+        "11": {
+          "matched": 5902,
+          "tracks": 9,
+          "longest_total": 1457
+        },
+        "12": {
+          "matched": 5688,
+          "tracks": 11,
+          "longest_total": 2570
+        },
+        "13": {
+          "matched": 5850,
+          "tracks": 14,
+          "longest_total": 3784
+        },
+        "14": {
+          "matched": 5508,
+          "tracks": 20,
+          "longest_total": 1530
+        },
+        "15": {
+          "matched": 5727,
+          "tracks": 7,
+          "longest_total": 5369
+        },
+        "16": {
+          "matched": 5640,
+          "tracks": 12,
+          "longest_total": 1668
+        },
+        "17": {
+          "matched": 5610,
+          "tracks": 15,
+          "longest_total": 1571
+        },
+        "18": {
+          "matched": 5630,
+          "tracks": 18,
+          "longest_total": 2695
+        },
+        "19": {
+          "matched": 5620,
+          "tracks": 13,
+          "longest_total": 2017
+        },
+        "20": {
+          "matched": 5790,
+          "tracks": 7,
+          "longest_total": 2981
+        },
+        "21": {
+          "matched": 5805,
+          "tracks": 10,
+          "longest_total": 2134
+        },
+        "22": {
+          "matched": 5952,
+          "tracks": 4,
+          "longest_total": 5019
+        }
+      }
+    },
+    "strong40": {
+      "crossings": {
+        "same": {
+          "events": 138,
+          "complete": 88,
+          "retained": 58,
+          "swapped": 7
+        },
+        "different": {
+          "events": 306,
+          "complete": 243,
+          "retained": 176,
+          "swapped": 0
+        }
+      },
+      "transitions": {
+        "different": 292,
+        "same": 118,
+        "keeper": 12
+      },
+      "minority": 31955,
+      "matched_tracks": 73,
+      "mixed": 47,
+      "players": {
+        "1": {
+          "matched": 5851,
+          "tracks": 4,
+          "longest_total": 2935
+        },
+        "2": {
+          "matched": 5818,
+          "tracks": 12,
+          "longest_total": 2761
+        },
+        "3": {
+          "matched": 5696,
+          "tracks": 10,
+          "longest_total": 2653
+        },
+        "4": {
+          "matched": 5532,
+          "tracks": 9,
+          "longest_total": 4381
+        },
+        "5": {
+          "matched": 5369,
+          "tracks": 22,
+          "longest_total": 1887
+        },
+        "6": {
+          "matched": 5720,
+          "tracks": 13,
+          "longest_total": 2154
+        },
+        "7": {
+          "matched": 5681,
+          "tracks": 11,
+          "longest_total": 2267
+        },
+        "8": {
+          "matched": 5805,
+          "tracks": 10,
+          "longest_total": 3613
+        },
+        "9": {
+          "matched": 5734,
+          "tracks": 9,
+          "longest_total": 2400
+        },
+        "10": {
+          "matched": 5689,
+          "tracks": 11,
+          "longest_total": 1817
+        },
+        "11": {
+          "matched": 5902,
+          "tracks": 7,
+          "longest_total": 1457
+        },
+        "12": {
+          "matched": 5688,
+          "tracks": 9,
+          "longest_total": 2580
+        },
+        "13": {
+          "matched": 5850,
+          "tracks": 11,
+          "longest_total": 4893
+        },
+        "14": {
+          "matched": 5508,
+          "tracks": 17,
+          "longest_total": 2518
+        },
+        "15": {
+          "matched": 5727,
+          "tracks": 6,
+          "longest_total": 5401
+        },
+        "16": {
+          "matched": 5640,
+          "tracks": 12,
+          "longest_total": 1668
+        },
+        "17": {
+          "matched": 5610,
+          "tracks": 11,
+          "longest_total": 2491
+        },
+        "18": {
+          "matched": 5630,
+          "tracks": 12,
+          "longest_total": 3597
+        },
+        "19": {
+          "matched": 5620,
+          "tracks": 11,
+          "longest_total": 2647
+        },
+        "20": {
+          "matched": 5790,
+          "tracks": 5,
+          "longest_total": 3824
+        },
+        "21": {
+          "matched": 5805,
+          "tracks": 8,
+          "longest_total": 2134
+        },
+        "22": {
+          "matched": 5952,
+          "tracks": 2,
+          "longest_total": 5951
+        }
+      }
+    }
+  },
+  "unpaired_roles": {
+    "referee_candidate": 7455,
+    "player": 6796,
+    "goalkeeper": 310,
+    "unknown": 4715
+  },
+  "initial": 22,
+  "queries": 571,
+  "simulation": {
+    "priority": {
+      "0": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 1
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "2": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 2,
+          "blocked": 1
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "5": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 4,
+          "blocked": 2
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "10": {
+        "idtp": 65259,
+        "idf1": 0.471366195606245,
+        "tracks": 211,
+        "actions": {
+          "changed": 23,
+          "unresolved": 5,
+          "blocked": 3,
+          "confirmed": 1
+        },
+        "named": 70765,
+        "correct": 36241,
+        "nominal_recall": 0.2745530303030303,
+        "nominal_precision": 0.5121317035257542
+      },
+      "20": {
+        "idtp": 65259,
+        "idf1": 0.471366195606245,
+        "tracks": 212,
+        "actions": {
+          "changed": 24,
+          "unresolved": 8,
+          "blocked": 6,
+          "confirmed": 4
+        },
+        "named": 70765,
+        "correct": 37540,
+        "nominal_recall": 0.2843939393939394,
+        "nominal_precision": 0.5304882357097436
+      },
+      "50": {
+        "idtp": 66790,
+        "idf1": 0.4824246188961079,
+        "tracks": 211,
+        "actions": {
+          "changed": 27,
+          "unresolved": 14,
+          "blocked": 21,
+          "confirmed": 10
+        },
+        "named": 81704,
+        "correct": 39236,
+        "nominal_recall": 0.29724242424242425,
+        "nominal_precision": 0.4802212865955155
+      },
+      "100": {
+        "idtp": 70007,
+        "idf1": 0.5056610315175898,
+        "tracks": 209,
+        "actions": {
+          "changed": 35,
+          "unresolved": 20,
+          "blocked": 43,
+          "confirmed": 24
+        },
+        "named": 93325,
+        "correct": 49950,
+        "nominal_recall": 0.3784090909090909,
+        "nominal_precision": 0.5352263594963836
+      },
+      "200": {
+        "idtp": 71817,
+        "idf1": 0.5187346736826138,
+        "tracks": 208,
+        "actions": {
+          "changed": 46,
+          "unresolved": 50,
+          "blocked": 80,
+          "confirmed": 46
+        },
+        "named": 102677,
+        "correct": 59576,
+        "nominal_recall": 0.4513333333333333,
+        "nominal_precision": 0.5802273147832523
+      },
+      "571": {
+        "idtp": 72855,
+        "idf1": 0.52623215465902,
+        "tracks": 206,
+        "actions": {
+          "changed": 62,
+          "unresolved": 327,
+          "blocked": 139,
+          "confirmed": 65
+        },
+        "named": 105486,
+        "correct": 62855,
+        "nominal_recall": 0.47617424242424244,
+        "nominal_precision": 0.5958610621314677
+      }
+    },
+    "time": {
+      "0": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 1
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "2": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 3
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "5": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 5,
+          "confirmed": 1
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "10": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 213,
+        "actions": {
+          "changed": 21,
+          "unresolved": 9,
+          "confirmed": 1,
+          "blocked": 1
+        },
+        "named": 62701,
+        "correct": 34339,
+        "nominal_recall": 0.26014393939393937,
+        "nominal_precision": 0.5476627167030829
+      },
+      "20": {
+        "idtp": 65212,
+        "idf1": 0.47102671429035764,
+        "tracks": 214,
+        "actions": {
+          "changed": 22,
+          "unresolved": 15,
+          "confirmed": 3,
+          "blocked": 2
+        },
+        "named": 67601,
+        "correct": 34800,
+        "nominal_recall": 0.2636363636363636,
+        "nominal_precision": 0.5147852842413574
+      },
+      "50": {
+        "idtp": 65215,
+        "idf1": 0.4710483833105207,
+        "tracks": 214,
+        "actions": {
+          "changed": 26,
+          "unresolved": 32,
+          "confirmed": 9,
+          "blocked": 5
+        },
+        "named": 68659,
+        "correct": 36045,
+        "nominal_recall": 0.2730681818181818,
+        "nominal_precision": 0.5249857993853683
+      },
+      "100": {
+        "idtp": 65215,
+        "idf1": 0.4710483833105207,
+        "tracks": 214,
+        "actions": {
+          "changed": 28,
+          "unresolved": 48,
+          "confirmed": 21,
+          "blocked": 25
+        },
+        "named": 73694,
+        "correct": 38182,
+        "nominal_recall": 0.28925757575757577,
+        "nominal_precision": 0.5181154503758786
+      },
+      "200": {
+        "idtp": 65977,
+        "idf1": 0.4765523144319286,
+        "tracks": 214,
+        "actions": {
+          "changed": 38,
+          "unresolved": 102,
+          "confirmed": 40,
+          "blocked": 42
+        },
+        "named": 87885,
+        "correct": 52335,
+        "nominal_recall": 0.39647727272727273,
+        "nominal_precision": 0.5954941116231439
+      },
+      "571": {
+        "idtp": 79760,
+        "idf1": 0.5761070160675784,
+        "tracks": 210,
+        "actions": {
+          "changed": 64,
+          "unresolved": 327,
+          "confirmed": 85,
+          "blocked": 117
+        },
+        "named": 106993,
+        "correct": 76393,
+        "nominal_recall": 0.5787348484848485,
+        "nominal_precision": 0.7139999813071883
+      }
+    }
+  },
+  "random": {
+    "0": {
+      "mean": 0.4710267142903576,
+      "low": 0.47102671429035764,
+      "high": 0.47102671429035764
+    },
+    "2": {
+      "mean": 0.4704170925231046,
+      "low": 0.4645765692884977,
+      "high": 0.471380641619687
+    },
+    "5": {
+      "mean": 0.469430429805015,
+      "low": 0.46438154810703053,
+      "high": 0.4786397633742998
+    },
+    "10": {
+      "mean": 0.47147092920369965,
+      "low": 0.45920987529478896,
+      "high": 0.48701845117066883
+    },
+    "20": {
+      "mean": 0.4705297714279523,
+      "low": 0.4580469712127067,
+      "high": 0.48701845117066883
+    },
+    "50": {
+      "mean": 0.47667221634349727,
+      "low": 0.4477975246755967,
+      "high": 0.497397911828757
+    },
+    "100": {
+      "mean": 0.48237405784906084,
+      "low": 0.4467501887010506,
+      "high": 0.5149209261339218
+    },
+    "200": {
+      "mean": 0.49595403278522754,
+      "low": 0.4423802696348409,
+      "high": 0.5383595829435919
+    }
+  }
+}

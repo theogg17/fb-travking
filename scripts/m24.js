@@ -14,7 +14,7 @@ function editor24(base, frames) {
       a.push(f);
     }
   });
-  const initial = {people:{}, tracks:{}};
+  const initial = {people:{}, tracks:{}, marks:{}};
   for (const [t,a] of times) initial.tracks[t]=[[a[0],a.at(-1)+1,null]];
   const part=(s,t,f)=>s.tracks[t]?.find(([l,h])=>l<=f && f<h);
   function validate(s) {
@@ -41,7 +41,7 @@ function editor24(base, frames) {
   }
   function change(old,c) {
     const {op,f,t,id,b}=c;
-    const s={people:{...old.people},tracks:{...old.tracks}};
+    const s={people:{...old.people},tracks:{...old.tracks},marks:{...old.marks}};
     const visible=k=>times.get(k)?.includes(f);
     const put=(k,next,cut)=>{
       const a=part(old,k,f), [l,h,prior]=a;
@@ -65,7 +65,23 @@ function editor24(base, frames) {
     } else {
       check(visible(t),'Elegí una trayectoria visible');
       const [l,h,x]=part(old,t,f);
-      if (op==='swap') {
+      if (op==='range'||op==='defer') {
+        const {lo,hi}=c;
+        check(valid(lo) && valid(hi,n) && lo<=f && f<hi && visible(t)
+          && times.get(t).includes(lo) && times.get(t).includes(hi-1),'Intervalo inválido');
+        const key=[t,lo,hi].join('/');
+        if (op==='defer') {
+          check(old.marks[key]!==-1,'Ya quedó pendiente');
+          s.marks[key]=-1;
+        } else {
+          check(valid(id) && old.people[id],'Elegí una ficha');
+          check(l<=lo && hi<=h,'Hay cortes manuales. Revisá en Edición para conservarlos');
+          check(old.marks[key]!==id || x!==id,'Ya está confirmado');
+          s.marks[key]=id;
+          s.tracks[t]=old.tracks[t].flatMap(r=>r[0]!==l?[r]:
+            [...(lo>l?[[l,lo,x]]:[]),[lo,hi,id],...(hi<h?[[hi,h,x]]:[])]);
+        }
+      } else if (op==='swap') {
         check(t!==b && visible(b),'Elegí otro jugador visible');
         const y=part(old,b,f)[2];
         check(x!==y,'Las dos trayectorias están sin identificar');
@@ -85,7 +101,7 @@ function editor24(base, frames) {
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   function transaction(s,c) {
     const next=change(s,c), delta=[];
-    for (const type of ['people','tracks']) {
+    for (const type of ['people','tracks','marks']) {
       for (const [k,v] of Object.entries(next[type])) {
         const prev=s[type][k]??null;
         if (prev!==v && !same(prev,v)) delta.push([type,k,prev,v]);
@@ -108,7 +124,7 @@ function editor24(base, frames) {
         delta=undo?entry.map(([type,k,x,y])=>[type,k,y,x]):entry;
       } else delta=transaction(state,c);
       if (replay) check(c.rev===events.length+1 && same(c.delta,delta),'Historial inconsistente');
-      const next={people:{...state.people},tracks:{...state.tracks}};
+      const next={people:{...state.people},tracks:{...state.tracks},marks:{...state.marks}};
       for (const [type,k,before,after] of delta) {
         check(same(next[type][k]??null,before));
         if (after===null) delete next[type][k]; else next[type][k]=after;

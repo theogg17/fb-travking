@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M2.5 · Laboratorio de identidad</title>
+<style>
+body{background:#edf2f2;margin:0;color:#12313a;font:16px/1.48 system-ui,sans-serif}main{margin:auto;max-width:970px;padding:24px}article,header{background:white;padding:22px;border-radius:18px;margin:12px 0}header{background:#10353c;color:white}h1,h2,p{margin:5px 0 11px}h1{font-size:clamp(25px,4vw,39px);line-height:1.2}h2{font-size:20px}small{color:#506b71}header small{color:#91ebd2}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.grid div{padding:13px;background:#eff6f6;border-radius:10px}strong{display:block;font-size:clamp(16px,3vw,29px);color:#096a58}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:8px 4px;border-bottom:1px solid #dbebeb;text-align:right}td:first-child,th:first-child{text-align:left}input{width:100%;accent-color:#008977}button{border:0;border-radius:7px;font:inherit;color:inherit;background:#e5efee;cursor:pointer;padding:6px 10px;margin-right:5px}button.active{background:#076155;color:white}svg{width:100%;display:block}#budget{color:#006e5e}footer{font-size:13px;color:#486166}@media(max-width:560px){main{padding:8px}article,header{padding:13px}.grid{grid-template-columns:1fr}table{font-size:13px}button{font-size:13px}}
+</style>
+<main>
+<header><small>FB / M2.5　 ·　117092　 ·　4 MINUTOS</small><h1>¿Cuánto aporta revisar una trayectoria?</h1>
+Resultados de desarrollo con 22 jugadores de referencia. Las decisiones asistidas son simulaciones. La evaluación humana queda abierta.</header>
+<article><h2>01　El sistema automático</h2>
+<table><tr><th>Indicador</th><th>M2.3</th><th>Experimental</th></tr>
+<tr><td>IDF1</td><td>38,78</td><td>47,10</td></tr>
+<tr><td>Cambios de identidad</td><td>351</td><td>317</td></tr>
+<tr><td>Fragmentaciones CLEAR</td><td>984</td><td>984</td></tr>
+<tr><td>Intercambios entre compañeros¹</td><td>5</td><td>7</td></tr>
+</table>
+<p>Conservamos M2.3 como base del editor. La variante experimental une más trayectorias, pero mezcla más observaciones de personas distintas dentro de un mismo ID.</p>
+<small>¹ De 88 cruces de compañeros con ambos jugadores localizados un segundo antes y después. Mismas 144.893 cajas en las dos versiones.</small></article>
+<article><h2>02　Elegí cuántos intervalos consultar</h2>
+<p>El simulador recibe la identidad de una sola caja por intervalo si tiene correspondencia. El resto del tramo hereda esa respuesta. Si hay conflicto simultáneo, la asignación se bloquea.</p>
+<div id="buttons"></div>
+<svg id="chart" viewBox="0 0 760 307" role="img" aria-label="IDF1 según cantidad de intervalos consultados"></svg>
+<label for="count"><b id="budget"></b> consultas simuladas</label><input type="range" min="0" max="8" id="count" value="6">
+<div class="grid"><div>IDF1 global<strong id="idf"></strong></div><div>Acierto entre asignadas<strong id="precision"></strong></div><div>Referencia bien identificada<strong id="recall"></strong></div></div>
+<p id="detail"></p><small>Las posiciones del eje horizontal son presupuestos discretos. Azar representa el promedio de diez órdenes. La cifra de consultas incluye intentos fallidos. Cada consulta puede necesitar varios clics.</small>
+</article>
+<article><h2>03　Qué falta para el piloto</h2>
+<p>Se emparejaron 125.617 de 132.000 observaciones de referencia. Aun con identidades perfectas, las cajas actuales limitan el IDF1 a 90,73. El objetivo es 90. Hay poco margen para errores.</p>
+<p>Las 19.276 cajas sin pareja incluyen 7.455 clasificadas como posibles árbitros. La referencia solo contiene jugadores. Hace falta evaluar los roles por separado.</p>
+<p>El tiempo de intervención, la precisión con nombres reales y los resultados de partidos nuevos siguen pendientes. La pelota todavía no se evaluó.</p></article>
+<footer>26/12/2026 · SoccerTrack v2 · AtomScott y colaboradores · CC BY 4.0 · Resultados derivados del clip de desarrollo. Escala de IDF1 de 0 a 100.</footer>
+</main>
+<script>
+const D=__DATA__,keys=Object.keys(D.priority), $=id=>document.getElementById(id);
+const names=['Prioridad','Cronológico','Azar'],colors=['#007d67','#a04123','#5966a8'];
+let method=0;
+const pct=v=>(v*100).toFixed(2).replace('.',',');
+const series=[D.priority,D.chronological,D.random],x=i=>52+84*i,y=v=>264-v*250;
+function render(){
+ const i=+$('count').value,n=keys[i],r=series[method][n];
+ $('buttons').replaceChildren(...names.map((s,j)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{method=j;render()};if(j===method)b.className='active';return b}));
+ let svg='';
+ for(let v of [0,.2,.4,.6,.8,.9]){
+  svg+='<path stroke="'+(v===.9?'#cd713b':'#d9e6e6')+'" stroke-dasharray="4 4" d="M48 '+y(v)+' H740"/><text x="12" y="'+(y(v)+5)+'">'+Math.round(100*v)+'</text>';
+ }
+ keys.forEach((n,j)=>svg+='<text text-anchor="middle" x="'+x(j)+'" y="291">'+n+'</text>');
+ for(let j of [0,1,2]){
+  const points=keys.map((n,k)=>x(k)+','+y(series[j][n].idf1??series[j][n].mean)).join(' ');
+  svg+='<polyline fill="none" stroke="'+colors[j]+'" stroke-width="'+(method===j?5:2)+'" opacity="'+(method===j?1:.45)+'" points="'+points+'"/>';
+ }
+ $('chart').innerHTML='<g font-family="system-ui" font-size="16" fill="#34505b">'+svg+'<circle cx="'+x(i)+'" cy="'+y(r.idf1??r.mean)+'" r="8" stroke="white" stroke-width="2" fill="'+colors[method]+'"/></g>';
+ $('budget').textContent=n;$('idf').textContent=pct(r.idf1??r.mean);
+ $('precision').textContent=method===2?'Sin resumir':pct(r.nominal_precision)+' %';
+ $('recall').textContent=method===2?'Sin resumir':pct(r.nominal_recall)+' %';
+ $('detail').textContent=method===2?'Rango de IDF1 observado de '+pct(r.low)+' a '+pct(r.high)+'.':(n-r.blocked-r.unresolved)+' intervalos asignados, '+r.blocked+' bloqueados y '+r.unresolved+' sin correspondencia. '+r.correct.toLocaleString('es-UY')+' observaciones correctas de '+r.named.toLocaleString('es-UY')+' asignadas.';
+}
+$('count').oninput=render;render();
+</script></html>
