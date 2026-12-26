@@ -1,0 +1,68 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelota · M3.5</title>
+<style>
+*{box-sizing:border-box}body{background:#0c161f;color:#f2f7fb;font:16px/1.45 system-ui;margin:0 auto;padding:3vw;max-width:1380px}
+small,a,b{color:#6ee7cd}small{letter-spacing:.16em;font-weight:bold}h1{font-size:clamp(25px,4vw,44px);margin:.2em 0}p,footer{color:#b4c6d7}
+section,nav,header{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+article{min-width:min(300px,100%);flex:1;background:#172735;border-radius:14px;overflow:hidden}h3,aside{margin:12px 16px;font-size:16px}
+nav{margin:18px 0}button,select{max-width:100%;border:1px solid #415565;background:#172735;color:white;font:inherit;padding:9px;border-radius:8px;cursor:pointer}button:hover,#play{background:#6ee7cd;color:#0c161f}
+input{accent-color:#6ee7cd}input[type=range]{flex:1;min-width:110px}canvas{width:100%;display:block}
+footer{border-top:1px solid #345063;padding-top:14px;font-size:14px}output{font-variant-numeric:tabular-nums}em{color:#ffd565;font-style:normal}
+</style>
+<small>FB-TRAVKING　 /　 SEGUIMIENTO DE PELOTA　 /　 M3.5</small>
+<h1>Una pelota, tres partidos</h1>
+<nav><select id="game" aria-label="Partido"><option value="117092">117092 · Desarrollo</option><option value="117093">117093 · Desarrollo</option><option value="132877">132877 · Validación</option></select>
+<select id="win" aria-label="Fragmento"></select><select id="method" aria-label="Perfil"><option value="1">M3.5 · Seleccionada</option><option value="2">Solo recuperación local</option><option value="3">Multiescala + local</option></select></nav>
+<p id="metrics"></p>
+<section><article><h3 id="base"></h3><canvas width="560" height="300"></canvas><aside></aside></article>
+<article><h3 id="name"></h3><canvas width="560" height="300"></canvas><aside></aside></article></section>
+<nav><button id="play">Reproducir</button><button id="prev" aria-label="Anterior">−1</button><input type="range" min="0" max="19" value="0" id="seek" aria-label="Cuadro"><button id="next" aria-label="Siguiente">+1</button><output></output><label><input type="checkbox" id="ref" checked>Referencia</label></nav>
+<p><b>□ Centro estimado</b>　 <em>○ Propuesta</em>　 ·　 Los símbolos están ampliados. Acierto si la distancia entre centros es de hasta un diámetro.</p>
+<p id="summary"></p>
+<footer>76 fragmentos en bucle al 20 % de velocidad. Entrenamiento visual en 118575 y 118576. El perfil seleccionado conserva M3.4 y agrega búsqueda local. En las panorámicas de 4096 px también usa propuestas multiescala. Solo se evalúan cuadros visibles. Referencias aproximadas sin revisión humana independiente. Se excluyen los cuadros inciertos. Recortes anotados de <a href="https://github.com/AtomScott/SoccerTrack-v2">SoccerTrack v2</a>, Atom Scott et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+<script>
+const data=__DATA__;
+const $=s=>document.querySelector(s), game=$('#game'), win=$('#win'), seek=$('#seek'), method=$('#method'), ref=$('#ref');
+const groups={reference:'Inicial',check:'Control',final:'Última',external:'Segunda cámara',holdout:'Validación'};
+const time=t=>Math.floor(t/1500)+':'+(t%1500/25).toFixed(2).padStart(5,'0');
+let timer,images=[];
+function hit([t,r,d,a],m){return !!(r&&a[m]&&Math.hypot(a[m][0]-r[0],a[m][1]-r[1])<=d)}
+function summary(){
+ const f=data.filter(v=>v[0]===game.value).flatMap(v=>v[3]).filter(v=>v[1]),m=+method.value;
+ const n=f.filter(v=>hit(v,m)).length,e=f.filter(v=>v[3][m]).length;
+ $('#metrics').textContent='Perfil de la derecha en todo el grupo   ·   '+f.length+' visibles   /   '+n+' aciertos   /   '+(e-n)+' errores   /   '+(f.length-e)+' sin propuesta';
+}
+function draw(){
+ const frames=data[+win.value][3], k=+seek.value, [t,r,d,a]=frames[k],im=images[k],m=+method.value;
+ $('#name').textContent=method.selectedOptions[0].text;
+ $('output').textContent=time(t)+' · cuadro '+t;
+ document.querySelectorAll('canvas').forEach((canvas,i)=>{
+ const ctx=canvas.getContext('2d'),j=i?m:0,p=a[j],off=p&&(p[0]<0||p[1]<0||p[0]>=560||p[1]>=300);
+ ctx.clearRect(0,0,560,300);
+ if(im.naturalWidth)ctx.drawImage(im,0,0);
+ ctx.lineWidth=2;
+ if(r&&ref.checked){ctx.strokeStyle='#6fffea';ctx.strokeRect(r[0]-14,r[1]-14,28,28)}
+ if(p&&!off){ctx.strokeStyle='#ffce40';ctx.beginPath();ctx.arc(...p,9,0,2*Math.PI);ctx.stroke()}
+ let state=!p?'Sin propuesta':off?'Fuera del recorte':'Propuesta';
+ if(r)state+=!p?' · omitida':(hit(frames[k],j)?' · acierto':' · error')+' · '+Math.hypot(p[0]-r[0],p[1]-r[1]).toFixed(1)+' px';
+ else state+=' · sin evaluar';
+ if(j===1&&p) state+=' · '+({m34:'base',multi:'multiescala',local:'local',stationary:'quieta'})[frames[k][5]]; document.querySelectorAll('aside')[i].textContent=state;
+ });
+ const n=frames.filter(f=>f[1]).length;
+ $('#summary').textContent=n?'En este fragmento, de '+n+' visibles, la base acierta '+frames.filter(f=>hit(f,0)).length+' y la variante elegida acierta '+frames.filter(f=>hit(f,m)).length+'.':'Fragmento sin referencias suficientemente claras.';
+}
+function stop(){clearInterval(timer);timer=null;$('#play').textContent='Reproducir'}
+function load(){stop();seek.value=0;let seq=data[+win.value][3];seek.max=seq.length-1;images=seq.map((f,i)=>{const im=new Image();im.onload=()=>{if(+seek.value===i)draw()};im.src='data:image/jpeg;base64,'+f[4];return im});draw()}
+function choose(){
+ win.replaceChildren();
+ data.forEach(([id,g,j,f],i)=>{if(id===game.value)win.add(new Option(groups[g]+' '+(j+1)+' · '+time(f[0][0])+' · '+f.filter(r=>r[1]).length+'/'+f.length+' visibles',i))});
+ $('#base').textContent='M3.4 · Base';
+ win.value=({'117092':'16','117093':'41','132877':'63'})[game.value];
+ summary();load();
+}
+function step(n){seek.value=(+seek.value+n+images.length)%images.length;draw()}
+game.onchange=choose;win.onchange=load;method.onchange=()=>{summary();draw()};ref.onchange=draw;seek.oninput=()=>{stop();draw()};
+$('#next').onclick=()=>{stop();step(1)};$('#prev').onclick=()=>{stop();step(-1)};
+$('#play').onclick=()=>{if(timer)return stop();timer=setInterval(()=>step(1),200);$('#play').textContent='Pausa'};
+choose();
+</script></html>

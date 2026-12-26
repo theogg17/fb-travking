@@ -2,6 +2,8 @@
 
 Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
 
+**M3.5 · Recuperación de pelota** · [Método y reproducción](docs/M35.md) · [Resultados](docs/m35-results.json) · [Diagnóstico por ventana](docs/m35-windows.csv). En desarrollo se recuperaron 28 y 34 cuadros adicionales. En 132877 se acertaron 11 de 99 visibles en una única jugada. Uso experimental para revisión.
+
 **M3.4 · Clasificador visual y trayectorias alternativas** · [Protocolo y reproducción](docs/M34.md) · [Resultados](docs/m34-results.json). Entrenamiento visual en 118575. En 117092 los errores bajaron de 100 a 21 sobre 488 cuadros visibles. En la validación de 117093 se localizaron 24 de 108. Uso experimental.
 
 **M3.2 y M3.3 · Seguimiento de pelota** · [Evaluación, decisión y reproducción](docs/M33.md). En 100 cuadros visibles de la última muestra del mismo partido, la variante conservadora acierta 20 frente a 17 de M3.1. Solo para revisión.
