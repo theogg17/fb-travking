@@ -1,0 +1,104 @@
+{
+  "reference_sha256": "7676621dbddd49c87324a0e0cf06aaedc7ca3cfa449718c96d2d3bf9e1398980",
+  "methods": {
+    "m31": {
+      "all": {
+        "visible": 126,
+        "uncertain": 74,
+        "negative": 0,
+        "hits": 76,
+        "wrong": 6,
+        "abstained_visible": 44,
+        "false_on_negative": 0,
+        "precision": 0.9268,
+        "recall": 0.6032,
+        "f1": 0.7308,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 19,
+        "recovered_runs": 10,
+        "median_recovery_ms": 80.0
+      },
+      "per_window": [
+        17,
+        1,
+        8,
+        0,
+        0,
+        14,
+        0,
+        7,
+        14,
+        15
+      ],
+      "proposals": 3003,
+      "sha256": "31bf761c3856329ba199fe3192ba6a55d5704776e8a50762768825b7531661c1"
+    },
+    "guard": {
+      "all": {
+        "visible": 126,
+        "uncertain": 74,
+        "negative": 0,
+        "hits": 86,
+        "wrong": 6,
+        "abstained_visible": 34,
+        "false_on_negative": 0,
+        "precision": 0.9348,
+        "recall": 0.6825,
+        "f1": 0.789,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 19,
+        "recovered_runs": 6,
+        "median_recovery_ms": 120.0
+      },
+      "per_window": [
+        17,
+        1,
+        8,
+        0,
+        0,
+        15,
+        0,
+        8,
+        17,
+        20
+      ],
+      "proposals": 3277,
+      "sha256": "6ee9aa304325401867d9828e16a60e7be93707cc0f21bc772fd831321d04b66f"
+    },
+    "refined12": {
+      "all": {
+        "visible": 126,
+        "uncertain": 74,
+        "negative": 0,
+        "hits": 78,
+        "wrong": 15,
+        "abstained_visible": 33,
+        "false_on_negative": 0,
+        "precision": 0.8387,
+        "recall": 0.619,
+        "f1": 0.7123,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 3,
+        "median_recovery_ms": 120.0
+      },
+      "per_window": [
+        17,
+        1,
+        0,
+        0,
+        0,
+        15,
+        0,
+        8,
+        17,
+        20
+      ],
+      "proposals": 3347,
+      "sha256": "e91b8e0e3a5adbe13eb96e675cefc68791035b2f2b24f062e04f8434ea57fa4c"
+    }
+  }
+}

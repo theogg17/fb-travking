@@ -1,0 +1,104 @@
+{
+  "reference_sha256": "dde1f4666f6bf59588c8107ab735fe0636292bd4c5c3f1ce3229987b50b43c6c",
+  "methods": {
+    "m31": {
+      "all": {
+        "visible": 100,
+        "uncertain": 100,
+        "negative": 0,
+        "hits": 17,
+        "wrong": 35,
+        "abstained_visible": 48,
+        "false_on_negative": 0,
+        "precision": 0.3269,
+        "recall": 0.17,
+        "f1": 0.2237,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 2,
+        "median_recovery_ms": 340.0
+      },
+      "per_window": [
+        2,
+        4,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1
+      ],
+      "proposals": 3003,
+      "sha256": "31bf761c3856329ba199fe3192ba6a55d5704776e8a50762768825b7531661c1"
+    },
+    "guard": {
+      "all": {
+        "visible": 100,
+        "uncertain": 100,
+        "negative": 0,
+        "hits": 20,
+        "wrong": 36,
+        "abstained_visible": 44,
+        "false_on_negative": 0,
+        "precision": 0.3571,
+        "recall": 0.2,
+        "f1": 0.2564,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 2,
+        "median_recovery_ms": 340.0
+      },
+      "per_window": [
+        5,
+        4,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1
+      ],
+      "proposals": 3277,
+      "sha256": "6ee9aa304325401867d9828e16a60e7be93707cc0f21bc772fd831321d04b66f"
+    },
+    "refined12": {
+      "all": {
+        "visible": 100,
+        "uncertain": 100,
+        "negative": 0,
+        "hits": 20,
+        "wrong": 30,
+        "abstained_visible": 50,
+        "false_on_negative": 0,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 2,
+        "median_recovery_ms": 340.0
+      },
+      "per_window": [
+        5,
+        4,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1
+      ],
+      "proposals": 3347,
+      "sha256": "e91b8e0e3a5adbe13eb96e675cefc68791035b2f2b24f062e04f8434ea57fa4c"
+    }
+  }
+}

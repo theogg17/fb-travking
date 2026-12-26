@@ -2,6 +2,8 @@
 
 Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
 
+**M3.2 y M3.3 · Seguimiento de pelota** · [Evaluación, decisión y reproducción](docs/M33.md). En 100 cuadros visibles de la última muestra del mismo partido, la variante conservadora acierta 20 frente a 17 de M3.1. Solo para revisión.
+
 **M3 en desarrollo · Pelota** · [Métodos, resultados y reproducción](docs/M3.md) · [Mediciones](docs/m3-results.json). Piloto en píxeles para 117092, con 17 aciertos en 31 referencias exploratorias. Pendiente validar visibilidad, falsos positivos y generalización.
 
 **M2 en pausa para la etapa de calidad** · [Plan de identidad](docs/M2.md) · [M2.1 y resultados](docs/M21.md) · [Cómo reproducir el visor](docs/M21-protocolo.md). Siete políticas en cuatro ventanas densas y cuatro métodos en una pasada experimental de cuatro minutos. [M2.2 · Identidad visual, roles y cruces](docs/M22.md) · [Mediciones](docs/m22-results.json). En cuatro minutos el IDF1 sube de 27,27 a 34,07. La identidad persistente sigue pendiente.

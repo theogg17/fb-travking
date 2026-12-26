@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pelota · Laboratorio 117092</title>
+<style>
+*{box-sizing:border-box}body{background:#0c161f;color:#f2f7fb;font:16px/1.45 system-ui;margin:0 auto;padding:3vw;max-width:1380px}
+small,a,b{color:#6ee7cd}small{letter-spacing:.16em;font-weight:bold}h1{font-size:clamp(25px,4vw,44px);margin:.2em 0}p,footer{color:#b4c6d7}
+section,nav,header{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+article{min-width:300px;flex:1;background:#172735;border-radius:14px;overflow:hidden}h3,aside{margin:12px 16px;font-size:16px}
+nav{margin:18px 0}button,select{max-width:100%;border:1px solid #415565;background:#172735;color:white;font:inherit;padding:9px;border-radius:8px;cursor:pointer}button:hover,#play{background:#6ee7cd;color:#0c161f}
+input{accent-color:#6ee7cd}input[type=range]{flex:1;min-width:110px}canvas{width:100%;display:block}
+footer{border-top:1px solid #345063;padding-top:14px;font-size:14px}output{font-variant-numeric:tabular-nums}em{color:#ffd565;font-style:normal}
+</style>
+<small>FB-TRAVKING　 /　 117092　 /　 M3.2 + M3.3</small>
+<h1>¿Dónde está la pelota?</h1>
+<p>Última muestra del mismo partido · 100 cuadros visibles y 100 inciertos. Aciertos sobre los visibles　 <b>M3.1　17</b>　 /　 <b>Conservadora　20</b>　 /　 <b>Temporal　20</b></p>
+<nav><select id="win" aria-label="Fragmento"></select><select id="method" aria-label="Variante"><option value="1">M3.3 · Conservadora</option><option value="2">M3.3 · Temporal</option></select>
+<label><input type="checkbox" id="ref" checked>Referencia aproximada</label></nav>
+<section><article><h3>M3.1 · Base</h3><canvas width="560" height="320"></canvas><aside></aside></article>
+<article><h3 id="name"></h3><canvas width="560" height="320"></canvas><aside></aside></article></section>
+<nav><button id="play">Reproducir</button><button id="prev" aria-label="Anterior">−1</button><input type="range" min="0" max="19" value="0" id="seek" aria-label="Cuadro"><button id="next" aria-label="Siguiente">+1</button><output></output></nav>
+<p><b>□ Centro estimado</b>　 <em>○ Propuesta</em>　 ·　 Acierto si la distancia entre centros es de hasta un diámetro. Los símbolos están ampliados. Los cuadros inciertos quedan fuera del cálculo.</p>
+<p id="summary"></p>
+<footer>36 fragmentos de 0,8 s en bucle al 20 % de velocidad. Recortes aclarados y anotados de <a href="https://github.com/AtomScott/SoccerTrack-v2">SoccerTrack v2</a>, Atom Scott et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Referencias exploratorias sin revisión humana independiente. No usar para inferir posesión.</footer>
+<script>
+const data=__DATA__;
+const $=s=>document.querySelector(s), win=$('#win'), seek=$('#seek'), method=$('#method'), ref=$('#ref');
+const groups={final:'Final',check:'Control',sample:'Desarrollo',stress:'Difícil'};
+const time=t=>Math.floor(t/1500)+':'+(t%1500/25).toFixed(2).padStart(5,'0');
+const counts={};
+data.forEach(([g,f],i)=>{counts[g]=(counts[g]||0)+1;win.add(new Option(groups[g]+' '+counts[g]+' · '+time(f[0][0])+' · '+f.filter(r=>r[1]).length+'/20 visibles',i))});
+let timer,images=[];
+function hit([t,r,d,a],m){return !!(r&&a[m]&&Math.hypot(a[m][0]-r[0],a[m][1]-r[1])<=d)}
+function draw(){
+ const frames=data[+win.value][1], k=+seek.value, [t,r,d,a]=frames[k],im=images[k],m=+method.value;
+ $('#name').textContent=method.selectedOptions[0].text;
+ $('output').textContent=time(t)+' · cuadro '+t;
+ document.querySelectorAll('canvas').forEach((canvas,i)=>{
+ const ctx=canvas.getContext('2d'),j=i?m:0,p=a[j],off=p&&(p[0]<0||p[1]<0||p[0]>=560||p[1]>=320);
+ ctx.clearRect(0,0,560,320);
+ if(im.naturalWidth)ctx.drawImage(im,0,0);
+ ctx.lineWidth=2;
+ if(r&&ref.checked){ctx.strokeStyle='#6fffea';ctx.strokeRect(r[0]-14,r[1]-14,28,28)}
+ if(p&&!off){ctx.strokeStyle='#ffce40';ctx.beginPath();ctx.arc(...p,9,0,2*Math.PI);ctx.stroke()}
+ let state=!p?'Sin propuesta':off?'Fuera del recorte':'Propuesta';
+ if(r)state+=!p?' · omitida':(hit(frames[k],j)?' · acierto':' · error')+' · '+Math.hypot(p[0]-r[0],p[1]-r[1]).toFixed(1)+' px';
+ else state+=' · sin evaluar';
+ if(j===1&&p&&!a[0])state+=' · recuperada';
+ document.querySelectorAll('aside')[i].textContent=state;
+ });
+ const n=frames.filter(f=>f[1]).length;
+ $('#summary').textContent=n?'En este fragmento, de '+n+' visibles, M3.1 acierta '+frames.filter(f=>hit(f,0)).length+' y la variante elegida acierta '+frames.filter(f=>hit(f,m)).length+'.':'Fragmento sin referencias suficientemente claras.';
+}
+function stop(){clearInterval(timer);timer=null;$('#play').textContent='Reproducir'}
+function load(){stop();seek.value=0;images=data[+win.value][1].map((f,i)=>{const im=new Image();im.onload=()=>{if(+seek.value===i)draw()};im.src='data:image/jpeg;base64,'+f[4];return im});draw()}
+function step(n){seek.value=(+seek.value+n+20)%20;draw()}
+win.onchange=load;method.onchange=ref.onchange=draw;seek.oninput=()=>{stop();draw()};
+$('#next').onclick=()=>{stop();step(1)};$('#prev').onclick=()=>{stop();step(-1)};
+$('#play').onclick=()=>{if(timer)return stop();timer=setInterval(()=>step(1),200);$('#play').textContent='Pausa'};
+load();
+</script></html>

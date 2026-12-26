@@ -1,0 +1,20 @@
+{
+  "reference": {
+    "visible": 262,
+    "raw": 233,
+    "shortlist": 225,
+    "refined12": 164
+  },
+  "check": {
+    "visible": 126,
+    "raw": 122,
+    "shortlist": 110,
+    "refined12": 78
+  },
+  "final": {
+    "visible": 100,
+    "raw": 93,
+    "shortlist": 84,
+    "refined12": 20
+  }
+}
