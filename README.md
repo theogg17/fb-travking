@@ -4,6 +4,8 @@ Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de u
 
 **M2 en desarrollo** · [Plan de identidad](docs/M2.md) · [M2.1 y resultados](docs/M21.md) · [Cómo reproducir el visor](docs/M21-protocolo.md). Siete políticas en cuatro ventanas densas y cuatro métodos en una pasada experimental de cuatro minutos. [M2.2 · Identidad visual, roles y cruces](docs/M22.md) · [Mediciones](docs/m22-results.json). En cuatro minutos el IDF1 sube de 27,27 a 34,07. La identidad persistente sigue pendiente.
 
+[M2.3 · Reconstrucción de trayectorias](docs/M23.md) · 28 configuraciones evaluadas. Perfil elegido para 117092 con dos detecciones por segundo y unión balanced. IDF1 de 38,78 y 351 cambios de identidad. [Protocolo](docs/M23-protocolo.md) · [Auditoría](docs/m23-audit.csv)
+
 **M0 · 25 de diciembre de 2026.** Investigación, arquitectura y pruebas de datos. La captura local sigue pendiente. Ver M1 para los resultados de inferencia.
 
 1. [Fuentes y adquisición](docs/fuentes.md) · decisión, comparación, licencias y descargas.

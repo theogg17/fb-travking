@@ -1,0 +1,1965 @@
+{
+  "selected": {
+    "rate": "double",
+    "policy": "balanced",
+    "anchors": 480,
+    "eligible": true,
+    "switches": 351,
+    "idf1": 0.3877960078441853
+  },
+  "experimental": {
+    "rate": "double",
+    "policy": "wide",
+    "anchors": 480,
+    "eligible": false,
+    "switches": 345,
+    "idf1": 0.40113690125788665
+  },
+  "results": {
+    "half": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "5d57fd2d3b9db3564eb497b19b0bf13cb83a880691abcd9c9b7b0b0940588d52",
+      "base": "4c498a9c4024ecd9b4a677acfea79cda5e5cd69680af104082dccd5233aa13a9",
+      "anchors": 120,
+      "frames": 6000,
+      "tp": 114637,
+      "fp": 28482,
+      "fn": 17363,
+      "policies": {
+        "base": {
+          "tracks": 335,
+          "idf1": 0.2699922578956742,
+          "idtp": 37140,
+          "continuity": {
+            "longest_frames_by_player": [
+              1628,
+              875,
+              546,
+              556,
+              328,
+              898,
+              554,
+              741,
+              507,
+              1041,
+              772,
+              1118,
+              754,
+              797,
+              1017,
+              740,
+              546,
+              828,
+              546,
+              1142,
+              1298,
+              1669
+            ],
+            "median_peak_s": 31.38,
+            "matched_frames": 114637,
+            "runs": 1820,
+            "frames_in_runs_ge_10s": 64963
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 48,
+              "retained": 20,
+              "swapped": 3
+            },
+            "different": {
+              "events": 306,
+              "complete": 116,
+              "retained": 47,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.2699922578956742,
+            "IDSW": 496,
+            "Frag": 1523,
+            "HOTA": 0.28756296257303005,
+            "DetA": 0.5591891272372302,
+            "AssA": 0.1487453556966821
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 323,
+          "idf1": 0.2920627074102479,
+          "idtp": 40176,
+          "continuity": {
+            "longest_frames_by_player": [
+              1628,
+              875,
+              546,
+              556,
+              328,
+              898,
+              554,
+              741,
+              507,
+              1041,
+              772,
+              1118,
+              754,
+              797,
+              1017,
+              740,
+              546,
+              828,
+              546,
+              1142,
+              1298,
+              1669
+            ],
+            "median_peak_s": 31.38,
+            "matched_frames": 114637,
+            "runs": 1820,
+            "frames_in_runs_ge_10s": 64963
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 48,
+              "retained": 22,
+              "swapped": 3
+            },
+            "different": {
+              "events": 306,
+              "complete": 116,
+              "retained": 52,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "unverified": 7,
+            "same": 4,
+            "wrong": 1
+          },
+          "audit": {
+            "unverified": 8,
+            "wrong": 3,
+            "same": 1
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.2920627074102479,
+            "IDSW": 488,
+            "Frag": 1523,
+            "HOTA": 0.299404607928197,
+            "DetA": 0.5589153651666177,
+            "AssA": 0.1612913866848713
+          },
+          "eligible": false
+        },
+        "balanced": {
+          "tracks": 290,
+          "idf1": 0.30591126021830556,
+          "idtp": 42081,
+          "continuity": {
+            "longest_frames_by_player": [
+              1628,
+              875,
+              546,
+              556,
+              328,
+              898,
+              554,
+              741,
+              507,
+              1041,
+              772,
+              1118,
+              754,
+              797,
+              1017,
+              740,
+              546,
+              828,
+              546,
+              1142,
+              1298,
+              1669
+            ],
+            "median_peak_s": 31.38,
+            "matched_frames": 114637,
+            "runs": 1820,
+            "frames_in_runs_ge_10s": 64963
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 48,
+              "retained": 22,
+              "swapped": 3
+            },
+            "different": {
+              "events": 306,
+              "complete": 116,
+              "retained": 53,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "unverified": 22,
+            "same": 17,
+            "wrong": 6
+          },
+          "audit": {
+            "unverified": 37,
+            "wrong": 3,
+            "same": 5
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.30591126021830556,
+            "IDSW": 472,
+            "Frag": 1523,
+            "HOTA": 0.3082877141818459,
+            "DetA": 0.558621887645532,
+            "AssA": 0.17101196733294483
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 275,
+          "idf1": 0.31459841014252016,
+          "idtp": 43276,
+          "continuity": {
+            "longest_frames_by_player": [
+              1628,
+              875,
+              546,
+              556,
+              328,
+              898,
+              554,
+              741,
+              507,
+              1041,
+              772,
+              1118,
+              754,
+              797,
+              1017,
+              740,
+              546,
+              828,
+              546,
+              1142,
+              1298,
+              1669
+            ],
+            "median_peak_s": 31.38,
+            "matched_frames": 114637,
+            "runs": 1820,
+            "frames_in_runs_ge_10s": 64963
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 48,
+              "retained": 24,
+              "swapped": 3
+            },
+            "different": {
+              "events": 306,
+              "complete": 116,
+              "retained": 53,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "unverified": 31,
+            "same": 18,
+            "wrong": 11
+          },
+          "audit": {
+            "unverified": 50,
+            "same": 5,
+            "wrong": 5
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.31459841014252016,
+            "IDSW": 473,
+            "Frag": 1523,
+            "HOTA": 0.3111080752351992,
+            "DetA": 0.5587642310018763,
+            "AssA": 0.17404975417150576
+          },
+          "eligible": false
+        }
+      }
+    },
+    "one": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "1b36a2139052635c02136593f67d6de9dc6f5852ef4c26b6672a99a031302484",
+      "base": "ca8cecd77e7279ba619f923556a184cfc5389ee463ef3eaf62f0a81b8f15b2f5",
+      "anchors": 240,
+      "frames": 6000,
+      "tp": 121834,
+      "fp": 22234,
+      "fn": 10166,
+      "policies": {
+        "base": {
+          "tracks": 368,
+          "idf1": 0.3406914238520944,
+          "idtp": 47027,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              895,
+              990,
+              527,
+              655,
+              760,
+              799,
+              776,
+              688,
+              1068,
+              1321,
+              738,
+              897,
+              863,
+              978,
+              759,
+              521,
+              700,
+              798,
+              1168,
+              987,
+              1478
+            ],
+            "median_peak_s": 33.24,
+            "matched_frames": 121834,
+            "runs": 1491,
+            "frames_in_runs_ge_10s": 77287
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 72,
+              "retained": 35,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 195,
+              "retained": 98,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3406914238520944,
+            "IDSW": 414,
+            "Frag": 1156,
+            "HOTA": 0.34306848306702775,
+            "DetA": 0.6164749890709904,
+            "AssA": 0.1917191871473467
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 355,
+          "idf1": 0.3456684584957329,
+          "idtp": 47714,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              895,
+              990,
+              527,
+              655,
+              760,
+              799,
+              776,
+              688,
+              1068,
+              1321,
+              738,
+              897,
+              863,
+              978,
+              759,
+              521,
+              700,
+              798,
+              1168,
+              987,
+              1478
+            ],
+            "median_peak_s": 33.24,
+            "matched_frames": 121834,
+            "runs": 1490,
+            "frames_in_runs_ge_10s": 77564
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 72,
+              "retained": 35,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 195,
+              "retained": 103,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 12,
+            "wrong": 1
+          },
+          "audit": {
+            "unverified": 10,
+            "same": 2,
+            "wrong": 1
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3456684584957329,
+            "IDSW": 403,
+            "Frag": 1156,
+            "HOTA": 0.35058021886098956,
+            "DetA": 0.6164048487799754,
+            "AssA": 0.20017645006046011
+          },
+          "eligible": true
+        },
+        "balanced": {
+          "tracks": 315,
+          "idf1": 0.37697234014807945,
+          "idtp": 52035,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              895,
+              990,
+              527,
+              655,
+              760,
+              799,
+              776,
+              688,
+              1068,
+              1321,
+              738,
+              897,
+              863,
+              978,
+              759,
+              521,
+              700,
+              798,
+              1168,
+              987,
+              1478
+            ],
+            "median_peak_s": 33.24,
+            "matched_frames": 121834,
+            "runs": 1490,
+            "frames_in_runs_ge_10s": 77564
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 72,
+              "retained": 39,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 195,
+              "retained": 114,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 32,
+            "wrong": 11,
+            "unverified": 10
+          },
+          "audit": {
+            "unverified": 33,
+            "same": 15,
+            "wrong": 5
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.37697234014807945,
+            "IDSW": 384,
+            "Frag": 1156,
+            "HOTA": 0.36677018921638754,
+            "DetA": 0.6157268564488755,
+            "AssA": 0.21926402244949794
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 297,
+          "idf1": 0.37663908892012116,
+          "idtp": 51989,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              895,
+              990,
+              527,
+              655,
+              760,
+              799,
+              776,
+              688,
+              1068,
+              1321,
+              738,
+              897,
+              863,
+              978,
+              759,
+              521,
+              700,
+              798,
+              1168,
+              987,
+              1478
+            ],
+            "median_peak_s": 33.24,
+            "matched_frames": 121834,
+            "runs": 1490,
+            "frames_in_runs_ge_10s": 77564
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 72,
+              "retained": 39,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 195,
+              "retained": 114,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 37,
+            "wrong": 14,
+            "unverified": 20
+          },
+          "audit": {
+            "unverified": 49,
+            "same": 14,
+            "wrong": 8
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.37663908892012116,
+            "IDSW": 382,
+            "Frag": 1156,
+            "HOTA": 0.3678525024720667,
+            "DetA": 0.615739719675889,
+            "AssA": 0.22053457289707146
+          },
+          "eligible": false
+        }
+      }
+    },
+    "adaptive60": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "d0d5124ec9d3fb676417e86747e2f77400d06c9eaca33ad6dfc00f6613ea8abf",
+      "base": "74eb488581884a563d0cab4f9b1057243058bd8cd83e6d0345d81b2eb770e15d",
+      "anchors": 300,
+      "frames": 6000,
+      "tp": 122900,
+      "fp": 20858,
+      "fn": 9100,
+      "policies": {
+        "base": {
+          "tracks": 376,
+          "idf1": 0.33712167915346064,
+          "idtp": 46482,
+          "continuity": {
+            "longest_frames_by_player": [
+              2792,
+              895,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1088,
+              1097,
+              1321,
+              738,
+              983,
+              863,
+              966,
+              758,
+              507,
+              700,
+              798,
+              1168,
+              987,
+              1570
+            ],
+            "median_peak_s": 35.16,
+            "matched_frames": 122900,
+            "runs": 1422,
+            "frames_in_runs_ge_10s": 78578
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 79,
+              "retained": 37,
+              "swapped": 8
+            },
+            "different": {
+              "events": 306,
+              "complete": 209,
+              "retained": 109,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.33712167915346064,
+            "IDSW": 385,
+            "Frag": 1093,
+            "HOTA": 0.3428626344077177,
+            "DetA": 0.629202451383577,
+            "AssA": 0.1876327584258778
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 361,
+          "idf1": 0.34971242901384547,
+          "idtp": 48218,
+          "continuity": {
+            "longest_frames_by_player": [
+              2792,
+              895,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1088,
+              1097,
+              1321,
+              738,
+              983,
+              863,
+              966,
+              758,
+              507,
+              700,
+              798,
+              1168,
+              987,
+              1570
+            ],
+            "median_peak_s": 35.16,
+            "matched_frames": 122900,
+            "runs": 1421,
+            "frames_in_runs_ge_10s": 78840
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 79,
+              "retained": 39,
+              "swapped": 8
+            },
+            "different": {
+              "events": 306,
+              "complete": 209,
+              "retained": 116,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 14,
+            "unverified": 1
+          },
+          "audit": {
+            "unverified": 11,
+            "same": 4
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.34971242901384547,
+            "IDSW": 371,
+            "Frag": 1093,
+            "HOTA": 0.35530232228304537,
+            "DetA": 0.628905776824499,
+            "AssA": 0.20144350643054218
+          },
+          "eligible": true
+        },
+        "balanced": {
+          "tracks": 333,
+          "idf1": 0.372732613378397,
+          "idtp": 51392,
+          "continuity": {
+            "longest_frames_by_player": [
+              2792,
+              895,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1088,
+              1097,
+              1321,
+              738,
+              983,
+              863,
+              966,
+              758,
+              507,
+              700,
+              798,
+              1168,
+              987,
+              1570
+            ],
+            "median_peak_s": 35.16,
+            "matched_frames": 122900,
+            "runs": 1420,
+            "frames_in_runs_ge_10s": 78840
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 79,
+              "retained": 41,
+              "swapped": 9
+            },
+            "different": {
+              "events": 306,
+              "complete": 209,
+              "retained": 128,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 29,
+            "unverified": 9,
+            "wrong": 5
+          },
+          "audit": {
+            "unverified": 23,
+            "same": 18,
+            "wrong": 2
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.372732613378397,
+            "IDSW": 354,
+            "Frag": 1093,
+            "HOTA": 0.366986638026204,
+            "DetA": 0.6286749669055771,
+            "AssA": 0.21492661140604302
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 308,
+          "idf1": 0.37732359532633686,
+          "idtp": 52025,
+          "continuity": {
+            "longest_frames_by_player": [
+              2792,
+              895,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1088,
+              1097,
+              1321,
+              738,
+              983,
+              863,
+              966,
+              758,
+              507,
+              700,
+              798,
+              1168,
+              987,
+              1570
+            ],
+            "median_peak_s": 35.16,
+            "matched_frames": 122900,
+            "runs": 1420,
+            "frames_in_runs_ge_10s": 78840
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 79,
+              "retained": 41,
+              "swapped": 8
+            },
+            "different": {
+              "events": 306,
+              "complete": 209,
+              "retained": 128,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 32,
+            "unverified": 25,
+            "wrong": 11
+          },
+          "audit": {
+            "unverified": 44,
+            "same": 19,
+            "wrong": 5
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.37732359532633686,
+            "IDSW": 353,
+            "Frag": 1093,
+            "HOTA": 0.369213827013185,
+            "DetA": 0.6283580747289804,
+            "AssA": 0.2176142955401855
+          },
+          "eligible": false
+        }
+      }
+    },
+    "uniform60": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "e92d0eeb3d51a2c2a8b74b057534caaaacf10a8e10613a23cb30c57b8fef9cb6",
+      "base": "fc82e73d3619e54f09aaf155eefb252b6ef79242a37a822dffac910a3e1d43e6",
+      "anchors": 300,
+      "frames": 6000,
+      "tp": 122684,
+      "fp": 21626,
+      "fn": 9316,
+      "policies": {
+        "base": {
+          "tracks": 384,
+          "idf1": 0.3520321378162209,
+          "idtp": 48635,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              682,
+              990,
+              527,
+              655,
+              769,
+              799,
+              776,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              863,
+              817,
+              759,
+              521,
+              700,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 32.3,
+            "matched_frames": 122684,
+            "runs": 1455,
+            "frames_in_runs_ge_10s": 77429
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 36,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 213,
+              "retained": 104,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3520321378162209,
+            "IDSW": 410,
+            "Frag": 1104,
+            "HOTA": 0.3487293358834466,
+            "DetA": 0.6240259077157915,
+            "AssA": 0.1957134848689525
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 366,
+          "idf1": 0.3573450110383265,
+          "idtp": 49369,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              682,
+              990,
+              527,
+              655,
+              769,
+              799,
+              776,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              863,
+              817,
+              759,
+              521,
+              700,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 32.3,
+            "matched_frames": 122684,
+            "runs": 1455,
+            "frames_in_runs_ge_10s": 77429
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 37,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 213,
+              "retained": 113,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 13,
+            "unverified": 4,
+            "wrong": 1
+          },
+          "audit": {
+            "unverified": 13,
+            "same": 3,
+            "wrong": 2
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3573450110383265,
+            "IDSW": 398,
+            "Frag": 1104,
+            "HOTA": 0.35477364781458365,
+            "DetA": 0.6240470066900685,
+            "AssA": 0.20251836166180276
+          },
+          "eligible": false
+        },
+        "balanced": {
+          "tracks": 325,
+          "idf1": 0.3879917483985379,
+          "idtp": 53603,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              682,
+              990,
+              527,
+              655,
+              769,
+              799,
+              776,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              863,
+              817,
+              759,
+              521,
+              700,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 32.3,
+            "matched_frames": 122684,
+            "runs": 1454,
+            "frames_in_runs_ge_10s": 77429
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 41,
+              "swapped": 7
+            },
+            "different": {
+              "events": 306,
+              "complete": 213,
+              "retained": 123,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 35,
+            "unverified": 14,
+            "wrong": 10
+          },
+          "audit": {
+            "unverified": 37,
+            "same": 15,
+            "wrong": 7
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3879917483985379,
+            "IDSW": 377,
+            "Frag": 1104,
+            "HOTA": 0.3673366922443426,
+            "DetA": 0.624209342695761,
+            "AssA": 0.21692735344044875
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 304,
+          "idf1": 0.38221562737504977,
+          "idtp": 52805,
+          "continuity": {
+            "longest_frames_by_player": [
+              2626,
+              682,
+              990,
+              527,
+              655,
+              769,
+              799,
+              776,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              863,
+              817,
+              759,
+              521,
+              700,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 32.3,
+            "matched_frames": 122684,
+            "runs": 1454,
+            "frames_in_runs_ge_10s": 77429
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 42,
+              "swapped": 6
+            },
+            "different": {
+              "events": 306,
+              "complete": 213,
+              "retained": 123,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 41,
+            "unverified": 22,
+            "wrong": 17
+          },
+          "audit": {
+            "unverified": 52,
+            "same": 17,
+            "wrong": 11
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.38221562737504977,
+            "IDSW": 374,
+            "Frag": 1104,
+            "HOTA": 0.3662498244726386,
+            "DetA": 0.6243192534178913,
+            "AssA": 0.21562632661421324
+          },
+          "eligible": false
+        }
+      }
+    },
+    "adaptive120": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "c57445326f81fe5621dc7ec475af86202dfad5062ee3634567499e60c2630bb1",
+      "base": "ddd69388d03348544f329cd4e266e7a86292aae2946cb06bba4e7b943d261d3f",
+      "anchors": 360,
+      "frames": 6000,
+      "tp": 123983,
+      "fp": 20208,
+      "fn": 8017,
+      "policies": {
+        "base": {
+          "tracks": 387,
+          "idf1": 0.342248661252539,
+          "idtp": 47263,
+          "continuity": {
+            "longest_frames_by_player": [
+              2670,
+              892,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1036,
+              1097,
+              1321,
+              738,
+              983,
+              971,
+              966,
+              758,
+              507,
+              814,
+              799,
+              1166,
+              987,
+              2021
+            ],
+            "median_peak_s": 37.16,
+            "matched_frames": 123983,
+            "runs": 1351,
+            "frames_in_runs_ge_10s": 81591
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 85,
+              "retained": 48,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 221,
+              "retained": 121,
+              "swapped": 1
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.342248661252539,
+            "IDSW": 372,
+            "Frag": 1021,
+            "HOTA": 0.34917664033882256,
+            "DetA": 0.6348892084610976,
+            "AssA": 0.19290982204129814
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 371,
+          "idf1": 0.35844035468208596,
+          "idtp": 49499,
+          "continuity": {
+            "longest_frames_by_player": [
+              2670,
+              892,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1036,
+              1097,
+              1321,
+              738,
+              983,
+              971,
+              966,
+              758,
+              507,
+              814,
+              799,
+              1166,
+              987,
+              2021
+            ],
+            "median_peak_s": 37.16,
+            "matched_frames": 123983,
+            "runs": 1351,
+            "frames_in_runs_ge_10s": 81591
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 85,
+              "retained": 49,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 221,
+              "retained": 130,
+              "swapped": 1
+            }
+          },
+          "context": {
+            "same": 16
+          },
+          "audit": {
+            "unverified": 6,
+            "same": 10
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.35844035468208596,
+            "IDSW": 358,
+            "Frag": 1021,
+            "HOTA": 0.3657051812866984,
+            "DetA": 0.6348737321699165,
+            "AssA": 0.2114885111299525
+          },
+          "eligible": true
+        },
+        "balanced": {
+          "tracks": 340,
+          "idf1": 0.3765075617960035,
+          "idtp": 51994,
+          "continuity": {
+            "longest_frames_by_player": [
+              2670,
+              892,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1036,
+              1097,
+              1321,
+              738,
+              983,
+              971,
+              966,
+              758,
+              507,
+              814,
+              799,
+              1166,
+              987,
+              2021
+            ],
+            "median_peak_s": 37.16,
+            "matched_frames": 123983,
+            "runs": 1349,
+            "frames_in_runs_ge_10s": 82103
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 85,
+              "retained": 54,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 221,
+              "retained": 138,
+              "swapped": 1
+            }
+          },
+          "context": {
+            "same": 38,
+            "wrong": 5,
+            "unverified": 4
+          },
+          "audit": {
+            "unverified": 21,
+            "same": 26
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3765075617960035,
+            "IDSW": 336,
+            "Frag": 1021,
+            "HOTA": 0.37267064488016,
+            "DetA": 0.6354390050563422,
+            "AssA": 0.2193707176449458
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 318,
+          "idf1": 0.37645687223696644,
+          "idtp": 51987,
+          "continuity": {
+            "longest_frames_by_player": [
+              2670,
+              892,
+              990,
+              545,
+              444,
+              613,
+              799,
+              859,
+              1036,
+              1097,
+              1321,
+              738,
+              983,
+              971,
+              966,
+              758,
+              507,
+              814,
+              799,
+              1166,
+              987,
+              2021
+            ],
+            "median_peak_s": 37.16,
+            "matched_frames": 123983,
+            "runs": 1348,
+            "frames_in_runs_ge_10s": 82103
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 85,
+              "retained": 53,
+              "swapped": 4
+            },
+            "different": {
+              "events": 306,
+              "complete": 221,
+              "retained": 140,
+              "swapped": 1
+            }
+          },
+          "context": {
+            "same": 42,
+            "wrong": 7,
+            "unverified": 20
+          },
+          "audit": {
+            "unverified": 40,
+            "same": 28,
+            "wrong": 1
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.37645687223696644,
+            "IDSW": 334,
+            "Frag": 1021,
+            "HOTA": 0.37286880730771327,
+            "DetA": 0.6360673252385108,
+            "AssA": 0.21935994212377447
+          },
+          "eligible": false
+        }
+      }
+    },
+    "uniform120": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "f7b6760694d6aa857854f8d3c9b76aa52cf959b9101a619561da9bc35802bfdd",
+      "base": "5a08b11ac67b08fc872f2554ef7fce2311a242352b8cef0027c95ab613b8b6d5",
+      "anchors": 360,
+      "frames": 6000,
+      "tp": 123766,
+      "fp": 20827,
+      "fn": 8234,
+      "policies": {
+        "base": {
+          "tracks": 401,
+          "idf1": 0.3367547262584375,
+          "idtp": 46572,
+          "continuity": {
+            "longest_frames_by_player": [
+              2656,
+              682,
+              992,
+              527,
+              680,
+              936,
+              671,
+              841,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              884,
+              764,
+              759,
+              507,
+              814,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 33.14,
+            "matched_frames": 123766,
+            "runs": 1399,
+            "frames_in_runs_ge_10s": 79825
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 39,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 224,
+              "retained": 114,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3367547262584375,
+            "IDSW": 405,
+            "Frag": 1057,
+            "HOTA": 0.34729253298291257,
+            "DetA": 0.633217185560223,
+            "AssA": 0.19127904462591538
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 390,
+          "idf1": 0.34595958682974626,
+          "idtp": 47845,
+          "continuity": {
+            "longest_frames_by_player": [
+              2656,
+              682,
+              992,
+              527,
+              680,
+              936,
+              671,
+              841,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              884,
+              764,
+              759,
+              507,
+              814,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 33.14,
+            "matched_frames": 123766,
+            "runs": 1399,
+            "frames_in_runs_ge_10s": 79825
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 39,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 224,
+              "retained": 122,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 11
+          },
+          "audit": {
+            "unverified": 9,
+            "same": 2
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.34595958682974626,
+            "IDSW": 395,
+            "Frag": 1057,
+            "HOTA": 0.35208353140437626,
+            "DetA": 0.6331991728006819,
+            "AssA": 0.19658889528294599
+          },
+          "eligible": true
+        },
+        "balanced": {
+          "tracks": 354,
+          "idf1": 0.3676376480966619,
+          "idtp": 50843,
+          "continuity": {
+            "longest_frames_by_player": [
+              2656,
+              682,
+              992,
+              527,
+              680,
+              936,
+              671,
+              841,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              884,
+              764,
+              759,
+              507,
+              814,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 33.14,
+            "matched_frames": 123766,
+            "runs": 1398,
+            "frames_in_runs_ge_10s": 79825
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 44,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 224,
+              "retained": 137,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 35,
+            "unverified": 7,
+            "wrong": 5
+          },
+          "audit": {
+            "unverified": 27,
+            "same": 18,
+            "wrong": 2
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3676376480966619,
+            "IDSW": 375,
+            "Frag": 1057,
+            "HOTA": 0.36198464312626905,
+            "DetA": 0.6341911728008129,
+            "AssA": 0.2073951543768953
+          },
+          "eligible": false
+        },
+        "wide": {
+          "tracks": 344,
+          "idf1": 0.35187441475380793,
+          "idtp": 48663,
+          "continuity": {
+            "longest_frames_by_player": [
+              2656,
+              682,
+              992,
+              527,
+              680,
+              936,
+              671,
+              841,
+              688,
+              1083,
+              1324,
+              738,
+              897,
+              884,
+              764,
+              759,
+              507,
+              814,
+              816,
+              1181,
+              926,
+              3258
+            ],
+            "median_peak_s": 33.14,
+            "matched_frames": 123766,
+            "runs": 1398,
+            "frames_in_runs_ge_10s": 79825
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 82,
+              "retained": 45,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 224,
+              "retained": 133,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 35,
+            "unverified": 17,
+            "wrong": 5
+          },
+          "audit": {
+            "unverified": 36,
+            "same": 18,
+            "wrong": 3
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.35187441475380793,
+            "IDSW": 378,
+            "Frag": 1057,
+            "HOTA": 0.35792125001712716,
+            "DetA": 0.6341537323722751,
+            "AssA": 0.20279280921402007
+          },
+          "eligible": false
+        }
+      }
+    },
+    "double": {
+      "labels": "f83db75914cd6f0ba275425dcc8e152a25ddb2228f5105d200dee5a9682145d5",
+      "manifest": "e4de5584da5c1e07120e7c591d9be10d48c4b09f02a415c7d436086e05b578bb",
+      "base": "3567456409770cfcdb938e01b2e75c559db42e7028b009727d9dfc8d72a669c5",
+      "anchors": 480,
+      "frames": 6000,
+      "tp": 125617,
+      "fp": 19276,
+      "fn": 6383,
+      "policies": {
+        "base": {
+          "tracks": 418,
+          "idf1": 0.34654541646051,
+          "idtp": 47978,
+          "continuity": {
+            "longest_frames_by_player": [
+              2673,
+              744,
+              992,
+              870,
+              486,
+              613,
+              671,
+              1514,
+              1036,
+              1097,
+              1457,
+              750,
+              639,
+              971,
+              838,
+              758,
+              506,
+              814,
+              816,
+              1179,
+              926,
+              3810
+            ],
+            "median_peak_s": 34.16,
+            "matched_frames": 125617,
+            "runs": 1327,
+            "frames_in_runs_ge_10s": 81830
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 88,
+              "retained": 50,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 243,
+              "retained": 141,
+              "swapped": 0
+            }
+          },
+          "context": {},
+          "audit": {},
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.34654541646051,
+            "IDSW": 373,
+            "Frag": 984,
+            "HOTA": 0.3596754702627342,
+            "DetA": 0.6496232971046356,
+            "AssA": 0.19989927827375167
+          },
+          "eligible": true
+        },
+        "strict": {
+          "tracks": 410,
+          "idf1": 0.35888231193999126,
+          "idtp": 49686,
+          "continuity": {
+            "longest_frames_by_player": [
+              2673,
+              744,
+              992,
+              870,
+              486,
+              613,
+              671,
+              1514,
+              1036,
+              1097,
+              1457,
+              750,
+              639,
+              971,
+              838,
+              758,
+              506,
+              814,
+              816,
+              1179,
+              926,
+              3810
+            ],
+            "median_peak_s": 34.16,
+            "matched_frames": 125617,
+            "runs": 1327,
+            "frames_in_runs_ge_10s": 81830
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 88,
+              "retained": 51,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 243,
+              "retained": 146,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 8
+          },
+          "audit": {
+            "same": 7,
+            "unverified": 1
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.35888231193999126,
+            "IDSW": 365,
+            "Frag": 984,
+            "HOTA": 0.3685359900441016,
+            "DetA": 0.6496232971046356,
+            "AssA": 0.20982096559902785
+          },
+          "eligible": false
+        },
+        "balanced": {
+          "tracks": 381,
+          "idf1": 0.3877960078441853,
+          "idtp": 53689,
+          "continuity": {
+            "longest_frames_by_player": [
+              2673,
+              744,
+              992,
+              870,
+              486,
+              613,
+              671,
+              1514,
+              1036,
+              1097,
+              1457,
+              750,
+              639,
+              971,
+              838,
+              758,
+              506,
+              814,
+              816,
+              1179,
+              926,
+              3810
+            ],
+            "median_peak_s": 34.16,
+            "matched_frames": 125617,
+            "runs": 1326,
+            "frames_in_runs_ge_10s": 82080
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 88,
+              "retained": 55,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 243,
+              "retained": 159,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "same": 30,
+            "wrong": 3,
+            "unverified": 4
+          },
+          "audit": {
+            "same": 26,
+            "unverified": 11
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.3877960078441853,
+            "IDSW": 351,
+            "Frag": 984,
+            "HOTA": 0.3895440651147579,
+            "DetA": 0.6504305330345357,
+            "AssA": 0.23393686188223797
+          },
+          "eligible": true
+        },
+        "wide": {
+          "tracks": 353,
+          "idf1": 0.40113690125788665,
+          "idtp": 55536,
+          "continuity": {
+            "longest_frames_by_player": [
+              2673,
+              744,
+              992,
+              870,
+              486,
+              613,
+              671,
+              1514,
+              1036,
+              1097,
+              1457,
+              750,
+              639,
+              971,
+              838,
+              758,
+              506,
+              814,
+              816,
+              1179,
+              926,
+              3810
+            ],
+            "median_peak_s": 34.16,
+            "matched_frames": 125617,
+            "runs": 1325,
+            "frames_in_runs_ge_10s": 82080
+          },
+          "crossings": {
+            "same": {
+              "events": 138,
+              "complete": 88,
+              "retained": 56,
+              "swapped": 5
+            },
+            "different": {
+              "events": 306,
+              "complete": 243,
+              "retained": 159,
+              "swapped": 0
+            }
+          },
+          "context": {
+            "unverified": 22,
+            "same": 36,
+            "wrong": 7
+          },
+          "audit": {
+            "unverified": 33,
+            "same": 32
+          },
+          "trackeval": {
+            "version": "1.3.0",
+            "IDF1": 0.40113690125788665,
+            "IDSW": 345,
+            "Frag": 984,
+            "HOTA": 0.39430082951617945,
+            "DetA": 0.6501724538322052,
+            "AssA": 0.23974068021925135
+          },
+          "eligible": false
+        }
+      }
+    }
+  }
+}

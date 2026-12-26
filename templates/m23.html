@@ -1,0 +1,92 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>M2.3 · Revisar trayectorias</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d181d;color:#f0f6f7;font:15px/1.5 system-ui,sans-serif}main{max-width:1450px;margin:auto;padding:22px 3%}
+h1{margin:4px 0;font-size:clamp(23px,3vw,36px);letter-spacing:-.04em}small,footer,.note{color:#abc0c8;font-size:13px}
+.bar,header,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,footer{justify-content:space-between;margin-bottom:16px}
+button,select{font:600 14px system-ui;color:inherit;border-radius:8px;padding:9px 12px;background:#233841;border:1px solid #36515c;cursor:pointer;max-width:100%}
+button:disabled{opacity:.4}button:hover{border-color:#89dac1}#play{background:#96eac0;color:#0b2526;min-width:94px}
+section{background:#14262d;border-radius:15px;overflow:hidden;border:1px solid #294049;margin:14px 0}
+article{padding:16px 18px}#stage{position:relative;aspect-ratio:1536/492;background:black}video,canvas{position:absolute;width:100%;height:100%;left:0;top:0}
+#seek{accent-color:#79edc1;width:100%;margin:13px 0}b,.accent{color:#9cebc8}#stats,#clock{font-variant-numeric:tabular-nums}
+#clock{margin-left:auto}#state{padding:5px 10px;border-radius:6px;background:#28434b}
+#verdict{font-weight:600}.wrong{color:#ff9e91}.same{color:#95efc1}.unverified{color:#f5d08b}
+#title{font-size:20px;letter-spacing:-.02em;font-weight:bold}p{margin:8px 0}a{color:inherit}#event{flex:1;min-width:180px}
+@media(max-width:680px){article{padding:11px}button,select{font-size:12px;padding:8px}main{padding:12px 2%}#clock{margin:0}#event{width:100%}}
+</style>
+<main>
+<header><div><small>FB-TRAVKING &nbsp; / &nbsp; M2.3 &nbsp; / &nbsp; 117092</small><h1>¿Es la misma persona?</h1><div id="stats"></div></div>
+<div><label for="mode">Uniones &nbsp;</label><select id="mode"><option value="strict">Conservadoras</option><option value="balanced">Intermedias</option><option value="wide">Amplias</option></select></div></header>
+<section><div id="stage"><video id="vid" muted playsinline preload="auto" src="data:video/mp4;base64,__VIDEO__"></video><canvas id="screen" width="1536" height="492"></canvas></div>
+<article><div class="bar"><button id="play">Reproducir</button><button id="prev">− 0,2 s</button><button id="next">+ 0,2 s</button>
+<select id="speed" aria-label="Velocidad"><option>0.25x</option><option selected>0.5x</option><option>1x</option><option>2x</option></select>
+<label><input type="checkbox" id="all"> Mostrar todos</label><span id="state"></span><span id="clock"></span></div>
+<input type="range" id="seek" aria-label="Tiempo" min="0" max="1199" value="0"></article></section>
+<section><article><div class="bar">
+<select id="filter" aria-label="Filtrar por contexto"><option value="all">Todas las propuestas</option><option value="same">Coinciden</option><option value="wrong">Contradicciones</option><option value="unverified">Sin verificar</option></select>
+<select id="event" aria-label="Unión"></select><button id="jump">Ver cruce o reaparición</button></div>
+<p id="title"></p><div id="verdict"></div><p class="note">El filtro usa el contexto. La referencia inmediata compara hasta 15 cuadros por extremo. El contexto amplía la ventana a 40. Si los resultados difieren, revisá la jugada. Las métricas de arriba corresponden a la propuesta automática original.</p>
+<div class="bar"><button id="toggle"></button><button id="save">Descargar decisiones</button><span class="note" id="count"></span></div>
+</article></section>
+<p>El número grande es el ID reconstruido. El sufijo tras la barra indica el tramo original. Verde marca el primer tramo y dorado el segundo. Un hueco sin caja queda sin rellenar.</p>
+<p class="note">Las decisiones se guardan en esta pestaña por método hasta recargarla. Descargá el JSON para repetir tu revisión. La vista muestra 5 cuadros por segundo de los 25 analizados.</p>
+<footer><span><a href="https://huggingface.co/datasets/atomscott/soccertrack-v2">SoccerTrack v2</a> · AtomScott y colaboradores · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><span>Recorte, brillo, muestreo y seguimiento</span></footer>
+</main>
+<script>
+const D=__DATA__, $=k=>document.getElementById(k), v=$('vid'), ctx=$('screen').getContext('2d');
+const statusText={same:'Coinciden',wrong:'Contradicción',unverified:'Sin verificar'}, decisions={};
+let mode,trial,links,e,rejected,parents,frame=0;
+function stamp(t){return String(Math.floor(t/25/60)).padStart(2,'0')+':'+(t/25%60).toFixed(2).padStart(5,'0')}
+function root(k){while(parents.has(k))k=parents.get(k);return k}
+function draw(i){
+ frame=Math.max(0,Math.min(1199,i));$('clock').textContent=stamp(frame*5)+' / 04:00';$('seek').value=frame;
+ ctx.clearRect(0,0,1536,492);ctx.font='bold 17px system-ui';
+ $('state').textContent=!e?'Panorámica':frame*5<=e.end?'Antes':frame*5<e.start?'Hueco':'Después';
+ const data=D.rows[frame].slice().sort((a,b)=>Number(e&&[e.left,e.right].includes(a[0]))-Number(e&&[e.left,e.right].includes(b[0])));
+ for(const [k,l,t,r,b] of data){
+  let focus=e&&(k===e.left||k===e.right);
+  if(e&&!focus&&!$('all').checked)continue;
+  let col=focus?(k===e.left?'#8bffbe':'#ffda78'):'#cee3ed';
+  let x=l*.4,y=(t-330)*.4,w=(r-l)*.4,h=(b-t)*.4;
+  ctx.globalAlpha=focus?1:.65;ctx.strokeStyle=col;ctx.lineWidth=focus?3:1;ctx.strokeRect(x,y,w,h);
+  let label=String(root(k))+(focus?' / '+k:'');let sw=ctx.measureText(label).width+12;
+  ctx.fillStyle=col;ctx.fillRect(x-2,y-25,sw,23);ctx.fillStyle='#10212a';ctx.fillText(label,x+4,y-7);
+  if(focus){ctx.beginPath();ctx.arc(x+w/2,y+h/2,Math.max(32,h*.85),0,2*Math.PI);ctx.stroke()}
+ }
+ ctx.globalAlpha=1
+}
+function go(i){v.pause();v.currentTime=Math.max(0,Math.min(1199,i))/5;draw(i)}
+function update(){
+ parents=new Map(trial.links.filter(x=>!rejected.has(x.right)).map(x=>[x.right,x.left]));
+ $('count').textContent=rejected.size+' uniones deshechas · '+(trial.tracks+rejected.size)+' IDs';
+ $('toggle').disabled=$('jump').disabled=!e;
+ $('toggle').textContent=e&&rejected.has(e.right)?'Restaurar unión':'Deshacer unión';
+ $('title').textContent=e?'Tramos '+e.left+' y '+e.right+'   ·   '+stamp(e.end)+' → '+stamp(e.start)+'   ·   '+(e.start-e.end-1)+' cuadros sin observación':'No hay propuestas para este filtro';
+ $('verdict').textContent=e?'Referencia inmediata · '+statusText[e.verdict]+'    /    Contexto · '+statusText[e.context]:'';
+ $('verdict').className=e?e.context:'';draw(frame)
+}
+function select(){e=links[+$('event').value];update();if(e)go(Math.floor(e.end/5)-9)}
+function filter(){
+ links=trial.links.filter(x=>$('filter').value==='all'||x.context===$('filter').value).sort((a,b)=>a.start-b.start);
+ $('event').replaceChildren(...links.map((x,i)=>new Option(stamp(x.start)+' · '+x.left+' → '+x.right+' · '+statusText[x.context],i)));
+ const good=links.findIndex(x=>x.verdict==='same'&&x.context==='same'&&x.start>150);
+ if(good>=0)$('event').selectedIndex=good;
+ select()
+}
+function change(){
+ mode=$('mode').value;trial=D.policies[mode];rejected=decisions[mode]??=new Set();
+ $('stats').textContent=D.anchors+' cuadros con detector · '+trial.links.length+' uniones · IDF1 '+(trial.idf1*100).toFixed(2)+' vs. '+(100*D.policies.base.idf1).toFixed(2);
+ filter()
+}
+$('toggle').onclick=()=>{if(rejected.has(e.right))rejected.delete(e.right);else rejected.add(e.right);update()};
+$('save').onclick=()=>{const blob=new Blob([JSON.stringify({base:D.base,rate:D.rate,policy:mode,rejected:[...rejected]},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='revision-'+D.rate+'-'+mode+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+$('mode').onchange=change;$('filter').onchange=filter;$('event').onchange=select;
+$('jump').onclick=()=>{select();v.play()};$('play').onclick=()=>{if(v.paused){if(v.ended)go(0);v.play()}else v.pause()};
+$('speed').onchange=()=>v.playbackRate=parseFloat($('speed').value);
+$('all').onchange=()=>draw(frame);$('prev').onclick=()=>go(frame-1);$('next').onclick=()=>go(frame+1);$('seek').oninput=()=>go(+$('seek').value);
+v.onplay=()=>$('play').textContent='Pausar';v.onpause=()=>$('play').textContent='Reproducir';
+$('mode').value=D.policy;v.playbackRate=.5;
+if(v.readyState>0)change();else v.onloadedmetadata=change;
+if(v.requestVideoFrameCallback){function tick(_,m){if(trial)draw(Math.round(m.mediaTime*5));v.requestVideoFrameCallback(tick)}v.requestVideoFrameCallback(tick)}
+else v.ontimeupdate=()=>{if(trial)draw(Math.floor(v.currentTime*5))}
+</script></html>
