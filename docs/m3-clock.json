@@ -1,0 +1,21 @@
+{
+  "video": "a6e2d315b64a65bd659f3fd09c968bbc73563d122e6a9946c23175912d95ad44",
+  "clip": "117092",
+  "width": 3840,
+  "height": 1906,
+  "frames": 6000,
+  "time_base": "1/90000",
+  "first_pts": 0,
+  "pts_step": 3600,
+  "fps": 25,
+  "keys": [
+    "frame",
+    "pts"
+  ],
+  "ball_status": "experimental_px",
+  "people_join_target": "2134fc5ca2f5927d07531f441786c588f0738ae782bbacbd02f78cbc2a716f71",
+  "people_feature_source": "ca8cecd77e7279ba619f923556a184cfc5389ee463ef3eaf62f0a81b8f15b2f5",
+  "ball_csv_sha256": "31bf761c3856329ba199fe3192ba6a55d5704776e8a50762768825b7531661c1",
+  "candidates": 3003,
+  "unresolved": 2997
+}

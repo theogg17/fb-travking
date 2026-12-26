@@ -2,7 +2,9 @@
 
 Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de una panorámica fija. Objetivo del piloto: video sincronizado, trayectorias exportables, identidad asistida por clic y una medida explícita de cobertura.
 
-**M2 en desarrollo** · [Plan de identidad](docs/M2.md) · [M2.1 y resultados](docs/M21.md) · [Cómo reproducir el visor](docs/M21-protocolo.md). Siete políticas en cuatro ventanas densas y cuatro métodos en una pasada experimental de cuatro minutos. [M2.2 · Identidad visual, roles y cruces](docs/M22.md) · [Mediciones](docs/m22-results.json). En cuatro minutos el IDF1 sube de 27,27 a 34,07. La identidad persistente sigue pendiente.
+**M3 en desarrollo · Pelota** · [Métodos, resultados y reproducción](docs/M3.md) · [Mediciones](docs/m3-results.json). Piloto en píxeles para 117092, con 17 aciertos en 31 referencias exploratorias. Pendiente validar visibilidad, falsos positivos y generalización.
+
+**M2 en pausa para la etapa de calidad** · [Plan de identidad](docs/M2.md) · [M2.1 y resultados](docs/M21.md) · [Cómo reproducir el visor](docs/M21-protocolo.md). Siete políticas en cuatro ventanas densas y cuatro métodos en una pasada experimental de cuatro minutos. [M2.2 · Identidad visual, roles y cruces](docs/M22.md) · [Mediciones](docs/m22-results.json). En cuatro minutos el IDF1 sube de 27,27 a 34,07. La identidad persistente sigue pendiente.
 
 [M2.3 · Reconstrucción de trayectorias](docs/M23.md) · 28 configuraciones evaluadas. Perfil elegido para 117092 con dos detecciones por segundo y unión balanced. IDF1 de 38,78 y 351 cambios de identidad. [Protocolo](docs/M23-protocolo.md) · [Auditoría](docs/m23-audit.csv)
 
