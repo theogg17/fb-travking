@@ -1,0 +1,992 @@
+{
+  "selected": "fusion_paths_27",
+  "117092": {
+    "visible": 488,
+    "shortlist": 419,
+    "top1": [
+      233,
+      103
+    ],
+    "methods": {
+      "contrast": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 285,
+        "wrong": 107,
+        "abstained_visible": 96,
+        "false_on_negative": 0,
+        "precision": 0.727,
+        "recall": 0.584,
+        "f1": 0.6477,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 9,
+        "median_recovery_ms": 160.0,
+        "sha256": "55fdcdadda046e39bee895a9fbba1cdc26725a8a4086443aebed91235eeffda1",
+        "emissions": 4069,
+        "groups": {
+          "sample": [
+            80,
+            11
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            78,
+            28
+          ],
+          "final": [
+            35,
+            47
+          ]
+        }
+      },
+      "contrast_paths_12": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 299,
+        "wrong": 118,
+        "abstained_visible": 71,
+        "false_on_negative": 0,
+        "precision": 0.717,
+        "recall": 0.6127,
+        "f1": 0.6608,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 10,
+        "median_recovery_ms": 180.0,
+        "sha256": "18dad8f7d87f325da019b9af6989d5d54ec8b680f97c3979bae5b8905bfdd964",
+        "emissions": 4473,
+        "groups": {
+          "sample": [
+            84,
+            13
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            90,
+            30
+          ],
+          "final": [
+            33,
+            54
+          ]
+        }
+      },
+      "contrast_paths_17": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 298,
+        "wrong": 112,
+        "abstained_visible": 78,
+        "false_on_negative": 0,
+        "precision": 0.7268,
+        "recall": 0.6107,
+        "f1": 0.6637,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 11,
+        "median_recovery_ms": 160.0,
+        "sha256": "5443df717c1d7798a7c550070db9269cc94ac818a451e08f293e53dd04be93db",
+        "emissions": 4072,
+        "groups": {
+          "sample": [
+            81,
+            10
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            90,
+            30
+          ],
+          "final": [
+            35,
+            51
+          ]
+        }
+      },
+      "contrast_paths_22": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 283,
+        "wrong": 90,
+        "abstained_visible": 115,
+        "false_on_negative": 0,
+        "precision": 0.7587,
+        "recall": 0.5799,
+        "f1": 0.6574,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 10,
+        "median_recovery_ms": 80.0,
+        "sha256": "4d2f71e86fab5aa09a8113523f0898de695edf8ac8f8bbcc3bea3a7e512340ab",
+        "emissions": 3805,
+        "groups": {
+          "sample": [
+            81,
+            8
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            81,
+            10
+          ],
+          "final": [
+            29,
+            51
+          ]
+        }
+      },
+      "contrast_paths_27": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 252,
+        "wrong": 55,
+        "abstained_visible": 181,
+        "false_on_negative": 0,
+        "precision": 0.8208,
+        "recall": 0.5164,
+        "f1": 0.634,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 9,
+        "median_recovery_ms": 120.0,
+        "sha256": "ecb4ca2cad0e77ad2d6669d58c0e81117d0bab5c35fa67ec3b2fbb570786c32a",
+        "emissions": 3289,
+        "groups": {
+          "sample": [
+            66,
+            2
+          ],
+          "stress": [
+            92,
+            8
+          ],
+          "check": [
+            78,
+            8
+          ],
+          "final": [
+            16,
+            37
+          ]
+        }
+      },
+      "fusion": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 260,
+        "wrong": 73,
+        "abstained_visible": 155,
+        "false_on_negative": 0,
+        "precision": 0.7808,
+        "recall": 0.5328,
+        "f1": 0.6334,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 14,
+        "median_recovery_ms": 180.0,
+        "sha256": "0c83e784f50ae768db0b4c63ea0d64a07ae23149973a39b938d38beaf34780c8",
+        "emissions": 3309,
+        "groups": {
+          "sample": [
+            52,
+            12
+          ],
+          "stress": [
+            91,
+            21
+          ],
+          "check": [
+            82,
+            5
+          ],
+          "final": [
+            35,
+            35
+          ]
+        }
+      },
+      "fusion_paths_12": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 286,
+        "wrong": 83,
+        "abstained_visible": 119,
+        "false_on_negative": 0,
+        "precision": 0.7751,
+        "recall": 0.5861,
+        "f1": 0.6674,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 9,
+        "median_recovery_ms": 200.0,
+        "sha256": "9f0a1a89a90d8b578f1cd07d112fd1f969438399dd2ba256aaeaea09bb401d19",
+        "emissions": 3850,
+        "groups": {
+          "sample": [
+            70,
+            7
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            88,
+            13
+          ],
+          "final": [
+            36,
+            42
+          ]
+        }
+      },
+      "fusion_paths_17": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 281,
+        "wrong": 73,
+        "abstained_visible": 134,
+        "false_on_negative": 0,
+        "precision": 0.7938,
+        "recall": 0.5758,
+        "f1": 0.6675,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 10,
+        "median_recovery_ms": 180.0,
+        "sha256": "1833c23e5635c8cd75d9c4ca5336adb456216bc54543bd5330915e0f710e9047",
+        "emissions": 3479,
+        "groups": {
+          "sample": [
+            70,
+            6
+          ],
+          "stress": [
+            92,
+            21
+          ],
+          "check": [
+            86,
+            8
+          ],
+          "final": [
+            33,
+            38
+          ]
+        }
+      },
+      "fusion_paths_22": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 274,
+        "wrong": 57,
+        "abstained_visible": 157,
+        "false_on_negative": 0,
+        "precision": 0.8278,
+        "recall": 0.5615,
+        "f1": 0.6691,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 10,
+        "median_recovery_ms": 180.0,
+        "sha256": "cb5ca38c58bd3d0e4d4ea71e9bfb3d5852f9623d3a488d5719d633e4dd9aae0b",
+        "emissions": 3112,
+        "groups": {
+          "sample": [
+            68,
+            0
+          ],
+          "stress": [
+            92,
+            20
+          ],
+          "check": [
+            85,
+            4
+          ],
+          "final": [
+            29,
+            33
+          ]
+        }
+      },
+      "fusion_paths_27": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 259,
+        "wrong": 21,
+        "abstained_visible": 208,
+        "false_on_negative": 0,
+        "precision": 0.925,
+        "recall": 0.5307,
+        "f1": 0.6745,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 9,
+        "median_recovery_ms": 160.0,
+        "sha256": "069e22bc0b1841c0d5cb951d41780cda7694c5b9d2236d59c32f88b31880f778",
+        "emissions": 2622,
+        "groups": {
+          "sample": [
+            68,
+            0
+          ],
+          "stress": [
+            92,
+            1
+          ],
+          "check": [
+            73,
+            0
+          ],
+          "final": [
+            26,
+            20
+          ]
+        }
+      },
+      "visual": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 87,
+        "wrong": 80,
+        "abstained_visible": 321,
+        "false_on_negative": 0,
+        "precision": 0.521,
+        "recall": 0.1783,
+        "f1": 0.2656,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 2.83,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 3,
+        "median_recovery_ms": 40.0,
+        "sha256": "31f9eb8f7405856c4bab0a040b33a1c04dd3ea9384185aab422eb8df3eef738c",
+        "emissions": 1757,
+        "groups": {
+          "sample": [
+            18,
+            20
+          ],
+          "stress": [
+            36,
+            14
+          ],
+          "check": [
+            18,
+            46
+          ],
+          "final": [
+            15,
+            0
+          ]
+        }
+      },
+      "m31": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 213,
+        "wrong": 97,
+        "abstained_visible": 178,
+        "false_on_negative": 0,
+        "precision": 0.6871,
+        "recall": 0.4365,
+        "f1": 0.5338,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 20,
+        "median_recovery_ms": 40.0,
+        "sha256": "31bf761c3856329ba199fe3192ba6a55d5704776e8a50762768825b7531661c1",
+        "emissions": 3003,
+        "groups": {
+          "sample": [
+            46,
+            19
+          ],
+          "stress": [
+            74,
+            37
+          ],
+          "check": [
+            76,
+            6
+          ],
+          "final": [
+            17,
+            35
+          ]
+        }
+      },
+      "guard": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 239,
+        "wrong": 100,
+        "abstained_visible": 149,
+        "false_on_negative": 0,
+        "precision": 0.705,
+        "recall": 0.4898,
+        "f1": 0.578,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 12,
+        "median_recovery_ms": 120.0,
+        "sha256": "6ee9aa304325401867d9828e16a60e7be93707cc0f21bc772fd831321d04b66f",
+        "emissions": 3277,
+        "groups": {
+          "sample": [
+            58,
+            21
+          ],
+          "stress": [
+            75,
+            37
+          ],
+          "check": [
+            86,
+            6
+          ],
+          "final": [
+            20,
+            36
+          ]
+        }
+      },
+      "refined12": {
+        "visible": 488,
+        "uncertain": 232,
+        "negative": 0,
+        "hits": 262,
+        "wrong": 71,
+        "abstained_visible": 155,
+        "false_on_negative": 0,
+        "precision": 0.7868,
+        "recall": 0.5369,
+        "f1": 0.6382,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.41,
+        "max_missed_visible_run": 20,
+        "recovered_runs": 11,
+        "median_recovery_ms": 120.0,
+        "sha256": "e91b8e0e3a5adbe13eb96e675cefc68791035b2f2b24f062e04f8434ea57fa4c",
+        "emissions": 3347,
+        "groups": {
+          "sample": [
+            73,
+            9
+          ],
+          "stress": [
+            91,
+            17
+          ],
+          "check": [
+            78,
+            15
+          ],
+          "final": [
+            20,
+            30
+          ]
+        }
+      }
+    }
+  },
+  "117093": {
+    "visible": 108,
+    "shortlist": 60,
+    "top1": [
+      18,
+      48
+    ],
+    "methods": {
+      "contrast": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 11,
+        "wrong": 97,
+        "abstained_visible": 0,
+        "false_on_negative": 0,
+        "precision": 0.1019,
+        "recall": 0.1019,
+        "f1": 0.1019,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "d48038c0952ad44ba6b380a34613997927b72305bb624dbb986d436c2cc00249",
+        "emissions": 5796,
+        "hits_by_window": [
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrast_paths_12": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 15,
+        "wrong": 93,
+        "abstained_visible": 0,
+        "false_on_negative": 0,
+        "precision": 0.1389,
+        "recall": 0.1389,
+        "f1": 0.1389,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "6aae6a3d072d01fe55e4221c3044ea0e1784f9e618b54235663fa50fdd7353cf",
+        "emissions": 5876,
+        "hits_by_window": [
+          4,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrast_paths_17": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 15,
+        "wrong": 93,
+        "abstained_visible": 0,
+        "false_on_negative": 0,
+        "precision": 0.1389,
+        "recall": 0.1389,
+        "f1": 0.1389,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "f26de9c3b66a33a40657f29b50f000fd974a090a182dacaf57d94e6487952304",
+        "emissions": 5796,
+        "hits_by_window": [
+          4,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrast_paths_22": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 15,
+        "wrong": 92,
+        "abstained_visible": 1,
+        "false_on_negative": 0,
+        "precision": 0.1402,
+        "recall": 0.1389,
+        "f1": 0.1395,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "40341994f2431efbbaff81163d0c235e82bde4e0890a04c30f146ace273f652c",
+        "emissions": 5562,
+        "hits_by_window": [
+          4,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "contrast_paths_27": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 15,
+        "wrong": 90,
+        "abstained_visible": 3,
+        "false_on_negative": 0,
+        "precision": 0.1429,
+        "recall": 0.1389,
+        "f1": 0.1408,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "c0de142b93b04375b3530bbe8934ffedce9a3ae1499d2f33eacc893180a62e8d",
+        "emissions": 5297,
+        "hits_by_window": [
+          4,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fusion": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 24,
+        "wrong": 0,
+        "abstained_visible": 84,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.2222,
+        "f1": 0.3636,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 1,
+        "median_recovery_ms": 120.0,
+        "sha256": "93160817cff060ffd838b88eb76ccf8b32607b52524722a1359e5ab78b83446d",
+        "emissions": 474,
+        "hits_by_window": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fusion_paths_12": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 31,
+        "wrong": 0,
+        "abstained_visible": 77,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.287,
+        "f1": 0.446,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "4d34cc13efd89a858185c14963184ec05191e6e36a207bddc2f03682f079fb3e",
+        "emissions": 635,
+        "hits_by_window": [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fusion_paths_17": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 30,
+        "wrong": 0,
+        "abstained_visible": 78,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.2778,
+        "f1": 0.4348,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "0c507c7b3dec6cc55207a0e45af9bbd568caa8d8fa61481a321b8bfd8eddf88d",
+        "emissions": 545,
+        "hits_by_window": [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fusion_paths_22": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 30,
+        "wrong": 0,
+        "abstained_visible": 78,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.2778,
+        "f1": 0.4348,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 0,
+        "median_recovery_ms": null,
+        "sha256": "beac1120a5d1e3048443ff6fcdce3f8019799561b9f35655e16aa479ec5e2a7e",
+        "emissions": 508,
+        "hits_by_window": [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fusion_paths_27": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 24,
+        "wrong": 0,
+        "abstained_visible": 84,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.2222,
+        "f1": 0.3636,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 1,
+        "median_recovery_ms": 120.0,
+        "sha256": "59fa9ed6b6e12011b578087b31c0e4e7f75d16e5da3df39077df01eb3c499677",
+        "emissions": 442,
+        "hits_by_window": [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "visual": {
+        "visible": 108,
+        "uncertain": 112,
+        "negative": 0,
+        "hits": 19,
+        "wrong": 0,
+        "abstained_visible": 89,
+        "false_on_negative": 0,
+        "precision": 1.0,
+        "recall": 0.1759,
+        "f1": 0.2992,
+        "false_frames_per_negative_minute": null,
+        "median_hit_error_px": 1.0,
+        "max_missed_visible_run": 11,
+        "recovered_runs": 1,
+        "median_recovery_ms": 120.0,
+        "sha256": "51d7bbf794646ecc7d1ecabce35efa01cebbfff9ec42e5823e6d8424dae777bf",
+        "emissions": 406,
+        "hits_by_window": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
