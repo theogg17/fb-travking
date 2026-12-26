@@ -1,0 +1,216 @@
+<!doctype html><html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M2.4 · Mesa de revisión</title>
+<style>
+*{box-sizing:border-box}body{background:#091216;color:#ecf4f4;margin:0;font:14px/1.42 system-ui,sans-serif}main{max-width:1480px;margin:auto;padding:14px}header,nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:7px}header{margin-bottom:12px}strong{font-weight:650}h1{font-size:20px;margin:0 auto 0 0;letter-spacing:-.5px}em{font-style:normal;color:#6fe2c4}small,footer,p{color:#a4b9c2;font-size:12px}p{margin:5px 0 9px}footer{margin-top:14px}section,article{border:1px solid #2a3e46;background:#101e24;border-radius:13px;overflow:hidden;min-width:0}
+#stage{position:relative;aspect-ratio:1536/492;background:#020709}video,#screen{position:absolute;width:100%;height:100%;top:0;left:0}canvas{cursor:crosshair;touch-action:manipulation}button,select,input,.file{font:inherit;color:inherit;background:#1b3038;border:1px solid #34505b;border-radius:7px;padding:7px 9px;max-width:100%;min-width:0}select{max-width:100%}button,.file,select{cursor:pointer}button:hover,.file:hover{border-color:#8fe3ce}button:disabled{opacity:.46;cursor:default}.accent{background:#71e3c3;color:#082824;font-weight:650;border-color:transparent}#seek{width:100%;margin:0;padding:0;accent-color:#71e3c3;display:block;cursor:pointer}nav{padding:8px 11px 10px}#clock,#count{font-variant-numeric:tabular-nums}#clock{margin-right:auto}#frame{width:81px}#status{padding:9px 3px;color:#81e4c7;font-size:13px;min-height:38px}.grid{display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:11px}article{padding:13px;display:flex;flex-direction:column;gap:9px}h2{font-size:15px;margin:0;display:flex;gap:8px;align-items:center}h2 small{margin-left:auto}#map{width:100%;border-radius:7px;margin:auto}#player,#other,#links{width:100%}#name,#links,.grow{flex:1}#num{width:70px}#info,#last{overflow-wrap:anywhere}#info{background:#1b3038;border-radius:7px;padding:9px}#candidates{display:flex;flex-wrap:wrap;gap:5px}#candidates:empty{display:none}#author{width:115px}label{font-size:13px}#last{max-height:82px;overflow:auto}input[type=checkbox]{accent-color:#71e3c3}details{margin:8px 0}summary{cursor:pointer}a{color:#8fe3ce}
+@media(max-width:920px){.grid{grid-template-columns:1fr 1fr}.grid article:first-child{grid-column:1/-1}#map{max-width:460px}main{padding:8px}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}body{font-size:13px}h1{width:100%}nav{gap:5px}button,select,input,.file{padding:8px}#clock{width:100%;order:-1}#stage{min-width:830px}#pan{overflow:auto}#author{width:96px}#links{flex-basis:100%}#status{position:sticky;top:0;z-index:2;background:#091216}}
+</style>
+<main>
+<header><h1><em>FB /</em> Revisión de identidades</h1><small>117092 · M2.4</small>
+<input id="author" aria-label="Autor" maxlength="60" value="Analista">
+<button id="undo">Deshacer</button><button id="redo">Rehacer</button>
+<label class="file">Abrir sesión<input hidden id="open" type="file" accept=".json"></label>
+<button id="csv">Exportar CSV</button><button class="accent" id="save">Guardar sesión</button></header>
+<section><div id="pan"><div id="stage"><video id="v" playsinline muted preload="auto" src="data:video/mp4;base64,__VIDEO__"></video><canvas id="screen" width="1536" height="492"></canvas></div></div>
+<input id="seek" type="range" min="0" max="5999" value="0" aria-label="Tiempo">
+<nav><button id="play" class="accent">Reproducir</button><button id="prev">−1</button><button id="next">+1</button>
+<select id="speed" aria-label="Velocidad"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option></select>×
+<strong id="clock"></strong><label>Cuadro <input id="frame" type="number" min="0" max="5999" value="0"></label>
+<label><input type="checkbox" id="all" checked> Mostrar IDs</label><button id="join">Ver unión</button><select id="links" class="grow" aria-label="Uniones automáticas"></select></nav></section>
+<div id="status" role="status">Elegí una persona en el video o en el mapa. En celular podés desplazar la panorámica.</div>
+<div class="grid">
+<article><h2><em>01</em> Mapa de cancha <small id="coverage"></small></h2>
+<canvas id="map" width="700" height="456"></canvas><small>Posición aproximada · Amarillo indica selección. T identifica la trayectoria automática. # indica dorsal asignado.</small></article>
+<article><h2><em>02</em> Plantel <small id="total"></small></h2>
+<select id="player" aria-label="Ficha"></select>
+<div class="row"><select id="team" aria-label="Equipo"><option>Azul</option><option>Blanco</option><option>Árbitro</option></select>
+<input id="num" aria-label="Dorsal" placeholder="Nº" type="number" min="0" max="99"><input id="name" placeholder="Nombre o alias" maxlength="60"></div>
+<div class="row"><button id="add" class="grow">Crear ficha</button><button id="sub">Sustituir ficha</button></div>
+<div class="row"><button id="back">← Anterior</button><button class="grow" id="find">Buscar apariciones →</button></div>
+<small>Para unir tramos separados, asignales la misma ficha. Para árbitros usá un número interno. Sustituir cierra la ficha elegida y crea otra sin asignar.</small>
+<h2>Actividad <small id="count"></small></h2><small id="last"></small>
+</article>
+<article><h2><em>03</em> Edición <small>25 fps</small></h2>
+<div id="candidates"></div><div id="info">Sin selección</div>
+<select id="scope" aria-label="Alcance"><option value="all">Todo el tramo seleccionado</option><option value="future">Desde este cuadro hasta el corte</option></select>
+<div class="row"><button id="assign" class="accent grow">Asignar ficha</button><button id="clear">Desvincular</button></div>
+<button id="split">Cortar aquí y liberar la parte siguiente</button>
+<select id="other" aria-label="Segunda trayectoria"></select>
+<button id="swap">Intercambiar desde aquí</button>
+<small>Un corte o intercambio llega hasta el siguiente límite manual de cada trayectoria. Los huecos quedan vacíos.</small></article>
+</div>
+<details><summary>Cómo revisar y guardar</summary><p>Espacio reproduce o pausa. Las flechas avanzan y retroceden un cuadro. Seleccioná un jugador, creá una ficha o elegí una existente y asignala. Si se superponen candidatos elegí el ID correcto. Para separar una unión automática elegila en la lista, pulsá Ver unión y cortá al inicio del nuevo segmento. Buscar recorre los bloques visibles de la ficha. La sesión JSON incluye fichas, cambios y tiempos. Guardala antes de cerrar. La copia local depende del navegador. Usá el mismo HTML para reabrirla.</p></details>
+<footer>SoccerTrack v2 · AtomScott y colaboradores · <a href="https://huggingface.co/datasets/atomscott/soccertrack-v2">Fuente</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Recorte, brillo, escala y anotaciones propios. Procesamiento local.</footer>
+</main><script>
+__ENGINE__
+const D=__DATA__, E=editor24(D.base,D.frames), $=id=>document.getElementById(id), video=$('v');
+let S=E.session(), f=0, selected=null, clicks=0, ms=0, last=performance.now(), active=last, dirty=false;
+const key='fb24-'+D.base, end=D.frames.length-1;
+const state=()=>S.state, part=t=>E.part(state(),t,f), person=t=>state().people[part(t)?.[2]];
+const label=p=>p.team+' #'+p.number+' · '+p.name;
+const stamp=i=>[Math.floor(i/1500),Math.floor(i/25)%60].map(n=>String(n).padStart(2,'0')).join(':')+'.'+String(i%25*4).padStart(2,'0');
+function message(s,bad=false){$('status').textContent=s;$('status').style.color=bad?'#ffae90':'#81e4c7'}
+function tick(){
+ const now=performance.now();
+ if(!document.hidden) ms+=Math.max(0,Math.min(now,active+30000)-last);
+ last=now;
+ $('count').textContent=S.events.length+' acciones · '+clicks+' clics · '+Math.floor(ms/1000)+' s';
+}
+for(const event of ['click','keydown','pointerdown','input','wheel']) document.addEventListener(event,()=>{tick();active=last;if(event==='click')clicks++},true);
+setInterval(tick,1000);
+function doc(){tick();return S.save({clicks,ms:Math.floor(ms),f})}
+function backup(){try{localStorage.setItem(key,JSON.stringify(doc()))}catch{message('Sin copia local. Guardá el JSON antes de cerrar.',true)}}
+function restore(data){
+ const fresh=E.session(data);
+ S=fresh;({clicks,ms}=S.stats);last=active=performance.now();selected=null;
+ $('author').value=S.events.at(-1)?.author||'Analista';
+ roster();seek(S.stats.f);dirty=false;message('Sesión recuperada · '+S.events.length+' acciones');
+}
+const words={add:'Ficha creada',sub:'Sustitución',swap:'Intercambio',split:'Corte',assign:'Asignación',undo:'Deshacer',redo:'Rehacer'};
+function act(c){
+ video.pause();
+ try{
+  S.apply({...c,f,author:$('author').value.trim(),...doc().stats});
+  dirty=true;roster();if(['add','sub'].includes(c.op)) $('player').value=Object.keys(state().people).at(-1);
+  draw();message(words[c.op]+' · cuadro '+f);backup();
+ }catch(e){message(e.message,true)}
+}
+function roster(){
+ const before=$('player').value;
+ $('player').replaceChildren(new Option('Elegir ficha…',''),...Object.entries(state().people).map(([k,p])=>new Option(label(p)+' · '+p.start+'–'+(p.end-1),k)));
+ $('player').value=state().people[before]?before:'';
+ $('total').textContent=Object.keys(state().people).length+' fichas';
+ $('undo').disabled=!S.canUndo();$('redo').disabled=!S.canRedo();
+ $('last').replaceChildren(...S.events.slice(-4).reverse().map(c=>{
+  const line=document.createElement('div');line.textContent=stamp(c.f)+' · '+words[c.op]+(c.t?' T'+c.t:'')+(c.b?' ↔ T'+c.b:'')+(c.id?' · ficha '+c.id:'');return line
+ }));
+}
+const joins=[],seen=new Set();
+D.frames.forEach((row,i)=>row.forEach(([t,k])=>{if(t!==k&&!seen.has(k)){seen.add(k);joins.push({t,k,i})}}));
+$('links').replaceChildren(...joins.map(({t,k,i},j)=>new Option(stamp(i)+' · T'+t+' / '+k,j)));
+$('join').onclick=()=>{const {t,i}=joins[+$('links').value];selected=t;seek(i);message('Inicio del segmento · revisá antes de cortar')};
+const field=$('map').getContext('2d'), screenCtx=$('screen').getContext('2d');
+function pitch(g){
+ g.fillStyle='#104c43';g.fillRect(0,0,700,456);g.lineWidth=2;g.strokeStyle='#80b2a3';
+ g.strokeRect(14,10,672,435);g.beginPath();g.moveTo(350,10);g.lineTo(350,445);g.stroke();
+ g.beginPath();g.arc(350,228,58,0,2*Math.PI);g.stroke();
+ for(const side of [1,-1]){const x=side===1?14:686;g.strokeRect(x,99,106*side,258);g.strokeRect(x,169,35*side,118)}
+}
+function point(r){return [14+6.4*r[7],10+6.4*r[8]]}
+function draw(){
+ const row=D.frames[f], a=row.find(r=>r[0]===selected), g=screenCtx;
+ g.clearRect(0,0,1536,492);pitch(field);g.font='bold 15px system-ui';field.font='bold 16px system-ui';field.textAlign='center';
+ let named=0;
+ for(const r of [...row].sort((a,b)=>(a[0]===selected)-(b[0]===selected))){
+  const [t,k,kit,x,y,u,v]=r,p=person(t),on=selected===t,tag=p?'#'+p.number:'T'+t;
+  if(p) named++;
+  const team=p?.team??({B:'Azul',W:'Blanco'}[kit]),color=on?'#ffdc64':team==='Azul'?'#65bdff':team==='Blanco'?'#fff':'#f69d83';
+  if($('all').checked||on){
+   g.strokeStyle=color;g.lineWidth=on?4:1.5;g.strokeRect(x-2,y-2,u-x+4,v-y+4);
+   const w=g.measureText(tag).width+8,left=(x+u-w)/2;
+   g.fillStyle=color;g.fillRect(left,y-23,w,20);g.fillStyle='#071c23';g.fillText(tag,left+4,y-8);
+  }
+  const [mx,my]=point(r);field.fillStyle=color;field.strokeStyle='#082735';field.lineWidth=2;
+  field.beginPath();field.arc(mx,my,on?16:11,0,Math.PI*2);field.fill();field.stroke();
+  if(on||p){field.fillStyle='#091317';field.fillText(p?p.number:'•',mx,my+5)}
+ }
+ $('coverage').textContent=named+' / '+row.length+' con ficha';
+ $('seek').value=f;if(document.activeElement!==$('frame'))$('frame').value=f;
+ $('clock').textContent=stamp(f)+' / 04:00';
+ const interval=part(selected);
+ $('info').textContent=a?'T'+selected+' · segmento '+a[1]+' · '+(person(selected)?label(person(selected)):'Sin ficha')+' · cuadros '+interval[0]+'–'+(interval[1]-1):selected?'T'+selected+' sin observación aquí':'Seleccioná en la cancha o el video';
+ for(const id of ['assign','split','swap','clear'])$(id).disabled=!a;
+ if(video.paused){
+  const old=$('other').value;
+  $('other').replaceChildren(new Option('Otra trayectoria visible…',''),...row.filter(([t])=>t!==selected).map(([t])=>new Option('T'+t+(person(t)?' · '+label(person(t)):''),t)));
+  if(row.some(([t])=>t===+old && t!==selected))$('other').value=old;
+ }
+}
+function choose(t){
+ selected=t;$('candidates').replaceChildren();draw();
+ message('T'+t+' seleccionada · comprobá la ficha y el alcance antes de asignar');
+}
+for(const id of ['map','screen']) $(id).onclick=e=>{
+ video.pause();const c=$(id),r=c.getBoundingClientRect(),x=(e.clientX-r.left)*c.width/r.width,y=(e.clientY-r.top)*c.height/r.height;
+ const hits=D.frames[f].filter(a=>{
+  if(id==='screen')return x>=a[3]-6 && x<=a[5]+6 && y>=a[4]-6 && y<=a[6]+6;
+  const [u,v]=point(a);return Math.hypot(u-x,v-y)<=21;
+ });
+ if(hits.length===1)return choose(hits[0][0]);
+ selected=null;draw();$('candidates').replaceChildren(...hits.map(([t])=>{
+  const b=document.createElement('button');b.textContent='T'+t+(person(t)?' · '+label(person(t)):'');b.onclick=()=>choose(t);return b
+ }));
+ message(hits.length?'Hay varias personas. Elegí una en Edición.':'Sin detección en ese punto',true);
+};
+function seek(i){
+ video.pause();if(!Number.isInteger(i))return;
+ f=Math.max(0,Math.min(end,i));video.currentTime=(f+.25)/25;
+ $('candidates').replaceChildren();draw();
+}
+function toggle(){if(video.paused){$('candidates').replaceChildren();video.play().catch(e=>message(e.message,true))}else video.pause()}
+video.onplay=()=>{$('play').textContent='Pausar'};
+video.onpause=()=>{$('play').textContent='Reproducir';if(!video.seeking)f=Math.min(end,Math.floor(video.currentTime*25+.0001));draw()};
+function sync(_,m){
+ if(!video.paused&&!video.seeking){f=Math.min(end,Math.floor(25*m.mediaTime+.001));draw()}
+ video.requestVideoFrameCallback(sync);
+}
+if(video.requestVideoFrameCallback)video.requestVideoFrameCallback(sync);
+else video.ontimeupdate=()=>{if(!video.paused){f=Math.min(end,Math.floor(video.currentTime*25));draw()}};
+$('seek').oninput=e=>seek(+e.target.value);$('frame').onchange=e=>{seek(+e.target.value);e.target.value=f};
+$('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1);$('play').onclick=toggle;
+$('speed').onchange=e=>video.playbackRate=+e.target.value;$('all').onchange=draw;
+document.onkeydown=e=>{if(e.target.matches('input,button,select,summary')||e.ctrlKey||e.metaKey)return;
+ if(['ArrowRight','ArrowLeft',' '].includes(e.key)){e.preventDefault();if(e.key===' ')toggle();else seek(f+(e.key==='ArrowLeft'?-1:1))}};
+for(const op of ['undo','redo'])$(op).onclick=()=>act({op});
+for(const op of ['add','sub'])$(op).onclick=()=>{
+ if(op==='sub'&&!confirm('Cerrar la ficha elegida ahora y liberar todas sus asignaciones futuras. ¿Continuar?'))return;
+ act({op,id:+$('player').value,name:$('name').value,number:$('num').valueAsNumber,team:$('team').value})
+};
+$('assign').onclick=()=>{if(!$('player').value)return message('Primero elegí o creá una ficha',true);
+ act({op:'assign',t:selected,id:+$('player').value,future:$('scope').value==='future'})};
+$('clear').onclick=()=>act({op:'assign',t:selected,id:null,future:$('scope').value==='future'});
+$('split').onclick=()=>act({op:'split',t:selected});
+$('swap').onclick=()=>act({op:'swap',t:selected,b:+$('other').value});
+function find(direction){
+ const id=+$('player').value, blocks=[];
+ if(!id)return message('Seleccioná una ficha',true);
+ for(const [t,a] of E.times) for(const [l,h,x] of state().tracks[t]) if(x===id){
+  let prev=-2;
+  for(const q of a)if(l<=q&&q<h){if(q!==prev+1)blocks.push([q,t]);prev=q}
+ }
+ if(!blocks.length)return message('Esa ficha todavía no tiene apariciones',true);
+ blocks.sort((a,b)=>direction*(a[0]-b[0]));
+ const [q,t]=blocks.find(([i])=>direction*(i-f)>0)||blocks[0];seek(q);choose(t)
+}
+$('back').onclick=()=>find(-1);$('find').onclick=()=>find(1);
+$('csv').onclick=()=>{
+ video.pause();
+ const lines=['frame,ms,track_id,segment_id,part_start,entity_id,team,number'];
+ D.frames.forEach((row,i)=>{for(const [t,k] of row){
+  const [lo,,id]=E.part(state(),t,i),p=state().people[id];
+  lines.push([i,i*40,t,k,lo,id,p?.team,p?.number].join(','));
+ }});
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ a.download='117092-asignaciones.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ message('CSV generado. Guardá también la sesión para conservar nombres e historial.');
+};
+$('save').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(doc())],{type:'application/json'}));
+ a.download='117092-revision-'+S.events.length+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);dirty=false;backup()
+};
+$('open').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;e.target.value='';
+ video.pause();
+ try{
+  if(file.size>12000000)throw Error('Archivo demasiado grande');
+  const data=JSON.parse(await file.text());
+  if(dirty&&!confirm('¿Reemplazar los cambios locales sin guardar?'))return;
+  restore(data);backup()
+ }catch(err){message('No se abrió la sesión. '+err.message,true)}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+roster();draw();
+try{const old=localStorage.getItem(key);if(old)restore(JSON.parse(old))}catch{message('Copia local no disponible. Usá Guardar sesión.',true)}
+</script></html>
