@@ -109,16 +109,26 @@ def run(m, cache, scaled=False):
     path = (DATA if m in FILES else PROJECT / "data/m313") / (m + ".mp4")
     if digest(path) != {**FILES, **EXTRA}[m]:
         raise ValueError("video")
+    return extract_video(path, cache, m, scaled, start)
+
+
+def extract_video(path, cache, m, scaled, start):
+    cv2.setNumThreads(1)
     buf = {}
     frames = []
     people = []
+    i = -1
     with av.open(str(path)) as v:
         st = v.streams.video[0]
         st.cctx.thread_count = 2
         if (st.cctx.width, st.cctx.height, st.average_rate) != (6500, 1000, 25):
             raise ValueError("profile")
         for i, f in enumerate(v.decode(st)):
-            if abs(f.time - i / 25) > 0.001:
+            if (
+                f.format.name not in ("yuv420p", "yuvj420p")
+                or f.time is None
+                or abs(f.time - i / 25) > 0.001
+            ):
                 raise ValueError("timestamp")
             plane = f.planes[0]
             a = np.frombuffer(plane, np.uint8).reshape(-1, plane.line_size)[

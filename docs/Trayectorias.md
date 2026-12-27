@@ -51,4 +51,8 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 
 ## M3.13 · Detección a escala nativa y selección temporal
 
+[Informe y ejecución](M313.md). El control mejora la cobertura de pelota pequeña. Persisten trayectorias de botines en 990 y 1590 s y omisiones en pelota casi inmóvil. Conservar las estimaciones separadas de la salida visual.
+
+## M3.14 · Validación entre cámaras
+
 Validar la revisión de marcas heredadas entre cámaras antes de ampliar el aprendizaje. Medir aciertos retirados y conservar la trazabilidad de cada sustitución. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.
