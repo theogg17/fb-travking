@@ -6,7 +6,9 @@ Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de u
 
 [Principio de diseño y casos permanentes de regresión](docs/Trayectorias.md). La evolución del proyecto combina vuelo, continuidad, portador probable y movimiento colectivo. La detección visual y la inferencia se registran por separado.
 
-**M3.10 · Validación en tres partidos nuevos** · [Informe y reproducción](docs/M310.md) · [Protocolo](docs/M310-protocolo.md) · [Resultados](docs/m310-results.json). M3.9 conserva 108 aciertos en 208 cuadros visibles y reduce los desvíos de 25 a 14. Próxima prioridad para la pelota, enlazar candidatos durante vuelos sin confundirlos con el fondo.
+**M3.11 · Enlace de trayectorias y vuelos** · [Informe y reproducción](docs/M311.md) · [Resultados](docs/m311-results.json). En desarrollo se pasa de 108 a 186 aciertos sobre 208 visibles. En cinco clips anteriores se pasa de 490 a 491 sobre 803. M3.12 queda dedicado a validación independiente.
+
+**M3.10 · Validación en tres partidos nuevos** · [Informe y reproducción](docs/M310.md) · [Protocolo](docs/M310-protocolo.md) · [Resultados](docs/m310-results.json). M3.9 conserva 108 aciertos en 208 cuadros visibles y reduce los desvíos de 25 a 14.
 
 **M3.9 · Revisión retrospectiva** · [Implementación y límites](docs/M39.md) · [Resultados](docs/m39-results.json) · [Tramos](docs/m39-intervals.csv) · [Saltos pendientes](docs/m39-jumps.csv). En dos jugadas de 117092 se corrigen 18 posiciones. Se retiran 607 marcas fuera de la referencia visible. Validación externa pendiente.
 

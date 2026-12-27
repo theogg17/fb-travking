@@ -1,0 +1,565 @@
+{
+  "totals": {
+    "grid": {
+      "base": {
+        "hits": 108,
+        "wrong": 14,
+        "empty": 86,
+        "half_hits": 103
+      },
+      "raw": {
+        "hits": 181,
+        "empty": 27,
+        "half_hits": 174,
+        "wrong": 0
+      },
+      "fill": {
+        "hits": 151,
+        "wrong": 14,
+        "empty": 43,
+        "half_hits": 144
+      },
+      "linked": {
+        "hits": 181,
+        "empty": 27,
+        "half_hits": 174,
+        "wrong": 0
+      },
+      "selected": {
+        "hits": 186,
+        "half_hits": 178,
+        "empty": 22,
+        "wrong": 0
+      }
+    },
+    "previous": {
+      "base": {
+        "hits": 490,
+        "wrong": 3,
+        "empty": 310,
+        "half_hits": 466
+      },
+      "raw": {
+        "hits": 491,
+        "wrong": 3,
+        "empty": 309,
+        "half_hits": 467
+      },
+      "fill": {
+        "hits": 491,
+        "wrong": 3,
+        "empty": 309,
+        "half_hits": 467
+      },
+      "linked": {
+        "hits": 491,
+        "wrong": 3,
+        "empty": 309,
+        "half_hits": 467
+      },
+      "selected": {
+        "hits": 491,
+        "wrong": 3,
+        "empty": 309,
+        "half_hits": 467
+      }
+    }
+  },
+  "matches": {
+    "118578": {
+      "frames": 6000,
+      "visible": 66,
+      "unknown": 154,
+      "scores": {
+        "base": {
+          "hits": 33,
+          "wrong": 3,
+          "empty": 30,
+          "half_hits": 33
+        },
+        "raw": {
+          "hits": 65,
+          "wrong": 0,
+          "empty": 1,
+          "half_hits": 65
+        },
+        "fill": {
+          "hits": 44,
+          "wrong": 3,
+          "empty": 19,
+          "half_hits": 44
+        },
+        "linked": {
+          "hits": 65,
+          "wrong": 0,
+          "empty": 1,
+          "half_hits": 65
+        },
+        "selected": {
+          "hits": 66,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 66
+        }
+      },
+      "transitions": {
+        "wrong_to_hit": 3,
+        "empty_to_hit": 30,
+        "hit_to_hit": 33
+      },
+      "event": null,
+      "jumps_before": 4,
+      "jumps_after": 4,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5701,
+        "withdraw": 5,
+        "replace": 40,
+        "add": 253,
+        "estimate": 1
+      },
+      "observations": 2251,
+      "estimates": 62,
+      "sha256": "543a9d3cc5eefd821592b83b740eb7d0a9ab1dbd79dea77e343acfe9ee5e8af5"
+    },
+    "128058": {
+      "frames": 5981,
+      "visible": 88,
+      "unknown": 132,
+      "scores": {
+        "base": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "half_hits": 47
+        },
+        "raw": {
+          "hits": 72,
+          "wrong": 0,
+          "empty": 16,
+          "half_hits": 67
+        },
+        "fill": {
+          "hits": 72,
+          "wrong": 0,
+          "empty": 16,
+          "half_hits": 67
+        },
+        "linked": {
+          "hits": 72,
+          "wrong": 0,
+          "empty": 16,
+          "half_hits": 67
+        },
+        "selected": {
+          "hits": 72,
+          "wrong": 0,
+          "empty": 16,
+          "half_hits": 67
+        }
+      },
+      "transitions": {
+        "empty_to_hit": 22,
+        "empty_to_empty": 16,
+        "hit_to_hit": 50
+      },
+      "event": {
+        "base": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "half_hits": 9
+        },
+        "raw": {
+          "hits": 41,
+          "wrong": 0,
+          "empty": 1,
+          "half_hits": 39
+        },
+        "fill": {
+          "hits": 41,
+          "wrong": 0,
+          "empty": 1,
+          "half_hits": 39
+        },
+        "linked": {
+          "hits": 41,
+          "wrong": 0,
+          "empty": 1,
+          "half_hits": 39
+        },
+        "selected": {
+          "hits": 42,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 40
+        }
+      },
+      "jumps_before": 1,
+      "jumps_after": 1,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5702,
+        "add": 267,
+        "estimate": 11,
+        "replace": 1
+      },
+      "observations": 3552,
+      "estimates": 98,
+      "sha256": "34920f1a744ed9937f0fa540824b38b89114f1da65d50acf8a7f12233c548516"
+    },
+    "132831": {
+      "frames": 5976,
+      "visible": 54,
+      "unknown": 166,
+      "scores": {
+        "base": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "half_hits": 23
+        },
+        "raw": {
+          "hits": 44,
+          "wrong": 0,
+          "empty": 10,
+          "half_hits": 42
+        },
+        "fill": {
+          "hits": 35,
+          "wrong": 11,
+          "empty": 8,
+          "half_hits": 33
+        },
+        "linked": {
+          "hits": 44,
+          "wrong": 0,
+          "empty": 10,
+          "half_hits": 42
+        },
+        "selected": {
+          "hits": 48,
+          "wrong": 0,
+          "empty": 6,
+          "half_hits": 45
+        }
+      },
+      "transitions": {
+        "empty_to_empty": 6,
+        "hit_to_hit": 25,
+        "empty_to_hit": 12,
+        "wrong_to_hit": 11
+      },
+      "event": {
+        "base": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "half_hits": 31
+        },
+        "raw": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "half_hits": 31
+        },
+        "fill": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "half_hits": 31
+        },
+        "linked": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "half_hits": 31
+        },
+        "selected": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "half_hits": 31
+        }
+      },
+      "jumps_before": 1,
+      "jumps_after": 0,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5752,
+        "add": 137,
+        "estimate": 4,
+        "withdraw": 57,
+        "replace": 26
+      },
+      "observations": 1334,
+      "estimates": 16,
+      "sha256": "ed2452c8073ae601ccb76e35aab7a4b930e147b37a0aecaf9a16917485f6d998"
+    },
+    "117092": {
+      "frames": 6000,
+      "visible": 488,
+      "unknown": 232,
+      "scores": {
+        "base": {
+          "hits": 310,
+          "wrong": 2,
+          "empty": 176,
+          "half_hits": 293
+        },
+        "raw": {
+          "hits": 310,
+          "wrong": 2,
+          "empty": 176,
+          "half_hits": 293
+        },
+        "fill": {
+          "hits": 310,
+          "wrong": 2,
+          "empty": 176,
+          "half_hits": 293
+        },
+        "linked": {
+          "hits": 310,
+          "wrong": 2,
+          "empty": 176,
+          "half_hits": 293
+        },
+        "selected": {
+          "hits": 310,
+          "wrong": 2,
+          "empty": 176,
+          "half_hits": 293
+        }
+      },
+      "transitions": {
+        "empty_to_empty": 176,
+        "hit_to_hit": 310,
+        "wrong_to_wrong": 2
+      },
+      "event": null,
+      "jumps_before": 30,
+      "jumps_after": 30,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 6000
+      },
+      "observations": 3321,
+      "estimates": 48,
+      "sha256": "f6434a480125ad7cb57ff85a95e1f350b11928e3f63742aba27c6094148245c2"
+    },
+    "117093": {
+      "frames": 5976,
+      "visible": 108,
+      "unknown": 112,
+      "scores": {
+        "base": {
+          "hits": 69,
+          "wrong": 0,
+          "empty": 39,
+          "half_hits": 66
+        },
+        "raw": {
+          "hits": 69,
+          "wrong": 0,
+          "empty": 39,
+          "half_hits": 66
+        },
+        "fill": {
+          "hits": 69,
+          "wrong": 0,
+          "empty": 39,
+          "half_hits": 66
+        },
+        "linked": {
+          "hits": 69,
+          "wrong": 0,
+          "empty": 39,
+          "half_hits": 66
+        },
+        "selected": {
+          "hits": 69,
+          "wrong": 0,
+          "empty": 39,
+          "half_hits": 66
+        }
+      },
+      "transitions": {
+        "hit_to_hit": 69,
+        "empty_to_empty": 39
+      },
+      "event": null,
+      "jumps_before": 2,
+      "jumps_after": 2,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5757,
+        "add": 203,
+        "estimate": 16
+      },
+      "observations": 2568,
+      "estimates": 85,
+      "sha256": "c4c0b924cdec97751ef70d26ef57935332b9fcdea00f20561b542a068023e2e5"
+    },
+    "132877": {
+      "frames": 5958,
+      "visible": 99,
+      "unknown": 121,
+      "scores": {
+        "base": {
+          "hits": 43,
+          "wrong": 0,
+          "empty": 56,
+          "half_hits": 43
+        },
+        "raw": {
+          "hits": 43,
+          "wrong": 0,
+          "empty": 56,
+          "half_hits": 43
+        },
+        "fill": {
+          "hits": 43,
+          "wrong": 0,
+          "empty": 56,
+          "half_hits": 43
+        },
+        "linked": {
+          "hits": 43,
+          "wrong": 0,
+          "empty": 56,
+          "half_hits": 43
+        },
+        "selected": {
+          "hits": 43,
+          "wrong": 0,
+          "empty": 56,
+          "half_hits": 43
+        }
+      },
+      "transitions": {
+        "hit_to_hit": 43,
+        "empty_to_empty": 56
+      },
+      "event": null,
+      "jumps_before": 0,
+      "jumps_after": 0,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5812,
+        "add": 146
+      },
+      "observations": 2371,
+      "estimates": 66,
+      "sha256": "4d4d20f6a64f480abae950f087c708302ce67a21dd273145d5322eca5c48865b"
+    },
+    "128057": {
+      "frames": 5976,
+      "visible": 75,
+      "unknown": 354,
+      "scores": {
+        "base": {
+          "hits": 35,
+          "wrong": 1,
+          "empty": 39,
+          "half_hits": 31
+        },
+        "raw": {
+          "hits": 36,
+          "wrong": 1,
+          "empty": 38,
+          "half_hits": 32
+        },
+        "fill": {
+          "hits": 36,
+          "wrong": 1,
+          "empty": 38,
+          "half_hits": 32
+        },
+        "linked": {
+          "hits": 36,
+          "wrong": 1,
+          "empty": 38,
+          "half_hits": 32
+        },
+        "selected": {
+          "hits": 36,
+          "wrong": 1,
+          "empty": 38,
+          "half_hits": 32
+        }
+      },
+      "transitions": {
+        "empty_to_empty": 38,
+        "hit_to_hit": 35,
+        "wrong_to_wrong": 1,
+        "empty_to_hit": 1
+      },
+      "event": null,
+      "jumps_before": 0,
+      "jumps_after": 0,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5655,
+        "add": 296,
+        "estimate": 24,
+        "invalidate": 1
+      },
+      "observations": 1646,
+      "estimates": 93,
+      "sha256": "dd220ab0dfc49f1f5fd27b542726c5931466130d64067d371a59cc95955c5d55"
+    },
+    "118577": {
+      "frames": 6000,
+      "visible": 33,
+      "unknown": 396,
+      "scores": {
+        "base": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 33
+        },
+        "raw": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 33
+        },
+        "fill": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 33
+        },
+        "linked": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 33
+        },
+        "selected": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 0,
+          "half_hits": 33
+        }
+      },
+      "transitions": {
+        "hit_to_hit": 33
+      },
+      "event": null,
+      "jumps_before": 5,
+      "jumps_after": 5,
+      "new_jumps": 0,
+      "actions": {
+        "keep": 5988,
+        "add": 8,
+        "estimate": 4
+      },
+      "observations": 1745,
+      "estimates": 40,
+      "sha256": "02ed4bc049aae488dceddc6e2e923446466491db4bfecbbe558e41b85d4f7059"
+    }
+  }
+}

@@ -41,6 +41,10 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 | 128058, 4918–4959 | Enlazar el arco incluso con velocidad aparente baja en la cima. Controlar falsos vuelos sobre luces. |
 | 132831, 5845–5890 | Registrar la oclusión y medir el retorno en el formato con bandas. |
 
-## Siguiente decisión de arquitectura
+## M3.11 · Seguimiento en imagen
+
+[El enlace de hipótesis](M311.md) recupera el vuelo de 128058 sin proyectar la pelota aérea al césped. Conservar como regresiones el córner quieto 128058 (2545–2555), la oclusión de 132831 y el posible seguimiento de un pie en 118577 (4870). Comparar con M3.9 antes de modificar el contexto colectivo.
+
+## M3.12 · Siguiente decisión de arquitectura
 
 Validar la revisión de marcas heredadas entre cámaras antes de ampliar el aprendizaje. Medir aciertos retirados y conservar la trazabilidad de cada sustitución. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.
