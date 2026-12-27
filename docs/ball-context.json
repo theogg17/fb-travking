@@ -1,0 +1,257 @@
+{
+  "clip": "117092",
+  "methods": {
+    "base": {
+      "visible": 488,
+      "hits": 287,
+      "wrong": 21,
+      "abstained_visible": 180,
+      "precision": 0.9318,
+      "recall": 0.5881,
+      "f1": 0.7211,
+      "forced_hits": 300,
+      "group_hits": [
+        162,
+        88,
+        37
+      ]
+    },
+    "near": {
+      "visible": 488,
+      "hits": 301,
+      "wrong": 43,
+      "abstained_visible": 144,
+      "precision": 0.875,
+      "recall": 0.6168,
+      "f1": 0.7236,
+      "forced_hits": 306,
+      "group_hits": [
+        161,
+        101,
+        39
+      ]
+    },
+    "density": {
+      "visible": 488,
+      "hits": 288,
+      "wrong": 21,
+      "abstained_visible": 179,
+      "precision": 0.932,
+      "recall": 0.5902,
+      "f1": 0.7227,
+      "forced_hits": 306,
+      "group_hits": [
+        162,
+        88,
+        38
+      ]
+    },
+    "runs": {
+      "visible": 488,
+      "hits": 289,
+      "wrong": 20,
+      "abstained_visible": 179,
+      "precision": 0.9353,
+      "recall": 0.5922,
+      "f1": 0.7252,
+      "forced_hits": 307,
+      "group_hits": [
+        162,
+        87,
+        40
+      ]
+    },
+    "block": {
+      "visible": 488,
+      "hits": 288,
+      "wrong": 21,
+      "abstained_visible": 179,
+      "precision": 0.932,
+      "recall": 0.5902,
+      "f1": 0.7227,
+      "forced_hits": 306,
+      "group_hits": [
+        162,
+        88,
+        38
+      ]
+    },
+    "static": {
+      "visible": 488,
+      "hits": 289,
+      "wrong": 21,
+      "abstained_visible": 178,
+      "precision": 0.9323,
+      "recall": 0.5922,
+      "f1": 0.7243,
+      "forced_hits": 303,
+      "group_hits": [
+        162,
+        88,
+        39
+      ]
+    },
+    "mix": {
+      "visible": 488,
+      "hits": 289,
+      "wrong": 21,
+      "abstained_visible": 178,
+      "precision": 0.9323,
+      "recall": 0.5922,
+      "f1": 0.7243,
+      "forced_hits": 306,
+      "group_hits": [
+        162,
+        88,
+        39
+      ]
+    },
+    "shift": {
+      "visible": 488,
+      "hits": 288,
+      "wrong": 24,
+      "abstained_visible": 176,
+      "precision": 0.9231,
+      "recall": 0.5902,
+      "f1": 0.72,
+      "forced_hits": 300,
+      "group_hits": [
+        162,
+        88,
+        38
+      ]
+    },
+    "shift_runs": {
+      "visible": 488,
+      "hits": 287,
+      "wrong": 21,
+      "abstained_visible": 180,
+      "precision": 0.9318,
+      "recall": 0.5881,
+      "f1": 0.7211,
+      "forced_hits": 298,
+      "group_hits": [
+        162,
+        88,
+        37
+      ]
+    },
+    "center": {
+      "visible": 488,
+      "hits": 288,
+      "wrong": 21,
+      "abstained_visible": 179,
+      "precision": 0.932,
+      "recall": 0.5902,
+      "f1": 0.7227,
+      "forced_hits": 306,
+      "group_hits": [
+        162,
+        88,
+        38
+      ]
+    }
+  },
+  "order": [
+    "last",
+    "constant_velocity",
+    "player_displacement",
+    "stable_switch"
+  ],
+  "occlusion": {
+    "5": {
+      "all": {
+        "n": 125,
+        "within_one_diameter": [
+          48,
+          105,
+          103,
+          108
+        ],
+        "median_diameters": [
+          1.65,
+          0.36,
+          0.54,
+          0.51
+        ]
+      },
+      "stable_offset": {
+        "n": 116,
+        "within_one_diameter": [
+          43,
+          99,
+          102,
+          102
+        ],
+        "median_diameters": [
+          1.83,
+          0.35,
+          0.51,
+          0.51
+        ]
+      },
+      "changing_offset": {
+        "n": 9,
+        "within_one_diameter": [
+          5,
+          6,
+          1,
+          6
+        ],
+        "median_diameters": [
+          1.0,
+          0.65,
+          3.23,
+          0.65
+        ]
+      }
+    },
+    "10": {
+      "all": {
+        "n": 65,
+        "within_one_diameter": [
+          10,
+          35,
+          31,
+          31
+        ],
+        "median_diameters": [
+          5.6,
+          0.85,
+          1.02,
+          1.02
+        ]
+      },
+      "stable_offset": {
+        "n": 62,
+        "within_one_diameter": [
+          10,
+          35,
+          31,
+          31
+        ],
+        "median_diameters": [
+          4.4,
+          0.81,
+          0.97,
+          0.97
+        ]
+      },
+      "changing_offset": {
+        "n": 3,
+        "within_one_diameter": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "median_diameters": [
+          9.55,
+          2.84,
+          11.39,
+          2.84
+        ]
+      }
+    }
+  }
+}
