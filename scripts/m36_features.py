@@ -81,7 +81,7 @@ def motion(x, ok, f):
 
 
 def run(m):
-    if m not in (*TRAIN, *DEV, TEST):
+    if m not in (*TRAIN, *DEV, TEST, "118577"):
         raise ValueError(m)
     ROOT.mkdir(exist_ok=True, parents=True)
     values = []

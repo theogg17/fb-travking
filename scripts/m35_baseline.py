@@ -10,7 +10,7 @@ from scripts.m35_extract import profile
 
 
 def extract(m):
-    if m not in ("132877", "128057", "118576"):
+    if m not in ("132877", "128057", "118577", "118576"):
         raise ValueError("Unknown external clip")
     spec = profile(m)
     ext.CONFIG[m] = spec
