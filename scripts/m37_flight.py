@@ -4,7 +4,7 @@ import numpy as np
 from scipy.spatial.distance import cdist
 
 
-def arcs(obs):
+def arcs(obs, *, ground=False):
     n, k, _ = obs.shape
     x = obs[:, :, :2].astype(float)
     score = obs[:, :, 2]
@@ -19,7 +19,10 @@ def arcs(obs):
                 continue
             d = cdist(x[t - dt], x[t]) / dt
             i, j = np.where(
-                allowed[t - dt, :, None] & allowed[t, None, :] & (d <= 52) & (d >= 2.5)
+                allowed[t - dt, :, None]
+                & allowed[t, None, :]
+                & (d <= 52)
+                & (d >= (0.5 if ground else 2.5))
             )
             if not len(i):
                 continue
@@ -64,10 +67,12 @@ def arcs(obs):
         mat = np.c_[np.ones(len(t)), h, h * h]
         coef = np.linalg.lstsq(mat, u, rcond=None)[0]
         err = np.linalg.norm(mat @ coef - u, axis=1)
-        if np.percentile(err, 90) > 5 or np.linalg.norm(coef[1]) < 3:
+        if np.percentile(err, 90) > 5 or np.linalg.norm(coef[1]) < (
+            1.2 if ground else 3
+        ):
             continue
         outside = obs[t, j, 4].sum()
-        if np.ptp(u[:, 1]) < 16 and outside < 3:
+        if not ground and np.ptp(u[:, 1]) < 16 and outside < 3:
             continue
         found.append((t, u, int(outside), coef))
     return found

@@ -1,0 +1,38 @@
+# Principio de diseño · Trayectorias de jugadores y pelota
+
+La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema debe poder comparar de dónde vienen, cómo se mueven, qué jugadores podrían alcanzarlos y qué ocurre después. La idea de Theo de incorporar la reacción colectiva y las interacciones pasa a ser una línea permanente del proyecto. El primer experimento figura en [BallContext](https://github.com/theogg17/fb-travking/blob/main/docs/BallContext.md). La implementación de inferencia de trayectorias multiagente (*multi-agent trajectory inference*) comienza en [M3.8](M38.md).
+
+## Responsabilidades
+
+| Capa | Aporte | Límite |
+|---|---|---|
+| M1 | Referencia geométrica del campo | La homografía solo describe un plano. |
+| M2 | Pies, desplazamientos y roles cuando están disponibles | El estado de la pelota no reasigna identidades. |
+| M3.5–3.6 | Candidatos visuales y continuidad temporal | Las marcas pueden confundirse con zapatillas y reflejos. |
+| M3.7 | Búsqueda aérea fuera del terreno visible y contexto direccional | La altura en píxeles depende también de la perspectiva. |
+| M3.8 | Hipótesis de pelota libre, portador local, contacto y recuperación de huecos | Los agentes son personas estimadas. Las identidades y eventos requieren validación propia. |
+
+## Reglas de integración
+
+1. Conservar varias trayectorias posibles hasta comparar su evidencia. La proximidad a un jugador ayuda durante una conducción y perjudica si el detector se pega al botín. Una pelota puede adelantarse al bloque, viajar contra la dirección de carrera o quedar quieta.
+2. Permitir contacto, rebote o cambio de rumbo sin imponer una velocidad constante durante toda la jugada. Un giro cerca de un cuerpo permite priorizar la revisión. No alcanza para identificar autor o tipo de acción.
+3. Buscar vuelos también sobre la tribuna y por encima de los jugadores. Separar la última observación, el hueco interior de una curva, la salida de imagen y una nueva aparición. Conservar el vacío si no existe evidencia suficiente para unirlas. No confundir fila alta con vuelo.
+4. Distinguir siempre medición visual, estimación y ausencia. Nunca alimentar una estimación de vuelta como etiqueta visual. Un gráfico debe distinguir ambos orígenes. No convertir un punto bloqueado a metros ni usarlo para distancias o posesión. Un punto pendiente de verificación tampoco está habilitado automáticamente.
+5. Cada versión debe guardar controles con y sin jugadores, jugadores desfasados, contribución del detector, errores incorporados, cobertura y casos perdidos. Una mejora en cuadros adyacentes de una jugada requiere replicación entre partidos.
+6. Mantener M2 en pausa hasta la revisión de calidad. Al retomarla, revisar los cruces 09/15, la frecuencia de detección, la identidad tras oclusiones y el rol de árbitros antes de adjudicar posesión individual.
+
+## Ejemplos permanentes para regresión
+
+| Clip y cuadros | Riesgo que debe detectar la prueba |
+|---|---|
+| 117093, 55–76 | Despeje hasta 19 px del borde. No extrapolar fuera del video. |
+| 117092, 1793–1856 | Luces de fondo durante un vuelo nocturno. |
+| 132877, 1945–1955 | Pase rápido. Una velocidad grande y estable es compatible con una pelota. |
+| 117092, 4921–4923 | El movimiento sincronizado cambia la selección de un candidato junto al jugador. |
+| 128057, 5845–5855 | Cruce con botín. Separar evidencia recuperada e interpolación. |
+| 118577, 15–18 | Cabezazo visible al final de un vuelo. Revisar el cambio de dirección sin asignar un dorsal. |
+| 118577, 556–559 | La marca heredada sigue al jugador y salta a otra región. Revisar también la trayectoria anterior. |
+
+## Siguiente decisión de arquitectura
+
+Priorizar la corrección de marcas heredadas con evidencia contradictoria y la validación entre cámaras antes de ampliar el aprendizaje. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.

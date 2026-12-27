@@ -1,0 +1,693 @@
+{
+  "117092": {
+    "visible": 488,
+    "negative": 0,
+    "frames": 6000,
+    "scores": {
+      "m37": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "unrestricted": {
+        "hits": 292,
+        "wrong": 64,
+        "abstained_visible": 132,
+        "precision": 0.8202,
+        "recall": 0.5984,
+        "proposals": 3827
+      },
+      "visual": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "visual_full": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "small": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "small_full": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "shift": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3308
+      },
+      "shift_full": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3308
+      },
+      "shift_safe": {
+        "hits": 289,
+        "wrong": 20,
+        "abstained_visible": 179,
+        "precision": 0.9353,
+        "recall": 0.5922,
+        "proposals": 3307
+      },
+      "joint": {
+        "hits": 292,
+        "wrong": 20,
+        "abstained_visible": 176,
+        "precision": 0.9359,
+        "recall": 0.5984,
+        "proposals": 3351
+      },
+      "joint_full": {
+        "hits": 292,
+        "wrong": 20,
+        "abstained_visible": 176,
+        "precision": 0.9359,
+        "recall": 0.5984,
+        "proposals": 3351
+      },
+      "joint_safe": {
+        "hits": 292,
+        "wrong": 20,
+        "abstained_visible": 176,
+        "precision": 0.9359,
+        "recall": 0.5984,
+        "proposals": 3339
+      },
+      "selected": {
+        "hits": 292,
+        "wrong": 20,
+        "abstained_visible": 176,
+        "precision": 0.9359,
+        "recall": 0.5984,
+        "proposals": 3339
+      }
+    },
+    "states": {
+      "unresolved": 2613,
+      "free_or_unknown": 1916,
+      "possible_flight": 392,
+      "flight_gap": 27,
+      "possible_carry": 840,
+      "possible_contact": 191,
+      "carrier_gap": 13,
+      "motion_gap": 8
+    },
+    "turns": {
+      "turn_unattributed": 90,
+      "possible_touch": 132
+    },
+    "masked": {
+      "windows": 27,
+      "linear_all": 177,
+      "motion_gap": 16,
+      "accepted_frames": 182,
+      "linear": 175,
+      "smooth": 182,
+      "agent": 182,
+      "carrier_gap": 10
+    },
+    "estimated_only": 0,
+    "estimated_wrong": 0
+  },
+  "117093": {
+    "visible": 108,
+    "negative": 0,
+    "frames": 5976,
+    "scores": {
+      "m37": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2372
+      },
+      "unrestricted": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2693
+      },
+      "visual": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2372
+      },
+      "visual_full": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2372
+      },
+      "small": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2583
+      },
+      "small_full": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2685
+      },
+      "shift": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2574
+      },
+      "shift_full": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2677
+      },
+      "shift_safe": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2531
+      },
+      "joint": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2591
+      },
+      "joint_full": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2693
+      },
+      "joint_safe": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2528
+      },
+      "selected": {
+        "hits": 69,
+        "wrong": 0,
+        "abstained_visible": 39,
+        "precision": 1.0,
+        "recall": 0.6389,
+        "proposals": 2528
+      }
+    },
+    "states": {
+      "unresolved": 3363,
+      "free_or_unknown": 1783,
+      "possible_flight": 324,
+      "flight_gap": 28,
+      "motion_gap": 46,
+      "possible_carry": 408,
+      "possible_contact": 12,
+      "flight_boundary": 1,
+      "carrier_gap": 11
+    },
+    "turns": {
+      "turn_unattributed": 29,
+      "possible_touch": 12
+    },
+    "masked": {
+      "windows": 9,
+      "linear_all": 63,
+      "motion_gap": 8,
+      "accepted_frames": 63,
+      "linear": 63,
+      "smooth": 63,
+      "agent": 63,
+      "carrier_gap": 1
+    },
+    "estimated_only": 6,
+    "estimated_wrong": 0
+  },
+  "132877": {
+    "visible": 99,
+    "negative": 0,
+    "frames": 5958,
+    "scores": {
+      "m37": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 66,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "proposals": 2029
+      },
+      "unrestricted": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2526
+      },
+      "visual": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 66,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "proposals": 2068
+      },
+      "visual_full": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 66,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "proposals": 2068
+      },
+      "small": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2279
+      },
+      "small_full": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2526
+      },
+      "shift": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2279
+      },
+      "shift_full": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2526
+      },
+      "shift_safe": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2256
+      },
+      "joint": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2279
+      },
+      "joint_full": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2526
+      },
+      "joint_safe": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2244
+      },
+      "selected": {
+        "hits": 43,
+        "wrong": 0,
+        "abstained_visible": 56,
+        "precision": 1.0,
+        "recall": 0.4343,
+        "proposals": 2237
+      }
+    },
+    "states": {
+      "unresolved": 3655,
+      "free_or_unknown": 1284,
+      "possible_carry": 693,
+      "possible_flight": 242,
+      "flight_gap": 23,
+      "flight_boundary": 3,
+      "possible_contact": 15,
+      "carrier_gap": 29,
+      "motion_gap": 14
+    },
+    "turns": {
+      "turn_unattributed": 8,
+      "possible_aerial_contact": 5,
+      "possible_touch": 13
+    },
+    "masked": {
+      "windows": 9,
+      "linear_all": 58,
+      "motion_gap": 7,
+      "accepted_frames": 56,
+      "linear": 56,
+      "smooth": 56,
+      "agent": 56,
+      "carrier_gap": 1
+    },
+    "estimated_only": 0,
+    "estimated_wrong": 0
+  },
+  "128057": {
+    "visible": 75,
+    "negative": 0,
+    "frames": 5976,
+    "scores": {
+      "m37": {
+        "hits": 25,
+        "wrong": 1,
+        "abstained_visible": 49,
+        "precision": 0.9615,
+        "recall": 0.3333,
+        "proposals": 1126
+      },
+      "unrestricted": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1505
+      },
+      "visual": {
+        "hits": 25,
+        "wrong": 1,
+        "abstained_visible": 49,
+        "precision": 0.9615,
+        "recall": 0.3333,
+        "proposals": 1142
+      },
+      "visual_full": {
+        "hits": 25,
+        "wrong": 1,
+        "abstained_visible": 49,
+        "precision": 0.9615,
+        "recall": 0.3333,
+        "proposals": 1142
+      },
+      "small": {
+        "hits": 32,
+        "wrong": 1,
+        "abstained_visible": 42,
+        "precision": 0.9697,
+        "recall": 0.4267,
+        "proposals": 1429
+      },
+      "small_full": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1508
+      },
+      "shift": {
+        "hits": 32,
+        "wrong": 1,
+        "abstained_visible": 42,
+        "precision": 0.9697,
+        "recall": 0.4267,
+        "proposals": 1420
+      },
+      "shift_full": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1510
+      },
+      "shift_safe": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1378
+      },
+      "joint": {
+        "hits": 32,
+        "wrong": 1,
+        "abstained_visible": 42,
+        "precision": 0.9697,
+        "recall": 0.4267,
+        "proposals": 1417
+      },
+      "joint_full": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1505
+      },
+      "joint_safe": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1374
+      },
+      "selected": {
+        "hits": 35,
+        "wrong": 1,
+        "abstained_visible": 39,
+        "precision": 0.9722,
+        "recall": 0.4667,
+        "proposals": 1374
+      }
+    },
+    "states": {
+      "unresolved": 4525,
+      "free_or_unknown": 796,
+      "motion_gap": 36,
+      "possible_flight": 329,
+      "flight_gap": 32,
+      "possible_carry": 234,
+      "possible_contact": 12,
+      "flight_boundary": 3,
+      "carrier_gap": 9
+    },
+    "turns": {
+      "possible_aerial_contact": 3,
+      "turn_unattributed": 15,
+      "possible_touch": 8
+    },
+    "masked": {
+      "windows": 6,
+      "linear_all": 37,
+      "motion_gap": 3,
+      "accepted_frames": 28,
+      "linear": 27,
+      "smooth": 28,
+      "agent": 28,
+      "carrier_gap": 1
+    },
+    "estimated_only": 4,
+    "estimated_wrong": 1
+  },
+  "118577": {
+    "visible": 33,
+    "negative": 0,
+    "frames": 6000,
+    "scores": {
+      "m37": {
+        "hits": 22,
+        "wrong": 0,
+        "abstained_visible": 11,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "proposals": 2007
+      },
+      "unrestricted": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2303
+      },
+      "visual": {
+        "hits": 22,
+        "wrong": 0,
+        "abstained_visible": 11,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "proposals": 2007
+      },
+      "visual_full": {
+        "hits": 22,
+        "wrong": 0,
+        "abstained_visible": 11,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "proposals": 2007
+      },
+      "small": {
+        "hits": 31,
+        "wrong": 0,
+        "abstained_visible": 2,
+        "precision": 1.0,
+        "recall": 0.9394,
+        "proposals": 2171
+      },
+      "small_full": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2288
+      },
+      "shift": {
+        "hits": 31,
+        "wrong": 0,
+        "abstained_visible": 2,
+        "precision": 1.0,
+        "recall": 0.9394,
+        "proposals": 2171
+      },
+      "shift_full": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2288
+      },
+      "shift_safe": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2141
+      },
+      "joint": {
+        "hits": 31,
+        "wrong": 0,
+        "abstained_visible": 2,
+        "precision": 1.0,
+        "recall": 0.9394,
+        "proposals": 2181
+      },
+      "joint_full": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2303
+      },
+      "joint_safe": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2129
+      },
+      "selected": {
+        "hits": 33,
+        "wrong": 0,
+        "abstained_visible": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "proposals": 2127
+      }
+    },
+    "states": {
+      "unresolved": 3821,
+      "possible_flight": 123,
+      "flight_gap": 3,
+      "flight_boundary": 2,
+      "free_or_unknown": 1140,
+      "possible_contact": 10,
+      "possible_carry": 852,
+      "motion_gap": 26,
+      "carrier_gap": 23
+    },
+    "turns": {
+      "possible_aerial_contact": 1,
+      "turn_unattributed": 23,
+      "possible_touch": 16
+    },
+    "masked": {
+      "windows": 3,
+      "linear_all": 21,
+      "motion_gap": 3,
+      "accepted_frames": 21,
+      "linear": 21,
+      "smooth": 21,
+      "agent": 21
+    },
+    "estimated_only": 0,
+    "estimated_wrong": 0
+  }
+}

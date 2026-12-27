@@ -96,6 +96,10 @@ def render(m, a, b, x, y, title, caption):
     with (ROOT / f"M37_{m}.csv").open() as f:
         rows = list(csv.DictReader(f))
     old = np.load(ROOT / f"arms-{m}.npz")["m36"]
+    yield from comparison(m, a, b, x, y, title, caption, rows, old, "M3.6", "M3.7")
+
+
+def comparison(m, a, b, x, y, title, caption, rows, old, left, right):
     pos = np.array([point(r) for r in rows])
     est = np.array([point(r, "estimated_") for r in rows])
     with av.open(f"data/{m}.mp4") as c:
@@ -111,7 +115,7 @@ def render(m, a, b, x, y, title, caption):
             if m == "117092":
                 crop = cv2.convertScaleAbs(crop, alpha=1.65)
             im = np.full((720, 1280, 3), (31, 24, 13), np.uint8)
-            text(im, "FB  /  M3.7     +     PELOTA EN IMAGEN", 16, 33, 0.55, MINT)
+            text(im, f"FB  /  {right}     +     PELOTA EN IMAGEN", 16, 33, 0.55, MINT)
             text(
                 im,
                 f"{m}     /     {t / 25:.2f} s     /     cuadro {t}     /     0.32 x",
@@ -121,8 +125,8 @@ def render(m, a, b, x, y, title, caption):
             )
             text(im, title, 16, 83, 0.94)
             for h, track, color, name in [
-                (16, old, PINK, "M3.6"),
-                (648, pos, MINT, "M3.7"),
+                (16, old, PINK, left),
+                (648, pos, MINT, right),
             ]:
                 panel = crop.copy()
                 for i in range(max(a, t - 10), t):
@@ -148,6 +152,7 @@ def render(m, a, b, x, y, title, caption):
                     if h == 648:
                         label = {
                             "possible_flight": "Vuelo probable",
+                            "flight_boundary": "Extremo de vuelo",
                             "possible_contact": "Posible contacto",
                             "possible_carry": "Posible conduccion",
                         }.get(rows[t]["state"], label)
@@ -192,7 +197,7 @@ def render(m, a, b, x, y, title, caption):
                 raise ValueError("Timeline")
 
 
-def run(path):
+def movie(path, cases, renderer, filename="M37_Pelota.mp4"):
     path.mkdir(exist_ok=True, parents=True)
     cv2.setNumThreads(1)
     cmd = [
@@ -220,12 +225,12 @@ def run(path):
         "yuv420p",
         "-movflags",
         "+faststart",
-        str(path / "M37_Pelota.mp4"),
+        str(path / filename),
     ]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE) as p:
-        for case in CASES:
+        for case in cases:
             count = 0
-            for frame in render(*case):
+            for frame in renderer(*case):
                 p.stdin.write(frame.tobytes())
                 count += 1
             if count != case[2] - case[1] + 1:
@@ -233,6 +238,10 @@ def run(path):
         p.stdin.close()
         if p.wait():
             raise RuntimeError("ffmpeg")
+
+
+def run(path):
+    movie(path, CASES, render)
     with zipfile.ZipFile(path / "M37_Trayectorias.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for m in MATCHES:
             z.write(ROOT / f"M37_{m}.csv", f"M37_{m}.csv")
