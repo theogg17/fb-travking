@@ -11,6 +11,7 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 | M3.5–3.6 | Candidatos visuales y continuidad temporal | Las marcas pueden confundirse con zapatillas y reflejos. |
 | M3.7 | Búsqueda aérea fuera del terreno visible y contexto direccional | La altura en píxeles depende también de la perspectiva. |
 | M3.8 | Hipótesis de pelota libre, portador local, contacto y recuperación de huecos | Los agentes son personas estimadas. Las identidades y eventos requieren validación propia. |
+| M3.9 | Revisión desde ambos extremos, cambios trazables y abstención | [Validación de desarrollo](M39.md) en cinco clips conocidos. |
 
 ## Reglas de integración
 
@@ -32,7 +33,10 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 | 128057, 5845–5855 | Cruce con botín. Separar evidencia recuperada e interpolación. |
 | 118577, 15–18 | Cabezazo visible al final de un vuelo. Revisar el cambio de dirección sin asignar un dorsal. |
 | 118577, 556–559 | La marca heredada sigue al jugador y salta a otra región. Revisar también la trayectoria anterior. |
+| 117092, 663–671 y 1919–1934 | Mantener las sustituciones visuales sin trasladar el salto a otro cuadro. |
+| 117093, 5938–5949 | Evitar la asociación prolongada con un botín blanco. |
+| 132877, 2588–2597 | Preservar la conducción aunque coincida con la silueta. |
 
 ## Siguiente decisión de arquitectura
 
-Priorizar la corrección de marcas heredadas con evidencia contradictoria y la validación entre cámaras antes de ampliar el aprendizaje. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.
+Validar la revisión de marcas heredadas entre cámaras antes de ampliar el aprendizaje. Medir aciertos retirados y conservar la trazabilidad de cada sustitución. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.

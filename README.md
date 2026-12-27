@@ -6,6 +6,8 @@ Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de u
 
 [Principio de diseño y casos permanentes de regresión](docs/Trayectorias.md). La evolución del proyecto combina vuelo, continuidad, portador probable y movimiento colectivo. La detección visual y la inferencia se registran por separado.
 
+**M3.9 · Revisión retrospectiva** · [Implementación y límites](docs/M39.md) · [Resultados](docs/m39-results.json) · [Tramos](docs/m39-intervals.csv) · [Saltos pendientes](docs/m39-jumps.csv). En dos jugadas de 117092 se corrigen 18 posiciones. Se retiran 607 marcas fuera de la referencia visible. Validación externa pendiente.
+
 **M3.8 · Inferencia multiagente** · [Implementación y evaluación](docs/M38.md) · [Resultados](docs/m38-results.json) · [Auditoría](docs/m38-audit.csv). Versión de revisión. Recupera 34 aciertos en 803 cuadros visibles de cinco clips conocidos. Se mantiene la separación entre vuelos y coordenadas sobre el césped.
 
 **M3.7 · Pelota en vuelo y contexto de jugadores** · [Método, casos y reproducción](docs/M37.md) · [Resultados](docs/m37-results.json). Variante experimental para revisión. En 128057 pasa de 16 a 25 aciertos y de 6 a 1 error. Pierde seis aciertos en 132877 y empata en las tres ventanas evaluables del nuevo clip 118577.
