@@ -11,7 +11,7 @@ from scripts.m39_export import intervals
 from scripts.m39_review import ROOT, conflicts, inputs, load, norm, point
 
 
-def evaluate(m, jumps):
+def evaluate(m, jumps, labeled=None):
     orig, b, air = load(m)
     z = np.load(ROOT / f"review-{m}.npz")
     y = z["selected"]
@@ -55,7 +55,8 @@ def evaluate(m, jumps):
             [m, i, j, round(norm(y[i] - y[j]) / (j - i), 2), int(air[i] or air[j])]
         )
     candidate = np.where(z["watch"][:, None], np.nan, y)
-    labeled = refs(m)
+    if labeled is None:
+        labeled = refs(m)
     metrics = {}
     for key, a in [
         ("m38", b),

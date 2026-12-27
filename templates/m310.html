@@ -1,0 +1,75 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M3.10 · Revisión de pelota</title>
+<style>
+*{box-sizing:border-box}body{background:#09131d;color:#e8eef4;font:15px system-ui;margin:auto;max-width:1660px;padding:16px}
+header,nav,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0}header{justify-content:space-between}
+h1{font-size:23px;margin:0}small,p{color:#b0c3d6}b{color:#7af1cb}button,select,input{font:inherit;background:#182c3c;border:1px solid #385166;border-radius:8px;padding:8px;color:inherit}button,select{cursor:pointer}button:disabled{opacity:.4}button:hover,button[aria-pressed=true]{border-color:#7af1cb;color:#7af1cb}
+#save{background:#7af1cb;color:#09131d;font-weight:bold}#wrap{overflow:auto;max-height:58vh;background:black;border-radius:8px}#view{display:block;cursor:crosshair;width:100%}label{display:inline-flex;align-items:center;gap:5px}input[type=checkbox]{accent-color:#7af1cb}#dia{width:70px}a{color:#9ad6ff}#danger{color:#ffc283}
+</style>
+<header><h1><b>M3.10</b> · Revisión de pelota</h1><span id="count"></span><button id="save">Exportar anotaciones CSV</button></header>
+<nav><button id="prev">← Anterior</button><select id="choice" aria-label="Ventana"></select><button id="next">Siguiente →</button><b id="clock"></b></nav>
+<section><button data-t="-5">−200 ms</button><button data-t="0">Centro</button><button data-t="5">+200 ms</button><button id="zoom">Ampliar ×3</button><label><input type="checkbox" id="reveal">Ver referencia y M3.9</label><span id="legend"></span></section>
+<div id="wrap"><canvas width="4096" height="1080" id="view"></canvas></div>
+<p id="danger"></p>
+<section><label>Diámetro en píxeles <input id="dia" type="number" value="8" min="1" max="50"></label><button data-state="occluded">Oculta</button><button data-state="absent">Fuera de imagen</button><button data-state="uncertain">Incierta</button><button id="erase">Borrar mi marca</button><b id="status"></b></section>
+<p>Hacé clic sobre la pelota para marcar su centro en amarillo. Podés corregir el diámetro después. Cada imagen se anota por separado. Al ampliar, desplazate con las barras de la imagen. Usá ← y → para cambiar de ventana. Las marcas del sistema se ocultan al cambiar de jugada.</p>
+<p>Si no ubicás la pelota, elegí «Incierta». Reservá «Fuera de imagen» para salidas verificadas. Exportá antes de cerrar o recargar. Tus anotaciones quedan separadas de las referencias originales y registran si ya habías visto la comparación.</p>
+<small>60 ventanas · 3 imágenes por ventana · 25 Hz · coordenadas de trabajo 4096 × 1080 · 132831 con bandas laterales. <a href="https://huggingface.co/datasets/atomscott/soccertrack-v2">SoccerTrack v2</a>, Atom Scott et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · imágenes adaptadas y marcas.</small>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),canvas=el('view'),ctx=canvas.getContext('2d'),notes=new Map(),seen=new Set();
+let j=0,dt=0,picture=null,large=false;
+const current=()=>data[j][dt/5+1],key=()=>current().m+'-'+current().f;
+data.forEach(([a,b],i)=>el('choice').add(new Option((i+1)+' / 60   ·   '+b.m+'   ·   '+(b.f/25).toFixed(2)+' s',i)));
+function ring(point,r,color){
+ if(!point)return;
+ ctx.beginPath();ctx.arc(point[0],point[1],r,0,Math.PI*2);ctx.strokeStyle='black';ctx.lineWidth=6;ctx.stroke();ctx.strokeStyle=color;ctx.lineWidth=3;ctx.stroke();
+}
+function draw(){
+ const a=current(),note=notes.get(key()),show=el('reveal').checked;
+ if(show&&picture)seen.add(j);
+ ctx.clearRect(0,0,4096,1080);
+ if(picture)ctx.drawImage(picture,0,0);
+ if(show){ring(a.ref,24,'#ff7bd5');ring(a.obs,15,'#68ffd2');ring(a.est,15,'#71beff')}
+ el('legend').textContent=show?'Rosa · referencia   /   Verde · propuesta   /   Azul · estimación':'';
+ if(note?.xy)ring(note.xy,9,'#ffce32');
+ el('status').textContent=note?note.xy?'Centro '+note.xy.join(', ')+' px':note.label:'Sin anotar';
+ el('count').textContent=notes.size+' de 180 anotadas';
+ el('erase').disabled=!note;
+}
+function load(){
+ const a=current(),img=new Image();picture=null;draw();
+ el('choice').value=j;el('prev').disabled=j===0;el('next').disabled=j===data.length-1;
+ el('clock').textContent='Cuadro '+a.f+' · '+(a.f/25).toFixed(2)+' s';
+ for(const b of document.querySelectorAll('[data-t]'))b.setAttribute('aria-pressed',+b.dataset.t===dt);
+ el('dia').value=notes.get(key())?.d||8;
+ el('danger').textContent='Cargando…';
+ img.onload=()=>{if(a===current()){picture=img;el('danger').textContent='';draw()}};
+ img.onerror=()=>{if(a===current())el('danger').textContent='Falta la imagen. Extraé todo el ZIP antes de abrir el visor.'};
+ img.src='img/'+key()+'.jpg';
+}
+function go(i){if(i<0||i>=data.length)return;j=i;dt=0;el('reveal').checked=false;load()}
+el('choice').onchange=e=>go(+e.target.value);el('prev').onclick=()=>go(j-1);el('next').onclick=()=>go(j+1);
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowLeft')go(j-1);if(e.key==='ArrowRight')go(j+1)};
+for(const b of document.querySelectorAll('[data-t]'))b.onclick=()=>{dt=+b.dataset.t;load()};
+el('zoom').onclick=()=>{large=!large;canvas.style.width=large?'300%':'100%';el('zoom').textContent=large?'Ajustar':'Ampliar ×3'};
+el('reveal').onchange=draw;
+function record(state,label,xy){
+ if(!picture)return;
+ const a=current();if(xy&&(!el('dia').value||!el('dia').reportValidity()))return;
+ notes.set(key(),{m:a.m,f:a.f,w:data[j][1].f,state,label,xy,d:xy?+el('dia').value:'',exposed:seen.has(j)});draw()
+}
+canvas.onclick=e=>{
+ const r=canvas.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)*4096/r.width),y=Math.floor((e.clientY-r.top)*1080/r.height);
+ if(current().m==='132831'&&(x<670||x>=3426))return;
+ record('visible','Visible',[x,y])
+};
+el('dia').onchange=()=>{const n=notes.get(key());if(n?.xy)record('visible','Visible',n.xy)};
+for(const b of document.querySelectorAll('[data-state]'))b.onclick=()=>record(b.dataset.state,b.textContent,null);
+el('erase').onclick=()=>{notes.delete(key());draw()};
+el('save').onclick=()=>{
+ const csv=['match,window,frame,state,x_px,y_px,diameter_px,comparison_seen'];
+ for(const n of notes.values())csv.push([n.m,n.w,n.f,n.state,...(n.xy||['','']),n.d,+n.exposed].join(','));
+ const url=URL.createObjectURL(new Blob([csv.join('\n')+'\n'],{type:'text/csv'})),a=document.createElement('a');a.href=url;a.download='M310_revision.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+};
+load();
+</script></html>

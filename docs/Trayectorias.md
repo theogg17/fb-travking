@@ -12,6 +12,7 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 | M3.7 | Búsqueda aérea fuera del terreno visible y contexto direccional | La altura en píxeles depende también de la perspectiva. |
 | M3.8 | Hipótesis de pelota libre, portador local, contacto y recuperación de huecos | Los agentes son personas estimadas. Las identidades y eventos requieren validación propia. |
 | M3.9 | Revisión desde ambos extremos, cambios trazables y abstención | [Validación de desarrollo](M39.md) en cinco clips conocidos. |
+| M3.10 | [Evaluación con referencias congeladas](M310.md) en tres partidos nuevos | Muestra exploratoria. Sin ausencias certificadas ni validación humana independiente. |
 
 ## Reglas de integración
 
@@ -36,6 +37,9 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 | 117092, 663–671 y 1919–1934 | Mantener las sustituciones visuales sin trasladar el salto a otro cuadro. |
 | 117093, 5938–5949 | Evitar la asociación prolongada con un botín blanco. |
 | 132877, 2588–2597 | Preservar la conducción aunque coincida con la silueta. |
+| 118578, 145–155 | Separar botín del árbitro y pelota. No premiar una retirada como recuperación. |
+| 128058, 4918–4959 | Enlazar el arco incluso con velocidad aparente baja en la cima. Controlar falsos vuelos sobre luces. |
+| 132831, 5845–5890 | Registrar la oclusión y medir el retorno en el formato con bandas. |
 
 ## Siguiente decisión de arquitectura
 

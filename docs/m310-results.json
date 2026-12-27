@@ -1,0 +1,801 @@
+{
+  "grid": {
+    "scores": {
+      "m35": {
+        "hits": 62,
+        "wrong": 11,
+        "empty": 135,
+        "visible": 208
+      },
+      "m36": {
+        "hits": 99,
+        "wrong": 25,
+        "empty": 84,
+        "visible": 208
+      },
+      "before_sky": {
+        "hits": 100,
+        "wrong": 25,
+        "empty": 83,
+        "visible": 208
+      },
+      "m37": {
+        "hits": 100,
+        "wrong": 25,
+        "empty": 83,
+        "visible": 208
+      },
+      "small_full": {
+        "hits": 109,
+        "wrong": 25,
+        "empty": 74,
+        "visible": 208
+      },
+      "joint_full": {
+        "hits": 109,
+        "wrong": 25,
+        "empty": 74,
+        "visible": 208
+      },
+      "shift_safe": {
+        "hits": 108,
+        "wrong": 25,
+        "empty": 75,
+        "visible": 208
+      },
+      "m38": {
+        "hits": 108,
+        "wrong": 25,
+        "empty": 75,
+        "visible": 208
+      },
+      "m39": {
+        "hits": 108,
+        "wrong": 14,
+        "empty": 86,
+        "visible": 208
+      }
+    },
+    "uncertain": 452,
+    "half_hits": 103,
+    "estimates": {
+      "hit": 1
+    },
+    "pool_on_misses": {
+      "near": 100
+    },
+    "pool_half_on_misses": 99,
+    "control_hits_on_misses": 27,
+    "situations": {
+      "carry": {
+        "hits": 20,
+        "wrong": 3,
+        "empty": 21,
+        "visible": 44
+      },
+      "duel": {
+        "hits": 5,
+        "wrong": 0,
+        "empty": 5,
+        "visible": 10
+      },
+      "flight": {
+        "hits": 0,
+        "wrong": 11,
+        "empty": 11,
+        "visible": 22
+      },
+      "restart": {
+        "hits": 11,
+        "wrong": 0,
+        "empty": 11,
+        "visible": 22
+      },
+      "travel": {
+        "hits": 72,
+        "wrong": 0,
+        "empty": 38,
+        "visible": 110
+      }
+    },
+    "transitions": {
+      "wrong_to_wrong": 14,
+      "empty_to_empty": 75,
+      "hit_to_hit": 108,
+      "wrong_to_empty": 11
+    }
+  },
+  "matches": {
+    "118578": {
+      "scores": {
+        "m35": {
+          "hits": 18,
+          "wrong": 11,
+          "empty": 37,
+          "visible": 66
+        },
+        "m36": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "before_sky": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "m37": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "small_full": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "joint_full": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "shift_safe": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "m38": {
+          "hits": 33,
+          "wrong": 14,
+          "empty": 19,
+          "visible": 66
+        },
+        "m39": {
+          "hits": 33,
+          "wrong": 3,
+          "empty": 30,
+          "visible": 66
+        }
+      },
+      "uncertain": 154,
+      "half_hits": 33,
+      "estimates": {},
+      "pool_on_misses": {
+        "near": 33
+      },
+      "pool_half_on_misses": 33,
+      "control_hits_on_misses": 1,
+      "situations": {
+        "carry": {
+          "hits": 11,
+          "wrong": 3,
+          "empty": 8,
+          "visible": 22
+        },
+        "restart": {
+          "hits": 11,
+          "wrong": 0,
+          "empty": 0,
+          "visible": 11
+        },
+        "travel": {
+          "hits": 11,
+          "wrong": 0,
+          "empty": 22,
+          "visible": 33
+        }
+      },
+      "transitions": {
+        "wrong_to_wrong": 3,
+        "empty_to_empty": 19,
+        "hit_to_hit": 33,
+        "wrong_to_empty": 11
+      },
+      "audit": {
+        "frames": 6000,
+        "protected": 212,
+        "scores": {
+          "m38": {
+            "hits": 33,
+            "wrong": 14,
+            "abstained_visible": 19,
+            "precision": 0.7021,
+            "recall": 0.5,
+            "proposals": 2665,
+            "jumps": 16,
+            "new_jumps": 0
+          },
+          "permissive": {
+            "hits": 33,
+            "wrong": 14,
+            "abstained_visible": 19,
+            "precision": 0.7021,
+            "recall": 0.5,
+            "proposals": 2665,
+            "jumps": 16,
+            "new_jumps": 1
+          },
+          "trajectory": {
+            "hits": 33,
+            "wrong": 14,
+            "abstained_visible": 19,
+            "precision": 0.7021,
+            "recall": 0.5,
+            "proposals": 2665,
+            "jumps": 15,
+            "new_jumps": 0
+          },
+          "broad": {
+            "hits": 33,
+            "wrong": 3,
+            "abstained_visible": 30,
+            "precision": 0.9167,
+            "recall": 0.5,
+            "proposals": 1986,
+            "jumps": 4,
+            "new_jumps": 0
+          },
+          "m39": {
+            "hits": 33,
+            "wrong": 3,
+            "abstained_visible": 30,
+            "precision": 0.9167,
+            "recall": 0.5,
+            "proposals": 2003,
+            "jumps": 4,
+            "new_jumps": 0
+          }
+        },
+        "actions": {
+          "keep": 5307,
+          "withdraw": 662,
+          "replace": 7,
+          "invalidate": 24
+        },
+        "visible": {
+          "error_to_error": 3,
+          "empty_to_empty": 19,
+          "hit_to_hit": 33,
+          "error_to_empty": 11
+        }
+      },
+      "csv_sha256": "71975a294093e54f0671e5a0a57ef335151f651d96512888976dc987b51a7351"
+    },
+    "128058": {
+      "scores": {
+        "m35": {
+          "hits": 33,
+          "wrong": 0,
+          "empty": 55,
+          "visible": 88
+        },
+        "m36": {
+          "hits": 44,
+          "wrong": 0,
+          "empty": 44,
+          "visible": 88
+        },
+        "before_sky": {
+          "hits": 42,
+          "wrong": 0,
+          "empty": 46,
+          "visible": 88
+        },
+        "m37": {
+          "hits": 42,
+          "wrong": 0,
+          "empty": 46,
+          "visible": 88
+        },
+        "small_full": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "visible": 88
+        },
+        "joint_full": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "visible": 88
+        },
+        "shift_safe": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "visible": 88
+        },
+        "m38": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "visible": 88
+        },
+        "m39": {
+          "hits": 50,
+          "wrong": 0,
+          "empty": 38,
+          "visible": 88
+        }
+      },
+      "uncertain": 132,
+      "half_hits": 47,
+      "estimates": {},
+      "pool_on_misses": {
+        "near": 38
+      },
+      "pool_half_on_misses": 37,
+      "control_hits_on_misses": 23,
+      "situations": {
+        "carry": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 13,
+          "visible": 22
+        },
+        "flight": {
+          "hits": 0,
+          "wrong": 0,
+          "empty": 11,
+          "visible": 11
+        },
+        "restart": {
+          "hits": 0,
+          "wrong": 0,
+          "empty": 11,
+          "visible": 11
+        },
+        "travel": {
+          "hits": 41,
+          "wrong": 0,
+          "empty": 3,
+          "visible": 44
+        }
+      },
+      "transitions": {
+        "empty_to_empty": 38,
+        "hit_to_hit": 50
+      },
+      "audit": {
+        "frames": 5981,
+        "protected": 312,
+        "scores": {
+          "m38": {
+            "hits": 50,
+            "wrong": 0,
+            "abstained_visible": 38,
+            "precision": 1.0,
+            "recall": 0.5682,
+            "proposals": 3308,
+            "jumps": 1,
+            "new_jumps": 0
+          },
+          "permissive": {
+            "hits": 50,
+            "wrong": 0,
+            "abstained_visible": 38,
+            "precision": 1.0,
+            "recall": 0.5682,
+            "proposals": 3308,
+            "jumps": 1,
+            "new_jumps": 0
+          },
+          "trajectory": {
+            "hits": 50,
+            "wrong": 0,
+            "abstained_visible": 38,
+            "precision": 1.0,
+            "recall": 0.5682,
+            "proposals": 3308,
+            "jumps": 1,
+            "new_jumps": 0
+          },
+          "broad": {
+            "hits": 39,
+            "wrong": 0,
+            "abstained_visible": 49,
+            "precision": 1.0,
+            "recall": 0.4432,
+            "proposals": 3186,
+            "jumps": 1,
+            "new_jumps": 0
+          },
+          "m39": {
+            "hits": 50,
+            "wrong": 0,
+            "abstained_visible": 38,
+            "precision": 1.0,
+            "recall": 0.5682,
+            "proposals": 3285,
+            "jumps": 1,
+            "new_jumps": 0
+          }
+        },
+        "actions": {
+          "keep": 5958,
+          "withdraw": 23
+        },
+        "visible": {
+          "empty_to_empty": 38,
+          "hit_to_hit": 50
+        }
+      },
+      "csv_sha256": "0654477fa910dc7ce767679ce37da86f6d656265d964dfcc1ff50b117bf7dfd4"
+    },
+    "132831": {
+      "scores": {
+        "m35": {
+          "hits": 11,
+          "wrong": 0,
+          "empty": 43,
+          "visible": 54
+        },
+        "m36": {
+          "hits": 22,
+          "wrong": 11,
+          "empty": 21,
+          "visible": 54
+        },
+        "before_sky": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "visible": 54
+        },
+        "m37": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "visible": 54
+        },
+        "small_full": {
+          "hits": 26,
+          "wrong": 11,
+          "empty": 17,
+          "visible": 54
+        },
+        "joint_full": {
+          "hits": 26,
+          "wrong": 11,
+          "empty": 17,
+          "visible": 54
+        },
+        "shift_safe": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "visible": 54
+        },
+        "m38": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "visible": 54
+        },
+        "m39": {
+          "hits": 25,
+          "wrong": 11,
+          "empty": 18,
+          "visible": 54
+        }
+      },
+      "uncertain": 166,
+      "half_hits": 23,
+      "estimates": {
+        "hit": 1
+      },
+      "pool_on_misses": {
+        "near": 29
+      },
+      "pool_half_on_misses": 29,
+      "control_hits_on_misses": 3,
+      "situations": {
+        "duel": {
+          "hits": 5,
+          "wrong": 0,
+          "empty": 5,
+          "visible": 10
+        },
+        "flight": {
+          "hits": 0,
+          "wrong": 11,
+          "empty": 0,
+          "visible": 11
+        },
+        "travel": {
+          "hits": 20,
+          "wrong": 0,
+          "empty": 13,
+          "visible": 33
+        }
+      },
+      "transitions": {
+        "empty_to_empty": 18,
+        "hit_to_hit": 25,
+        "wrong_to_wrong": 11
+      },
+      "audit": {
+        "frames": 5976,
+        "protected": 172,
+        "scores": {
+          "m38": {
+            "hits": 25,
+            "wrong": 11,
+            "abstained_visible": 18,
+            "precision": 0.6944,
+            "recall": 0.463,
+            "proposals": 1389,
+            "jumps": 2,
+            "new_jumps": 0
+          },
+          "permissive": {
+            "hits": 25,
+            "wrong": 11,
+            "abstained_visible": 18,
+            "precision": 0.6944,
+            "recall": 0.463,
+            "proposals": 1389,
+            "jumps": 2,
+            "new_jumps": 0
+          },
+          "trajectory": {
+            "hits": 25,
+            "wrong": 11,
+            "abstained_visible": 18,
+            "precision": 0.6944,
+            "recall": 0.463,
+            "proposals": 1389,
+            "jumps": 2,
+            "new_jumps": 0
+          },
+          "broad": {
+            "hits": 25,
+            "wrong": 11,
+            "abstained_visible": 18,
+            "precision": 0.6944,
+            "recall": 0.463,
+            "proposals": 1223,
+            "jumps": 1,
+            "new_jumps": 0
+          },
+          "m39": {
+            "hits": 25,
+            "wrong": 11,
+            "abstained_visible": 18,
+            "precision": 0.6944,
+            "recall": 0.463,
+            "proposals": 1254,
+            "jumps": 1,
+            "new_jumps": 0
+          }
+        },
+        "actions": {
+          "keep": 5840,
+          "withdraw": 135,
+          "invalidate": 1
+        },
+        "visible": {
+          "empty_to_empty": 18,
+          "hit_to_hit": 25,
+          "error_to_error": 11
+        }
+      },
+      "csv_sha256": "c9300e8c15046ac53e35fc5c0efabfec79b14d67938474f46a7f0c59ce6eccf8"
+    }
+  },
+  "events": {
+    "128058": {
+      "match": "128058",
+      "window": 4950,
+      "situation": "flight",
+      "hits": 9,
+      "wrong": 0,
+      "empty": 33,
+      "visible": 42,
+      "previous_hits": 9,
+      "max_wrong_ms": 0,
+      "censored": 0,
+      "any_candidate": 42,
+      "estimated": 0,
+      "scores": {
+        "m35": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "m36": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "before_sky": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "m37": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "small_full": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "joint_full": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "shift_safe": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "m38": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        },
+        "m39": {
+          "hits": 9,
+          "wrong": 0,
+          "empty": 33,
+          "visible": 42
+        }
+      },
+      "errors": [],
+      "reappearance": null,
+      "occluded_frames": [],
+      "hit_frames": [
+        4918,
+        4919,
+        4920,
+        4921,
+        4922,
+        4923,
+        4924,
+        4925,
+        4926
+      ]
+    },
+    "132831": {
+      "match": "132831",
+      "window": 5850,
+      "situation": "duel",
+      "hits": 31,
+      "wrong": 1,
+      "empty": 5,
+      "visible": 37,
+      "previous_hits": 31,
+      "max_wrong_ms": 40,
+      "censored": 1,
+      "any_candidate": 37,
+      "estimated": 0,
+      "scores": {
+        "m35": {
+          "hits": 14,
+          "wrong": 0,
+          "empty": 23,
+          "visible": 37
+        },
+        "m36": {
+          "hits": 14,
+          "wrong": 0,
+          "empty": 23,
+          "visible": 37
+        },
+        "before_sky": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "m37": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "small_full": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "joint_full": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "shift_safe": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "m38": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        },
+        "m39": {
+          "hits": 31,
+          "wrong": 1,
+          "empty": 5,
+          "visible": 37
+        }
+      },
+      "errors": [
+        {
+          "start": 5874,
+          "wrong_ms": 40,
+          "to_hit_ms": null
+        }
+      ],
+      "reappearance": {
+        "first_visible": 5862,
+        "hit_delay_ms": 0,
+        "censored": false,
+        "followup_visible_frames": 1
+      },
+      "occluded_frames": [
+        5857,
+        5858,
+        5859,
+        5860,
+        5861
+      ],
+      "hit_frames": [
+        5845,
+        5846,
+        5847,
+        5848,
+        5849,
+        5862,
+        5863,
+        5864,
+        5865,
+        5866,
+        5867,
+        5868,
+        5869,
+        5870,
+        5871,
+        5872,
+        5873,
+        5877,
+        5878,
+        5879,
+        5880,
+        5881,
+        5882,
+        5883,
+        5884,
+        5885,
+        5886,
+        5887,
+        5888,
+        5889,
+        5890
+      ]
+    }
+  }
+}
