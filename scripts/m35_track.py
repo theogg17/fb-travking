@@ -17,7 +17,7 @@ MATCHES = ("117092", "117093", "132877")
 
 def baseline(m):
     keys = ["fusion_paths_27", "fusion_paths_12"]
-    if m == "132877":
+    if m in ("132877", "128057"):
         with np.load(ROOT / f"base-{m}.npz") as z:
             return z["xy"], *[z[k] for k in keys]
     tracks = []

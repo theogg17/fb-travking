@@ -40,17 +40,18 @@ ROIS = [
 ]
 
 
-def extra():
-    m = "132877"
+def extra(
+    m="132877", regions=ROIS, stride=300, group="holdout", reference_groups=groups
+):
     sha, _, first = profile(m)
     path = Path(f"data/{m}.mp4")
     if digest(path) != sha:
         raise ValueError(m)
-    rows = groups(m)[0]
+    rows = reference_groups(m)[0]
     with av.open(str(path)) as c:
         st = c.streams.video[0]
-        for i, (x, y) in enumerate(ROIS):
-            begin = 145 + 300 * i
+        for i, (x, y) in enumerate(regions):
+            begin = 145 + stride * i
             c.seek(first + 3600 * begin, stream=st)
             frames = []
             for f in c.decode(st):
@@ -86,7 +87,7 @@ def extra():
                     break
             if len(frames) != 11:
                 raise ValueError("Truncated clip")
-            yield [m, "holdout", i, frames]
+            yield [m, group, i, frames]
 
 
 def prepare():

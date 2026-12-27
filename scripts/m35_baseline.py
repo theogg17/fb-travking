@@ -1,4 +1,4 @@
-"""Apply the unchanged M3.4 external detector and path settings to 132877."""
+"""Apply the unchanged M3.4 external detector and path settings to another external clip."""
 
 import numpy as np
 
@@ -9,14 +9,21 @@ from scripts.m35_extract import ROOT as OUT
 from scripts.m35_extract import profile
 
 
-def run():
-    m = "132877"
+def extract(m):
+    if m not in ("132877", "128057", "118576"):
+        raise ValueError("Unknown external clip")
     spec = profile(m)
     ext.CONFIG[m] = spec
     try:
         ext.run(m)
     finally:
         del ext.CONFIG[m]
+
+
+def run(m="132877"):
+    extract(m)
+    if m == "118576":
+        return
     clf = train()
     rows = []
     for j in range(12):
@@ -39,4 +46,6 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+
+    run(*sys.argv[1:])
