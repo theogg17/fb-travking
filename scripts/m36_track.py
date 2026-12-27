@@ -49,7 +49,7 @@ def start(x, p, ctx, clutter, bias=0.16, gate=True):
 
 
 def base(m):
-    if m in (TEST, "118577"):
+    if m in (TEST, "118577", "118578", "128058", "132831"):
         return variants(m)[0]["selected"]
     if m not in DEV:
         raise ValueError(m)

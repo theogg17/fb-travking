@@ -55,7 +55,7 @@ def fit():
 
 
 def predict(models, m):
-    if m not in (*DEV, TEST, "118577"):
+    if m not in (*DEV, TEST, "118577", "118578", "128058", "132831"):
         raise ValueError(m)
     x, valid, f = load(m)
     out = {}
