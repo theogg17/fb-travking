@@ -1,0 +1,666 @@
+{
+  "grid": {
+    "total": {
+      "frames": 48,
+      "prior": {
+        "hit": 3,
+        "wrong": 0,
+        "empty": 45,
+        "unrated": 0,
+        "half": 3,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 44,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 44,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 44,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 1
+    },
+    "118576": {
+      "frames": 7,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 7,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 7,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 7,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 7,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "118577": {
+      "frames": 31,
+      "prior": {
+        "hit": 3,
+        "wrong": 0,
+        "empty": 28,
+        "unrated": 0,
+        "half": 3,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 27,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 27,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 4,
+        "wrong": 0,
+        "empty": 27,
+        "unrated": 0,
+        "half": 4,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 1
+    },
+    "128057": {
+      "frames": 10,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 10,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 10,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 10,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 10,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  "directed": {
+    "total": {
+      "frames": 36,
+      "prior": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 25,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 25,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 25,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 25,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "118576": {
+      "frames": 6,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 6,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 6,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 6,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 6,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "118577": {
+      "frames": 22,
+      "prior": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 11,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 11,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 11,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 11,
+        "wrong": 0,
+        "empty": 11,
+        "unrated": 0,
+        "half": 11,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "128057": {
+      "frames": 8,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 8,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 8,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 8,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 8,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    }
+  },
+  "drone": {
+    "total": {
+      "frames": 2250,
+      "prior": {
+        "hit": 753,
+        "wrong": 100,
+        "empty": 1397,
+        "unrated": 0,
+        "half": 752,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 939,
+        "wrong": 812,
+        "empty": 499,
+        "unrated": 0,
+        "half": 935,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 939,
+        "wrong": 812,
+        "empty": 499,
+        "unrated": 0,
+        "half": 935,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 939,
+        "wrong": 812,
+        "empty": 499,
+        "unrated": 0,
+        "half": 935,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 186
+    },
+    "D_20220220_1_0300_0330": {
+      "frames": 750,
+      "prior": {
+        "hit": 232,
+        "wrong": 100,
+        "empty": 418,
+        "unrated": 0,
+        "half": 232,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 296,
+        "wrong": 257,
+        "empty": 197,
+        "unrated": 0,
+        "half": 296,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 296,
+        "wrong": 257,
+        "empty": 197,
+        "unrated": 0,
+        "half": 296,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 296,
+        "wrong": 257,
+        "empty": 197,
+        "unrated": 0,
+        "half": 296,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 64
+    },
+    "D_20220220_1_0900_0930": {
+      "frames": 750,
+      "prior": {
+        "hit": 289,
+        "wrong": 0,
+        "empty": 461,
+        "unrated": 0,
+        "half": 288,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 375,
+        "wrong": 161,
+        "empty": 214,
+        "unrated": 0,
+        "half": 374,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 375,
+        "wrong": 161,
+        "empty": 214,
+        "unrated": 0,
+        "half": 374,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 375,
+        "wrong": 161,
+        "empty": 214,
+        "unrated": 0,
+        "half": 374,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 86
+    },
+    "D_20220220_1_1500_1530": {
+      "frames": 750,
+      "prior": {
+        "hit": 232,
+        "wrong": 0,
+        "empty": 518,
+        "unrated": 0,
+        "half": 232,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 268,
+        "wrong": 394,
+        "empty": 88,
+        "unrated": 0,
+        "half": 265,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 268,
+        "wrong": 394,
+        "empty": 88,
+        "unrated": 0,
+        "half": 265,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 268,
+        "wrong": 394,
+        "empty": 88,
+        "unrated": 0,
+        "half": 265,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 36
+    }
+  },
+  "unknown": {
+    "total": {
+      "frames": 2166,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 2037,
+        "unrated": 129,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 2050,
+        "unrated": 116,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 2050,
+        "unrated": 116,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 2050,
+        "unrated": 116,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "118576": {
+      "frames": 737,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 737,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 737,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 737,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 737,
+        "unrated": 0,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "118577": {
+      "frames": 697,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 598,
+        "unrated": 99,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 597,
+        "unrated": 100,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 597,
+        "unrated": 100,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 597,
+        "unrated": 100,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    },
+    "128057": {
+      "frames": 732,
+      "prior": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 702,
+        "unrated": 30,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "base": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 716,
+        "unrated": 16,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "vision": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 716,
+        "unrated": 16,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "context": {
+        "hit": 0,
+        "wrong": 0,
+        "empty": 716,
+        "unrated": 16,
+        "half": 0,
+        "estimates": 0,
+        "estimated_hits": 0
+      },
+      "lost": 0,
+      "gained": 0
+    }
+  }
+}

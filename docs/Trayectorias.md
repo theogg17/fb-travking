@@ -64,3 +64,7 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 ## M3.14 · Validación entre cámaras
 
 Validar la revisión de marcas heredadas entre cámaras antes de ampliar el aprendizaje. Medir aciertos retirados y conservar la trazabilidad de cada sustitución. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.
+
+### Resultado de M3.14
+
+[Auditoría de transferencia](M314.md). En otra geometría, el refinamiento puede amplificar trayectorias falsas. Mantener separadas las salidas visuales, estimaciones y propuestas en revisión. Consultar el [historial de exposición](m314-history.csv) antes de reservar partidos. Para M3.15 priorizar clasificación y asociación de candidatos y probar la recuperación local con controles de deriva. No habilitar posesión automática hasta validar con partidos inéditos.

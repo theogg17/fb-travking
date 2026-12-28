@@ -1,0 +1,137 @@
+{
+  "SNMOT-060": {
+    "frames": 734,
+    "prior": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 734,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "base": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 734,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "vision": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 734,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "context": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 734,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "lost": 0,
+    "gained": 0,
+    "verified_only": {
+      "empty": 734
+    },
+    "candidate": 363
+  },
+  "SNMOT-061": {
+    "frames": 724,
+    "prior": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 724,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "base": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 724,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "vision": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 724,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "context": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 724,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "lost": 0,
+    "gained": 0,
+    "verified_only": {
+      "empty": 724
+    },
+    "candidate": 268
+  },
+  "total": {
+    "frames": 1458,
+    "prior": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 1458,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "base": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 1458,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "vision": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 1458,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "context": {
+      "hit": 0,
+      "wrong": 0,
+      "empty": 1458,
+      "unrated": 0,
+      "half": 0,
+      "estimates": 0,
+      "estimated_hits": 0
+    },
+    "lost": 0,
+    "gained": 0,
+    "verified_only": {
+      "empty": 1458
+    },
+    "candidate": 631
+  }
+}

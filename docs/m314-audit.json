@@ -1,0 +1,46 @@
+{
+  "grid": {
+    "n": 48,
+    "candidate": 47,
+    "candidate_but_not_prior": 44,
+    "source": {
+      "unresolved_empty": 44,
+      "background_hit": 1,
+      "verified_hit": 3
+    },
+    "verified_only": {
+      "empty": 45,
+      "hit": 3
+    }
+  },
+  "directed": {
+    "n": 36,
+    "candidate": 36,
+    "candidate_but_not_prior": 25,
+    "source": {
+      "unresolved_empty": 25,
+      "verified_hit": 11
+    },
+    "verified_only": {
+      "empty": 25,
+      "hit": 11
+    }
+  },
+  "drone": {
+    "n": 2250,
+    "candidate": 2049,
+    "candidate_but_not_prior": 1296,
+    "source": {
+      "local_hit": 183,
+      "verified_hit": 753,
+      "unresolved_empty": 499,
+      "local_wrong": 708,
+      "background_wrong": 104,
+      "background_hit": 3
+    },
+    "verified_only": {
+      "empty": 1497,
+      "hit": 753
+    }
+  }
+}
