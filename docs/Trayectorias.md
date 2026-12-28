@@ -57,6 +57,10 @@ La unidad de análisis es la jugada. Si dos objetos parecen pelotas, el sistema 
 
 [Verificación y búsqueda local](M3138.md). Mantener como regresiones los botines en 990 y 1590 s, la pelota casi inmóvil en 1110 s y la racha final de 1290 s. El control temporal se hizo sin M3.11.
 
+## M3.13.9 · Lectura de reinicios
+
+[Comparación de ocho variantes](M3139.md). Mantener como regresión el córner que atraviesa los clips de 1110 y 1140 s, el falso candidato junto al arco de 1410 s y la salida de 210 s. Los patrones de juego priorizan evidencia visual. Separar siempre observación, estimación e hipótesis táctica. La aproximación del componente más cercano queda desactivada.
+
 ## M3.14 · Validación entre cámaras
 
 Validar la revisión de marcas heredadas entre cámaras antes de ampliar el aprendizaje. Medir aciertos retirados y conservar la trazabilidad de cada sustitución. En videos nuevos, anotar ventanas completas antes de inferir, reservar instalaciones distintas, registrar ausencias, vuelos, reapariciones y contactos. Medir falsa alarma por minuto, tiempo de recuperación, error condicionado por duración del hueco y rendimiento por jugada. Evaluar por separado la contribución de cada equipo y el desfase de reacción. Un modelo aprendido de interacciones requiere suficientes partidos sincronizados, con separación por encuentro y sin usar etiquetas del partido evaluado para entrenamiento. La altura métrica queda condicionada a calibración y referencias 3D independientes.
