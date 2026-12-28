@@ -13,10 +13,11 @@ from scripts.m313_predict import model, predict
 
 
 class Forest:
-    def __init__(self, path):
+    def __init__(self, path, count=64, width=127):
+        self.width=width
         with np.load(path, allow_pickle=False) as z:
             self.trees = [z[k] for k in z.files]
-        if len(self.trees) != 64:
+        if len(self.trees) != count:
             raise ValueError("tree count")
         for tree in self.trees:
             if tree.ndim != 2 or tree.shape[1] != 5 or not np.isfinite(tree).all():
@@ -27,13 +28,13 @@ class Forest:
                 (children <= branch[:, None]).any()
                 or (children >= len(tree)).any()
                 or (tree[branch, 2] < 0).any()
-                or (tree[branch, 2] >= 127).any()
+                or (tree[branch, 2] >= width).any()
                 or (tree[:, :3] != np.floor(tree[:, :3])).any()
             ):
                 raise ValueError("invalid node")
 
     def predict_proba(self, x):
-        if x.shape[1] != 127 or not np.isfinite(x).all():
+        if x.shape[1] != self.width or not np.isfinite(x).all():
             raise ValueError("features")
         y = np.zeros(len(x))
         for tree in self.trees:

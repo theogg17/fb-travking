@@ -125,7 +125,7 @@ def extract_video(path, cache, m, scaled, start):
             raise ValueError("profile")
         for i, f in enumerate(v.decode(st)):
             if (
-                f.format.name not in ("yuv420p", "yuvj420p")
+                f.format.name not in ("yuv420p", "yuvj420p", "yuv444p")
                 or f.time is None
                 or abs(f.time - i / 25) > 0.001
             ):
