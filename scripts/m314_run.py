@@ -54,8 +54,10 @@ def source_index(i, drone):
     return round(i * 2997 / 2500) if drone else 750 + i
 
 
-def run(path, audit=False):
+def run(path, audit=False, feature_path=None, offset=0):
     m = path.stem
+    if offset and (path.suffix == ".tar" or m.startswith("D_") or offset < -750):
+        raise ValueError("offset only for fixed panorama")
     drone = m.startswith("D_")
     w, h, width, pad = profile(drone)
     broadcast = path.suffix == ".tar"
@@ -76,7 +78,7 @@ def run(path, audit=False):
                 cap.get(5) - (29.97 if drone else 25)
             ) > 0.001:
                 raise ValueError("profile")
-            start = source_index(0, drone)
+            start = source_index(0, drone) + offset
             cap.set(1, start)
         with subprocess.Popen(
             [
@@ -111,7 +113,7 @@ def run(path, audit=False):
         ) as proc:
             j = start - 1
             for i in range(750):
-                while j < (i if broadcast else source_index(i, drone)):
+                while j < (i if broadcast else source_index(i, drone) + offset):
                     ok, frame = cap.read()
                     if not ok:
                         raise ValueError("length")
@@ -126,6 +128,11 @@ def run(path, audit=False):
                 raise ValueError("encoding")
         stack.close()
         extract_video(video, Path(tmp), "input", False, time.perf_counter())
+        if feature_path is not None:
+            import shutil
+
+            shutil.copyfile(Path(tmp) / "input.npz", feature_path)
+            return
         with np.load(Path(tmp) / "input.npz") as z:
             f = z["features"]
             np.savez_compressed(OUT / f"peaks-{m}.npz", xy=f[:, :, :2].astype("int16"))

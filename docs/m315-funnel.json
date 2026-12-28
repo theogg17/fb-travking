@@ -1,0 +1,29 @@
+{
+  "directed": {
+    "link": 22,
+    "rank": 2,
+    "hit": 11,
+    "score": 1
+  },
+  "drone": {
+    "link": 771,
+    "hit": 753,
+    "rank": 71,
+    "score": 371,
+    "no_peak": 201,
+    "refine": 83
+  },
+  "grid": {
+    "score": 30,
+    "link": 9,
+    "rank": 5,
+    "no_peak": 1,
+    "hit": 3
+  },
+  "tv": {
+    "no_peak": 827,
+    "score": 126,
+    "link": 388,
+    "rank": 117
+  }
+}

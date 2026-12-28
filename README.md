@@ -6,6 +6,8 @@ Reconstrucción de partidos de fútbol 11 en coordenadas métricas a partir de u
 
 [Principio de diseño y casos permanentes de regresión](docs/Trayectorias.md). La evolución del proyecto combina vuelo, continuidad, portador probable y movimiento colectivo. La detección visual y la inferencia se registran por separado.
 
+**M3.15 · Seguimiento entre cámaras** · [Resultados, límites y ejecución](docs/M315.md). Dron reservado con 1677 aciertos sobre 2249. En tres jugadas panorámicas de control quedaron 33 cuadros sin marca. M4 sigue en pausa.
+
 **M3.14 · Transferencia entre cámaras** · [Informe y reproducción](docs/M314.md). En la grilla panorámica hay candidatos cercanos en 47 de 48 cuadros evaluables, pero se aceptan cuatro aciertos. La generalización sigue abierta.
 
 **M3.13.9 · Pelota detenida y reinicios** · [Evaluación y reproducción](docs/M3139.md). La formación ayuda a priorizar candidatos en una preparación de córner. Se distinguen observaciones e interpolaciones. Tiros libres y saques de arco pendientes de validación por evento.

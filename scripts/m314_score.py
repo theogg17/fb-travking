@@ -17,7 +17,7 @@ def invert(xy, drone):
     return (xy - [pad, 0] + 0.5) * [w / width, h / 1000] - 0.5
 
 
-def reference(m):
+def reference(m, directory=DATA, manifest="docs/m314-inputs.sha256"):
     ref = {}
     if not m.startswith("D_"):
         for r in rows("docs/m314-review.csv"):
@@ -30,11 +30,8 @@ def reference(m):
                 raise ValueError("grid")
             ref[i] = (float(r["x"]), float(r["y"]), float(r["diameter"]), r["sample"])
     else:
-        file = DATA / (m + ".csv")
-        if (
-            f"{digest(file)}  {file}"
-            not in Path("docs/m314-inputs.sha256").read_text().splitlines()
-        ):
+        file = directory / (m + ".csv")
+        if f"{digest(file)}  {file}" not in Path(manifest).read_text().splitlines():
             raise ValueError("source")
         with file.open() as f:
             team, player, attr, _index, *a = csv.reader(f)

@@ -1,0 +1,33 @@
+{
+  "grid": {
+    "rank": 2,
+    "path": 8,
+    "no_peak": 1,
+    "hit": 17,
+    "score": 20
+  },
+  "directed": {
+    "path": 14,
+    "score": 7,
+    "rank": 4,
+    "hit": 11
+  },
+  "review": {
+    "score": 12,
+    "path": 10,
+    "no_peak": 11
+  },
+  "native_grid": {
+    "wrong": 4,
+    "empty": 40,
+    "hit": 4
+  },
+  "native_directed": {
+    "empty": 22,
+    "wrong": 3,
+    "hit": 11
+  },
+  "native_review": {
+    "empty": 33
+  }
+}

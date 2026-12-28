@@ -68,3 +68,7 @@ Validar la revisión de marcas heredadas entre cámaras antes de ampliar el apre
 ### Resultado de M3.14
 
 [Auditoría de transferencia](M314.md). En otra geometría, el refinamiento puede amplificar trayectorias falsas. Mantener separadas las salidas visuales, estimaciones y propuestas en revisión. Consultar el [historial de exposición](m314-history.csv) antes de reservar partidos. Para M3.15 priorizar clasificación y asociación de candidatos y probar la recuperación local con controles de deriva. No habilitar posesión automática hasta validar con partidos inéditos.
+
+### Resultado de M3.15
+
+[Transferencia por cámara](M315.md). Conservar como regresiones el vuelo en 118576 desde el cuadro fuente 2557, el tramo junto al jugador desde 2682 y la pelota casi quieta de 128057 desde 2432. En 118577 la ayuda contextual aparece en los cuadros 1060–1067. El dron a los 480 s incluye un distractor junto al banco. La geometría orienta una revisión, sin invalidar automáticamente vuelos o salidas. Mantener separados el candidato, la observación visual y la inferencia.
