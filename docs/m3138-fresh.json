@@ -1,0 +1,171 @@
+{
+  "F_20200220_1_0600_0630": {
+    "all": {
+      "old": {
+        "empty": 252,
+        "hit": 410,
+        "wrong": 88
+      },
+      "new": {
+        "empty": 167,
+        "hit": 538,
+        "wrong": 45
+      }
+    },
+    "slow": {
+      "old": {
+        "hit": 10,
+        "empty": 11,
+        "wrong": 1
+      },
+      "new": {
+        "hit": 13,
+        "empty": 9
+      }
+    },
+    "still": {
+      "old": {
+        "hit": 1,
+        "empty": 1
+      },
+      "new": {
+        "hit": 1,
+        "empty": 1
+      }
+    },
+    "small": {
+      "old": {
+        "empty": 112,
+        "hit": 235
+      },
+      "new": {
+        "empty": 77,
+        "hit": 270
+      }
+    },
+    "changes": {
+      "empty_to_empty": 151,
+      "hit_to_hit": 408,
+      "hit_to_empty": 2,
+      "empty_to_hit": 100,
+      "wrong_to_wrong": 44,
+      "empty_to_wrong": 1,
+      "wrong_to_hit": 30,
+      "wrong_to_empty": 14
+    }
+  },
+  "F_20220220_1_1290_1320": {
+    "all": {
+      "old": {
+        "empty": 205,
+        "hit": 407,
+        "wrong": 138
+      },
+      "new": {
+        "hit": 553,
+        "empty": 154,
+        "wrong": 43
+      }
+    },
+    "slow": {
+      "old": {
+        "empty": 119,
+        "hit": 14,
+        "wrong": 3
+      },
+      "new": {
+        "empty": 73,
+        "hit": 60,
+        "wrong": 3
+      }
+    },
+    "still": {
+      "old": {
+        "empty": 37
+      },
+      "new": {
+        "empty": 36,
+        "hit": 1
+      }
+    },
+    "small": {
+      "old": {
+        "empty": 189,
+        "hit": 379,
+        "wrong": 10
+      },
+      "new": {
+        "hit": 442,
+        "empty": 130,
+        "wrong": 6
+      }
+    },
+    "changes": {
+      "empty_to_hit": 61,
+      "empty_to_empty": 137,
+      "hit_to_hit": 407,
+      "wrong_to_wrong": 36,
+      "wrong_to_hit": 85,
+      "wrong_to_empty": 17,
+      "empty_to_wrong": 7
+    }
+  },
+  "total": {
+    "all": {
+      "old": {
+        "empty": 457,
+        "hit": 817,
+        "wrong": 226
+      },
+      "new": {
+        "empty": 321,
+        "hit": 1091,
+        "wrong": 88
+      }
+    },
+    "slow": {
+      "old": {
+        "hit": 24,
+        "empty": 130,
+        "wrong": 4
+      },
+      "new": {
+        "hit": 73,
+        "empty": 82,
+        "wrong": 3
+      }
+    },
+    "still": {
+      "old": {
+        "hit": 1,
+        "empty": 38
+      },
+      "new": {
+        "hit": 2,
+        "empty": 37
+      }
+    },
+    "small": {
+      "old": {
+        "empty": 301,
+        "hit": 614,
+        "wrong": 10
+      },
+      "new": {
+        "empty": 207,
+        "hit": 712,
+        "wrong": 6
+      }
+    },
+    "changes": {
+      "empty_to_empty": 288,
+      "hit_to_hit": 815,
+      "hit_to_empty": 2,
+      "empty_to_hit": 161,
+      "wrong_to_wrong": 80,
+      "empty_to_wrong": 8,
+      "wrong_to_hit": 115,
+      "wrong_to_empty": 31
+    }
+  }
+}
