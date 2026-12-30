@@ -1,0 +1,498 @@
+{
+  "dev": {
+    "samples": {
+      "directed": {
+        "n": 36,
+        "baseline": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 25,
+          "half": 11
+        },
+        "loose": {
+          "hit": 34,
+          "wrong": 0,
+          "empty": 2,
+          "half": 34
+        },
+        "selected": {
+          "hit": 34,
+          "wrong": 0,
+          "empty": 2,
+          "half": 34
+        }
+      },
+      "grid": {
+        "n": 48,
+        "baseline": {
+          "hit": 17,
+          "wrong": 0,
+          "empty": 31,
+          "half": 16
+        },
+        "loose": {
+          "hit": 39,
+          "wrong": 0,
+          "empty": 9,
+          "half": 38
+        },
+        "selected": {
+          "hit": 39,
+          "wrong": 0,
+          "empty": 9,
+          "half": 38
+        }
+      },
+      "review": {
+        "n": 33,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 33,
+          "half": 0
+        },
+        "loose": {
+          "hit": 22,
+          "wrong": 0,
+          "empty": 11,
+          "half": 22
+        },
+        "selected": {
+          "hit": 22,
+          "wrong": 0,
+          "empty": 11,
+          "half": 22
+        }
+      }
+    },
+    "by_clip": {
+      "118576-750": {
+        "n": 13,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 13,
+          "half": 0
+        },
+        "loose": {
+          "hit": 12,
+          "wrong": 0,
+          "empty": 1,
+          "half": 12
+        },
+        "selected": {
+          "hit": 12,
+          "wrong": 0,
+          "empty": 1,
+          "half": 12
+        },
+        "origins": {
+          "unresolved": 576,
+          "baseline": 79,
+          "flight": 59,
+          "bridge": 4,
+          "arc": 12,
+          "motion": 20
+        }
+      },
+      "118576-2250": {
+        "n": 22,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 22,
+          "half": 0
+        },
+        "loose": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 11,
+          "half": 11
+        },
+        "selected": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 11,
+          "half": 11
+        },
+        "origins": {
+          "unresolved": 431,
+          "arc": 87,
+          "motion": 102,
+          "flight": 79,
+          "bridge": 12,
+          "baseline": 39
+        }
+      },
+      "118577-750": {
+        "n": 53,
+        "baseline": {
+          "hit": 28,
+          "wrong": 0,
+          "empty": 25,
+          "half": 27
+        },
+        "loose": {
+          "hit": 45,
+          "wrong": 0,
+          "empty": 8,
+          "half": 44
+        },
+        "selected": {
+          "hit": 45,
+          "wrong": 0,
+          "empty": 8,
+          "half": 44
+        },
+        "origins": {
+          "unresolved": 365,
+          "baseline": 152,
+          "bridge": 10,
+          "arc": 11,
+          "motion": 204,
+          "slow": 8
+        }
+      },
+      "118577-2250": {
+        "n": 0,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 584,
+          "baseline": 26,
+          "motion": 52,
+          "arc": 57,
+          "flight": 26,
+          "bridge": 5
+        }
+      },
+      "128057-750": {
+        "n": 18,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 18,
+          "half": 0
+        },
+        "loose": {
+          "hit": 16,
+          "wrong": 0,
+          "empty": 2,
+          "half": 16
+        },
+        "selected": {
+          "hit": 16,
+          "wrong": 0,
+          "empty": 2,
+          "half": 16
+        },
+        "origins": {
+          "unresolved": 523,
+          "arc": 90,
+          "flight": 50,
+          "motion": 35,
+          "baseline": 49,
+          "bridge": 3
+        }
+      },
+      "128057-2250": {
+        "n": 11,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "loose": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        },
+        "selected": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        },
+        "origins": {
+          "unresolved": 363,
+          "arc": 79,
+          "motion": 116,
+          "slow": 74,
+          "baseline": 113,
+          "bridge": 5
+        }
+      }
+    },
+    "origins": {
+      "unresolved": 2842,
+      "baseline": 458,
+      "flight": 214,
+      "bridge": 39,
+      "arc": 336,
+      "motion": 529,
+      "slow": 82
+    }
+  },
+  "test": {
+    "samples": {
+      "extra_air": {
+        "n": 11,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "loose": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        },
+        "selected": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        }
+      },
+      "extra_corner": {
+        "n": 55,
+        "baseline": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 53,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 53,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 53,
+          "half": 0
+        }
+      },
+      "history": {
+        "n": 11,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        }
+      }
+    },
+    "by_clip": {
+      "118576-3750": {
+        "n": 11,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "loose": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        },
+        "selected": {
+          "hit": 11,
+          "wrong": 0,
+          "empty": 0,
+          "half": 11
+        },
+        "origins": {
+          "unresolved": 460,
+          "motion": 154,
+          "arc": 25,
+          "flight": 15,
+          "baseline": 87,
+          "slow": 5,
+          "bridge": 4
+        }
+      },
+      "118576-4875": {
+        "n": 33,
+        "baseline": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 31,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 31,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 2,
+          "empty": 31,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 627,
+          "baseline": 82,
+          "bridge": 2,
+          "arc": 9,
+          "slow": 20,
+          "motion": 6,
+          "flight": 4
+        }
+      },
+      "118577-3750": {
+        "n": 0,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 724,
+          "baseline": 26
+        }
+      },
+      "118577-4875": {
+        "n": 0,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 0,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 750
+        }
+      },
+      "128057-3750": {
+        "n": 22,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 22,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 22,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 22,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 705,
+          "flight": 8,
+          "arc": 27,
+          "bridge": 1,
+          "motion": 9
+        }
+      },
+      "128057-4875": {
+        "n": 11,
+        "baseline": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "loose": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "selected": {
+          "hit": 0,
+          "wrong": 0,
+          "empty": 11,
+          "half": 0
+        },
+        "origins": {
+          "unresolved": 542,
+          "motion": 60,
+          "bridge": 2,
+          "arc": 134,
+          "baseline": 11,
+          "flight": 1
+        }
+      }
+    },
+    "origins": {
+      "unresolved": 3808,
+      "motion": 229,
+      "arc": 195,
+      "flight": 28,
+      "baseline": 206,
+      "slow": 25,
+      "bridge": 9
+    }
+  }
+}

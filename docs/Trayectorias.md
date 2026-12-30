@@ -72,3 +72,7 @@ Validar la revisión de marcas heredadas entre cámaras antes de ampliar el apre
 ### Resultado de M3.15
 
 [Transferencia por cámara](M315.md). Conservar como regresiones el vuelo en 118576 desde el cuadro fuente 2557, el tramo junto al jugador desde 2682 y la pelota casi quieta de 128057 desde 2432. En 118577 la ayuda contextual aparece en los cuadros 1060–1067. El dron a los 480 s incluye un distractor junto al banco. La geometría orienta una revisión, sin invalidar automáticamente vuelos o salidas. Mantener separados el candidato, la observación visual y la inferencia.
+
+### Resultado de M3.16
+
+[Prueba de recuperación visual](M316.md). Conservar como regresiones los vuelos de 118576, la pelota lenta de 128057 y las preparaciones de córner de ambos partidos. El cuadro 2862 de 118577 ilustra una confusión con una camiseta. Revisar la pelota unida a la línea, la ausencia de movimiento inicial y la trayectoria del torso antes de estimar posesión. No confundir una parábola en imagen con altura física.
